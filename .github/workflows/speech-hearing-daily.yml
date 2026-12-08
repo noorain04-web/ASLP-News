@@ -50,8 +50,10 @@ jobs:
           url = os.getenv("EMAIL_WEBAPP_URL", "").strip()
           secret = os.getenv("EMAIL_WEBHOOK_SECRET", "").strip()
           if not url or not secret:
-              print("Email broadcast skipped: EMAIL_WEBAPP_URL / EMAIL_WEBHOOK_SECRET secret(s) not configured.")
-              raise SystemExit(0)
+              raise SystemExit(
+                  "Email delivery cannot proceed: EMAIL_WEBAPP_URL and/or "
+                  "EMAIL_WEBHOOK_SECRET is missing from GitHub Actions secrets."
+              )
 
           # The alert date is generated in Asia/Kolkata by the existing script.
           today_ist = __import__("datetime").datetime.now(
