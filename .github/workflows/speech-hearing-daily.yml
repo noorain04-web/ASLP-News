@@ -29,12 +29,14 @@ jobs:
         run: mkdir -p data audit
 
       - name: Run ISHA Professional Intelligence V7.2.0
+        id: generate-alert
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python scripts/speech_hearing_alerts_v7_2_0.py
 
       - name: Email the daily alert to confirmed subscribers
+        if: ${{ always() && steps.generate-alert.conclusion == 'success' }}
         env:
           EMAIL_WEBAPP_URL: ${{ secrets.EMAIL_WEBAPP_URL }}
           EMAIL_WEBHOOK_SECRET: ${{ secrets.EMAIL_WEBHOOK_SECRET }}
