@@ -1981,25 +1981,36 @@ def send_telegram(
 
         return
 
-    response = requests.post(
-        (
-            "https://api.telegram.org/"
-            f"bot{token}/sendMessage"
-        ),
-        json={
-            "chat_id":
-                chat_id,
-
-            "text":
-                message,
-
-            "disable_web_page_preview":
-                True,
-        },
-        timeout=25,
+    # Telegram rejects messages longer than 4096 characters. Split long
+    # digests into safe chunks so that Telegram cannot block email delivery.
+    endpoint = (
+        "https://api.telegram.org/"
+        f"bot{token}/sendMessage"
     )
+    max_chars = 3800
+    chunks = []
+    remaining = str(message)
+    while remaining:
+        if len(remaining) <= max_chars:
+            chunks.append(remaining)
+            break
+        split_at = remaining.rfind("\\n", 0, max_chars)
+        if split_at < max_chars // 2:
+            split_at = max_chars
+        chunks.append(remaining[:split_at])
+        remaining = remaining[split_at:].lstrip()
 
-    response.raise_for_status()
+    for chunk in chunks:
+        response = requests.post(
+            endpoint,
+            json={
+                "chat_id": chat_id,
+                "text": chunk,
+                "disable_web_page_preview": True,
+            },
+            timeout=25,
+        )
+        response.raise_for_status()
 
 
 # ============================================================
