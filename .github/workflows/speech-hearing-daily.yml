@@ -2,7 +2,7 @@ name: Speech Hearing Daily Intelligence
 
 on:
   schedule:
-    - cron: "30 4 * * *" # 10:00 AM IST
+    - cron: "0 4 * * *" # 09:30 AM IST (buffer for scheduled execution delays)
   workflow_dispatch:
 
 permissions:
