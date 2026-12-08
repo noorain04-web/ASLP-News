@@ -2145,9 +2145,12 @@ def main():
     print(message)
     print("=" * 70)
 
-    send_telegram(
-        message
-    )
+    # Telegram is optional. Its failure must never prevent the email
+    # broadcast or saving the generated alert/audit.
+    try:
+        send_telegram(message)
+    except Exception as exc:
+        print(f"Telegram delivery failed (email delivery will continue): {exc}")
 
 
 if __name__ == "__main__":
