@@ -81,6 +81,8 @@ jobs:
               "body": alert.read_text(encoding="utf-8"),
           }
           response = requests.post(url, json=payload, timeout=90)
+          # Apps Script ContentService may respond through a Google redirect.
+          # Follow redirects and surface the returned JSON status for auditing.
           response.raise_for_status()
           try:
               result = response.json()
