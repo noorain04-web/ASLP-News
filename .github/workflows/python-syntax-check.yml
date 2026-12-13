@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "scripts/speech_hearing_alerts_v7_2_0.py"
+      - "data/feeds_v7_2_0.yaml"
       - ".github/workflows/python-syntax-check.yml"
   pull_request:
     paths:
