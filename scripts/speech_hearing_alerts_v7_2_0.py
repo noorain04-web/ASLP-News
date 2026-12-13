@@ -1513,7 +1513,13 @@ def collect_news(
                     published.date()
                 ).days
 
-                if age < 0 or age > NEWS_DAYS:
+                # Ordinary news stays within the rolling 7-day window.
+                # A verified research funding call remains eligible while its
+                # submission deadline is still open, even if announced earlier.
+                active_funding_call = bool(
+                    call_notice and call_deadline and call_deadline >= today()
+                )
+                if age < 0 or (age > NEWS_DAYS and not active_funding_call):
 
                     continue
 
