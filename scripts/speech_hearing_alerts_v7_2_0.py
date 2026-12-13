@@ -390,7 +390,7 @@ HIGH_VALUE = [
 
 JOB_TERMS = [
     "audiologist", "audiologist grade", "audiology grade",
-    "audiology officer", "audiology technician",
+    "audiology officer", "audiology technician", "audiometric technician",
     "speech therapist", "speech-language pathologist",
     "speech language pathologist", "speech and language therapist",
     "speech-language therapist", "speech and hearing technician",
@@ -405,6 +405,7 @@ JOB_QUALIFICATION_TERMS = [
     "m.sc speech language pathology", "msc speech language pathology",
     "master in audiology", "master of audiology",
     "bachelor of speech and hearing", "audiology and speech language pathology",
+    "diploma in audiometry",
 ]
 
 JOB_SIGNALS = [
@@ -1759,6 +1760,8 @@ def collect_jobs(config):
                         "all india institute of speech and hearing", "aiish",
                         "government of india", "ministry", "aiims", "pgimer",
                         "nimhans", "national institute", "state health society",
+                        "district health society", "government of tamil nadu",
+                        "chengalpattu district",
                     ]
                     if not any(term in employer_text for term in public_employer_terms):
                         continue
@@ -1774,7 +1777,14 @@ def collect_jobs(config):
                 if not (has_relevant_role(combined) or has_relevant_qualification(combined)):
                     continue
                 employer = "All India Institute of Speech and Hearing (AIISH)" if source.get("government_only") and ("aiish" in normalize(combined) or "all india institute of speech and hearing" in normalize(combined)) else name
-                level = source.get("level") or ("State" if name.startswith("National Health Mission ") and name != "National Health Mission India" else "Central")
+                state_sources = (
+                    name.startswith("National Health Mission ") and name != "National Health Mission India"
+                    or "Medical Services Recruitment Board Tamil Nadu" in name
+                    or "West Bengal Health Recruitment Board" in name
+                    or "Chengalpattu District" in name
+                    or "State Health Society" in name
+                )
+                level = source.get("level") or ("State" if state_sources else "Central")
                 jobs.append({
                     "title": page_title, "institution": employer, "url": link,
                     "deadline": deadline, "qualification": qualification_evidence(body),
@@ -2192,6 +2202,7 @@ def main():
         "published": item["published"].isoformat() if item.get("published") else "",
         "summary": item.get("summary", ""),
         "professionalRelevance": professional_impact(item),
+        "region": "India" if any(token in (str(item.get("source", "")) + " " + str(item.get("url", ""))).lower() for token in ("isha", "aiish", "rci", "ncahp", "gov.in", "nic.in", "india")) else "International",
         "score": item.get("score", 0),
     } for item in news]
     digest_data = {
