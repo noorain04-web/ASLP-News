@@ -283,6 +283,7 @@ TOPICS = {
         "speech and language therapy", "speech therapy",
     ],
     "Professional Policy": [
+        "swasthya sangam", "ncahp", "allied and healthcare professionals",
         "asha advocate", "advocacy", "policy priorities", "workforce",
         "service delivery", "coverage", "payment policy",
         "scope of practice",
