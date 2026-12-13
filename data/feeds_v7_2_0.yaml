@@ -214,6 +214,28 @@ job_sources:
     location: "Chengalpattu District, Tamil Nadu"
     details: "One temporary contractual Audiometric Technician post; Diploma in Audiometry; consolidated pay ₹15,000/month. Application period 10–19 Dec 2026; last date 19 Dec 2026 before 5:45 PM. Check the district notice for application procedure and eligibility."
 
+  - name: "NHM DNHDD – Audiologist cum Speech Therapist"
+    url: "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612031742406965.pdf"
+    official: true
+    direct_document: true
+    government_only: true
+    level: "State"
+    deadline_override: "2026-12-19"
+    job_title: "Audiologist cum Speech Therapist – DEIC, Daman"
+    location: "Daman, UT of Dadra & Nagar Haveli and Daman & Diu"
+    details: "One short-term contractual post under NHM; B.Sc. in Speech, Language & Hearing Science; ₹25,000/month. Walk-in interview on 19 Dec 2026 at 10:00 AM; report at 9:00 AM for document verification. Venue: Conference Hall, NAMO Hospital, Daman."
+
+  - name: "NHM Mysuru – Audiologist"
+    url: "https://cdn.s3waas.gov.in/s30d3180d672e08b4c5312dcdafdf6ef36/uploads/2026/12/17966379518398.pdf"
+    official: true
+    direct_document: true
+    government_only: true
+    level: "State"
+    deadline_override: "2026-12-16"
+    job_title: "Audiologist – District Health and Family Welfare Society, Mysuru"
+    location: "Mysuru District, Karnataka"
+    details: "One temporary contractual Audiologist post under NHM NPPCD. Eligibility: BASLP / Degree in Audiology and Speech-Language Pathology or B.Sc. Speech & Hearing with RCI-recognised certificate; minimum one year of experience; age up to 45 years; Kannada and English language ability. Apply in person at the District Health and Family Welfare Office, Nazarabad, Mysuru, by 16 Dec 2026. No application fee; salary as per NHM HR Annexure 2026–27."
+
   # National institutes and central government bodies
   - name: "AIISH Job Opportunities"
     url: "https://aiishmysore.in/others/job-opportunities"
