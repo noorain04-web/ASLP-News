@@ -1377,6 +1377,9 @@ def collect_news(
         specialist_source = any(label in focus for label in [
             "Vestibular", "Tinnitus", "Dysphagia & feeding", "AAC"
         ])
+        manufacturer_source = any(term in normalize(name + " " + url) for term in [
+            "cochlear.com", "pronews.cochlear", "medel.com", "advancedbionics.com"
+        ])
 
         try:
 
@@ -1406,7 +1409,9 @@ def collect_news(
                 # only as "Open Document". Inspect those documents to identify
                 # the actual call title and ASLP relevance.
                 funding_portal = research_call_source(name, url)
-                if not detected and not specialist_source and not funding_portal:
+                # Manufacturer newsrooms may use model names or product language
+                # that does not contain standard audiology keywords in the link title.
+                if not detected and not specialist_source and not funding_portal and not manufacturer_source:
                     continue
 
                 if static_resource(
