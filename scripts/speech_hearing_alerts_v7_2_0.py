@@ -1056,8 +1056,20 @@ def inspect_article(url):
         is_pdf = "application/pdf" in content_type or urlparse(response.url).path.lower().endswith(".pdf")
         if is_pdf:
             reader = PdfReader(io.BytesIO(response.content))
-            extracted = clean_text(" ".join((page.extract_text() or "") for page in reader.pages[:35]))
-            return {"title": "", "summary": "", "published": extract_date(extracted), "body": extracted[:20000]}
+            raw_pages = [(page.extract_text() or "") for page in reader.pages[:35]]
+            extracted = clean_text(" ".join(raw_pages))
+            pdf_title = clean_text(reader.metadata.title) if reader.metadata and reader.metadata.title else ""
+            if not pdf_title and raw_pages:
+                candidate_lines = [clean_text(line) for line in raw_pages[0].splitlines() if clean_text(line)]
+                for line in candidate_lines[:18]:
+                    normalized_line = normalize(line)
+                    if len(line) >= 18 and any(term in normalized_line for term in [
+                        "call for", "research proposal", "extramural",
+                        "grant", "funding", "fellowship", "expression of interest",
+                    ]):
+                        pdf_title = line[:240]
+                        break
+            return {"title": pdf_title, "summary": "", "published": extract_date(extracted), "body": extracted[:20000]}
 
         soup = BeautifulSoup(response.text, "html.parser")
         title = clean_text(soup.title.get_text(" ", strip=True)) if soup.title else ""
@@ -1390,10 +1402,11 @@ def collect_news(
                 detected = topics_for(
                     quick_text
                 )
-                # Specialist association/journal feeds often use concise or
-                # non-descriptive headlines. Inspect their linked articles so
-                # the clinical topic can be identified from the article body.
-                if not detected and not specialist_source:
+                # Specialist and official funding portals may label PDF links
+                # only as "Open Document". Inspect those documents to identify
+                # the actual call title and ASLP relevance.
+                funding_portal = research_call_source(name, url)
+                if not detected and not specialist_source and not funding_portal:
                     continue
 
                 if static_resource(
