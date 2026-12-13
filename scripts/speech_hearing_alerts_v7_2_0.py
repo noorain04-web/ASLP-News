@@ -1153,6 +1153,74 @@ def news_score(item):
 
 
 # ============================================================
+# RSS / ATOM FEED DISCOVERY
+# ============================================================
+
+def feed_entries_from_content(base_url, content):
+    """Return dated RSS/Atom entries without treating feed metadata as HTML links."""
+    try:
+        soup = BeautifulSoup(content, "xml")
+        nodes = soup.find_all("item") or soup.find_all("entry")
+        entries = []
+        for node in nodes[:500]:
+            title_node = node.find("title")
+            title = clean_text(title_node.get_text(" ", strip=True)) if title_node else ""
+            link_node = node.find("link")
+            if not link_node:
+                continue
+            link = link_node.get("href") or link_node.get_text(" ", strip=True)
+            link = urljoin(base_url, clean_text(link))
+            if not title or urlparse(link).scheme not in ("http", "https"):
+                continue
+            date_value = ""
+            for tag in ("pubDate", "published", "updated", "date", "dc:date"):
+                date_node = node.find(tag)
+                if date_node:
+                    date_value = date_node.get("datetime") or date_node.get_text(" ", strip=True)
+                    if date_value:
+                        break
+            summary_node = node.find("description") or node.find("summary") or node.find("content:encoded")
+            summary = clean_text(summary_node.get_text(" ", strip=True)) if summary_node else ""
+            entries.append({
+                "title": title,
+                "url": link,
+                "published": parse_date(date_value) or extract_date(date_value),
+                "summary": summary[:1500],
+            })
+        return entries
+    except Exception:
+        return []
+
+
+def discover_news_entries(source_url, html):
+    """Prefer RSS/Atom; fall back to article links on the source page."""
+    entries = feed_entries_from_content(source_url, html)
+    if entries:
+        return entries
+
+    soup = BeautifulSoup(html, "html.parser")
+    feed_urls = []
+    for node in soup.find_all("link", href=True):
+        mime = str(node.get("type", "")).lower()
+        rel = " ".join(node.get("rel", [])).lower() if isinstance(node.get("rel"), list) else str(node.get("rel", "")).lower()
+        if ("rss" in mime or "atom" in mime or "alternate" in rel) and ("rss" in mime or "atom" in mime):
+            feed_urls.append(urljoin(source_url, node["href"]))
+    for feed_url in dict.fromkeys(feed_urls)[:4]:
+        try:
+            feed_content = fetch(feed_url)
+            entries = feed_entries_from_content(feed_url, feed_content)
+            if entries:
+                return entries
+        except Exception:
+            continue
+
+    return [
+        {"title": title, "url": link, "published": None, "summary": ""}
+        for title, link in links_from_page(source_url, html)
+    ]
+
+
+# ============================================================
 # NEWS COLLECTION
 # ============================================================
 
@@ -1188,12 +1256,13 @@ def collect_news(
                 url
             )
 
-            links = links_from_page(
-                url,
-                html,
-            )
+            entries = discover_news_entries(url, html)
 
-            for link_title, link_url in links[:700]:
+            for entry in entries[:700]:
+                link_title = entry.get("title", "")
+                link_url = entry.get("url", "")
+                feed_published = entry.get("published")
+                feed_summary = entry.get("summary", "")
 
                 # Cheap first-pass filter
                 quick_text = (
@@ -1229,9 +1298,7 @@ def collect_news(
                     or link_title
                 )
 
-                summary = article[
-                    "summary"
-                ]
+                summary = article["summary"] or feed_summary
 
                 body = article[
                     "body"
@@ -1271,6 +1338,7 @@ def collect_news(
 
                 published = (
                     article["published"]
+                    or feed_published
                     or extract_date(title + " " + summary)
                 )
 
