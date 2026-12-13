@@ -203,6 +203,17 @@ job_sources:
     details: "Five centre-wise ASLP positions (one at each centre); BASLP or higher with at least 2 years of relevant post-qualification experience; ₹50,000 per month; purely contractual for 11 months or until project closure. Email copy by 22 Dec 2026, 5:00 PM and signed hard copy by Speed Post by 23 Dec 2026, 5:00 PM. Application fee: ₹1,000 UR/EWS/OBC, ₹500 SC/ST; PwD exempt."
     deadline_override: "2026-12-23"
 
+  - name: "Chengalpattu District Health Society – Audiometric Technician"
+    url: "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf"
+    official: true
+    direct_document: true
+    government_only: true
+    level: "State"
+    deadline_override: "2026-12-19"
+    job_title: "Audiometric Technician – District Health Society, Chengalpattu"
+    location: "Chengalpattu District, Tamil Nadu"
+    details: "One temporary contractual Audiometric Technician post; Diploma in Audiometry; consolidated pay ₹15,000/month. Application period 10–19 Dec 2026; last date 19 Dec 2026 before 5:45 PM. Check the district notice for application procedure and eligibility."
+
   # National institutes and central government bodies
   - name: "AIISH Job Opportunities"
     url: "https://aiishmysore.in/others/job-opportunities"
