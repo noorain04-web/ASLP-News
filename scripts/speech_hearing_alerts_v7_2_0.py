@@ -1685,6 +1685,7 @@ def collect_jobs(config):
         try:
             candidate_links = []
             seen_links = set()
+            source_links = []
             if source.get("direct_document"):
                 candidate_links = [(name, url)]
             else:
