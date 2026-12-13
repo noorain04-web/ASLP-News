@@ -132,6 +132,23 @@ news_sources:
     url: "https://www.hearingtracker.com/"
     official: false
 
+  # Manufacturer product and professional newsrooms (company announcements are labelled)
+  - name: "Cochlear ProNews – Professional Updates"
+    url: "https://pronews.cochlear.com/"
+    official: true
+
+  - name: "Cochlear – Media Releases"
+    url: "https://www.cochlear.com/us/en/corporate/media-center/media-releases"
+    official: true
+
+  - name: "MED-EL – Press Releases"
+    url: "https://www.medel.com/press-room/press-list"
+    official: true
+
+  - name: "Advanced Bionics – Newsroom"
+    url: "https://www.advancedbionics.com/com/en/home/about-ab/f/newsroom"
+    official: true
+
 
   # ==============================
   # SPEECH-LANGUAGE PATHOLOGY & COMMUNICATION DISORDERS
