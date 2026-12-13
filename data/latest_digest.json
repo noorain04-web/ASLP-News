@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T22:36:00+05:30",
+  "windowDays": 7,
+  "conferenceWindowDays": 90,
+  "news": [
+    {
+      "title": "ASHA Releases 2027–2028 Advocacy Priorities",
+      "url": "https://www.asha.org/news/2026/asha-releases-20272028-advocacy-priorities/",
+      "source": "ASHA SLP News",
+      "sources": [
+        "ASHA SLP News"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Speech-Language Pathology",
+        "Professional Policy"
+      ],
+      "published": "2026-12-08",
+      "summary": "ASHA's two-year public policy agenda highlights payment and coverage, access to services across the lifespan, workforce sustainability, school-based services and responsible technology policy.",
+      "professionalRelevance": "Useful international policy signal for clinicians and professional bodies tracking reimbursement, service access, workforce and regulation."
+    },
+    {
+      "title": "ASHA Advocate: December 11, 2026",
+      "url": "https://www.asha.org/news/2026/asha-advocate-12112026/",
+      "source": "ASHA Advocacy News",
+      "sources": [
+        "ASHA Advocacy News"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Speech-Language Pathology",
+        "Audiology",
+        "Professional Policy"
+      ],
+      "published": "2026-12-11",
+      "summary": "The latest advocacy bulletin discusses the next steps for federal policy proposals, preparation for new SLP treatment-code changes in 2027, and expansion of the Audiology & Speech-Language Pathology Interstate Compact in the United States.",
+      "professionalRelevance": "US-specific policy and coding developments; relevant as an international comparator, not as Indian reimbursement or licensure rules."
+    },
+    {
+      "title": "Last Week in the ASHA Journals: November 30–December 6, 2026",
+      "url": "https://academy.pubs.asha.org/2026/12/last-week-in-the-asha-journals-november-30-december-6-2026/",
+      "source": "ASHA Journals Academy",
+      "sources": [
+        "ASHA Journals Academy"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Speech-Language Pathology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-07",
+      "summary": "A weekly research roundup includes work on pediatric hearing-health pathways, noise-exposure screening, low-gain hearing aids, cleft-related communication outcomes and voice disorders.",
+      "professionalRelevance": "A useful evidence scan across audiology and speech-language pathology; open the journal roundup for individual papers and methods."
+    }
+  ],
+  "conferences": [
+    {
+      "name": "International Conference on Hearing, Effective Communication and Swallowing (ICHECS 2027)",
+      "start": "2027-01-26",
+      "end": "2027-01-27",
+      "days_away": 44,
+      "location": "Online",
+      "organizer": "International Conference on Hearing, Effective Communication and Swallowing",
+      "url": "https://speechandhearingconference.com/",
+      "priority": 98
+    },
+    {
+      "name": "ISHACON 2027 – 58th Annual Conference of ISHA",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "days_away": 47,
+      "location": "Vizag Conventions, Visakhapatnam, Andhra Pradesh, India",
+      "organizer": "Indian Speech-Language and Hearing Association / APASLPA",
+      "url": "https://ishacon2027.com/",
+      "priority": 100
+    },
+    {
+      "name": "WSHA 2027 Annual Convention",
+      "start": "2027-02-04",
+      "end": "2027-02-05",
+      "days_away": 53,
+      "location": "The Ingleside Resort, Pewaukee, Wisconsin, USA",
+      "organizer": "Wisconsin Speech-Language Pathology and Audiology Association",
+      "url": "https://www.wisha.org/events/EventDetails.aspx?id=1115309",
+      "priority": 82
+    },
+    {
+      "name": "3rd Pancyprian Conference on Speech and Language Therapy",
+      "start": "2027-02-12",
+      "end": "2027-02-13",
+      "days_away": 61,
+      "location": "European University Cyprus, Nicosia, Cyprus",
+      "organizer": "Cyprus Association of Speech and Language Therapists",
+      "url": "https://slpconferencecy2027.com/",
+      "priority": 84
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Audiologist & Speech-Language Pathologist (ASLP) – CDEIC",
+      "institution": "Pt. Deendayal Upadhyaya National Institute for Persons with Physical Disabilities (PDUNIPPD)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
+      "deadline": "2026-12-23",
+      "governmentLevel": "Central",
+      "location": "PDUNIPPD New Delhi and CRCs at Lucknow, Varanasi, Srinagar and Jaipur",
+      "qualification": "BASLP or higher, with at least 2 years of relevant post-qualification experience.",
+      "details": "Five centre-wise ASLP positions (one at each centre); ₹50,000/month; purely contractual for 11 months or until project closure. Email copy by 22 Dec 2026, 5:00 PM and signed hard copy by Speed Post by 23 Dec 2026, 5:00 PM. Application fee: ₹1,000 UR/EWS/OBC, ₹500 SC/ST; PwD candidates exempt. Verify all instructions in the advertisement.",
+      "source": "PDUNIPPD official recruitment notice"
+    },
+    {
+      "title": "AIISH – JRF, Research Officer (Audiologist), Project Associate-I and Speech & Hearing Assistant/Technician",
+      "institution": "All India Institute of Speech and Hearing (AIISH), Mysuru",
+      "url": "https://aiishmysore.in/storage/files/advt-25.pdf",
+      "deadline": "2026-12-15",
+      "governmentLevel": "Central",
+      "location": "AIISH, Manasagangothri, Mysuru, Karnataka",
+      "qualification": "Post-specific: M.Sc. Audiology, BASLP-equivalent or Diploma in Speech and Hearing, depending on the post. Check the official advertisement.",
+      "details": "Five contractual project posts: two JRFs, one Research Officer (Audiologist), one Project Associate-I and one Speech & Hearing Assistant/Technician. Walk-in interview: 15 Dec 2026 at 10:00 AM; hard copy before 9:30 AM. Virtual applicants must email documents by 14 Dec 2026, 4:00 PM. Pay varies by post (₹25,000–₹52,000/month; HRA where applicable).",
+      "source": "AIISH official Advertisement No. 25/2026"
+    }
+  ],
+  "sourceHealth": {
+    "checked": 0,
+    "available": 0,
+    "unavailable": 0,
+    "news": {
+      "checked": 0,
+      "available": 0
+    },
+    "jobs": {
+      "checked": 0,
+      "available": 0
+    },
+    "sources": []
+  },
+  "editorialNote": "Launch snapshot manually checked against linked official or professional sources on 13 December 2026. Automated source-by-source health will populate after the next scheduled scan. Vacancies must be rechecked against the original notice before applying."
+}
