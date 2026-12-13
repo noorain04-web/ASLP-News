@@ -661,6 +661,7 @@ def init_database():
             ("ok", "INTEGER"),
             ("count", "INTEGER"),
             ("error", "TEXT"),
+            ("focus", "TEXT"),
         ]:
 
             if column not in source_columns:
@@ -802,6 +803,7 @@ def source_health(
     ok,
     count=0,
     error="",
+    focus="",
 ):
 
     timestamp = now_ist().isoformat()
@@ -864,6 +866,9 @@ def source_health(
                 """
             )
 
+        if "focus" not in columns:
+            con.execute("ALTER TABLE source_health ADD COLUMN focus TEXT")
+
         con.execute(
             """
             INSERT INTO source_health
@@ -873,16 +878,18 @@ def source_health(
                 checked,
                 ok,
                 count,
-                error
+                error,
+                focus
             )
-            VALUES (?, ?, ?, ?, ?, ?)
+            VALUES (?, ?, ?, ?, ?, ?, ?)
             ON CONFLICT(source)
             DO UPDATE SET
                 checked_at=excluded.checked_at,
                 checked=excluded.checked,
                 ok=excluded.ok,
                 count=excluded.count,
-                error=excluded.error
+                error=excluded.error,
+                focus=excluded.focus
             """,
             (
                 source,
@@ -891,6 +898,7 @@ def source_health(
                 int(ok),
                 int(count),
                 str(error)[:1500],
+                str(focus)[:250],
             ),
         )
 
@@ -1221,6 +1229,26 @@ def discover_news_entries(source_url, html):
 
 
 # ============================================================
+# SOURCE FOCUS CLASSIFICATION
+# ============================================================
+
+def source_focus(name, url=""):
+    value = normalize(str(name) + " " + str(url))
+    groups = [
+        ("Vestibular", ["barany", "vestibular", "dizziness", "balance", "neuropt"]),
+        ("Tinnitus", ["tinnitus", "ata.org"]),
+        ("Dysphagia & feeding", ["dysphagia", "swallow", "feeding", "iddsi"]),
+        ("AAC", ["aac", "augmentative", "alternative communication", "communication matters", "atia"]),
+        ("Research & technology", ["pubmed", "clinicaltrials", "nidcd", "nih", "fda", "ieee", "cochrane", "technology", "research"]),
+        ("Professional policy", ["rci", "ncahp", "depwd", "gazette", "pib", "ministry", "policy", "advocacy", "asha", "rcslt"]),
+        ("Audiology & hearing", ["audiology", "hearing", "hhtm", "aaa", "bsa"]),
+        ("Speech-language pathology", ["speech", "slp", "asha", "rcslt", "aiish"]),
+    ]
+    matched = [label for label, terms in groups if any(normalize(term) in value for term in terms)]
+    return ", ".join(dict.fromkeys(matched)) or "General ASLP"
+
+
+# ============================================================
 # NEWS COLLECTION
 # ============================================================
 
@@ -1428,6 +1456,7 @@ def collect_news(
                 name,
                 True,
                 accepted,
+                focus=source_focus(name, url),
             )
 
         except Exception as exc:
@@ -1437,6 +1466,7 @@ def collect_news(
                 False,
                 0,
                 str(exc),
+                focus=source_focus(name, url),
             )
 
     # Deduplicate by canonical URL and near-identical titles.
@@ -1471,7 +1501,28 @@ def collect_news(
         best["sources"] = list(dict.fromkeys(item.get("source", "") for item in cluster if item.get("source")))
         final.append(best)
     final.sort(key=lambda x: (x.get("score", 0), x.get("published") or now_ist()), reverse=True)
-    return final[:MAX_NEWS]
+
+    # Reserve space for specialist topics so general/high-volume sources do not dominate.
+    priority_topics = [
+        "Vestibular", "Tinnitus", "Dysphagia / Feeding", "AAC",
+        "Research / AI / Technology", "Professional Policy",
+    ]
+    selected = []
+    selected_keys = set()
+    for topic in priority_topics:
+        topic_items = [item for item in final if topic in item.get("topics", [])]
+        for item in topic_items[:3]:
+            key = item.get("key") or hash_key(item.get("url", ""))
+            if key not in selected_keys and len(selected) < MAX_NEWS:
+                selected.append(item)
+                selected_keys.add(key)
+    for item in final:
+        key = item.get("key") or hash_key(item.get("url", ""))
+        if key not in selected_keys and len(selected) < MAX_NEWS:
+            selected.append(item)
+            selected_keys.add(key)
+    selected.sort(key=lambda x: (x.get("score", 0), x.get("published") or now_ist()), reverse=True)
+    return selected[:MAX_NEWS]
 
 
 # ============================================================
@@ -1847,9 +1898,9 @@ def collect_jobs(config):
                 })
                 accepted += 1
 
-            source_health("JOB:" + name, True, accepted)
+            source_health("JOB:" + name, True, accepted, focus="Government vacancies")
         except Exception as exc:
-            source_health("JOB:" + name, False, 0, str(exc))
+            source_health("JOB:" + name, False, 0, str(exc), focus="Government vacancies")
 
     unique = {}
     for job in jobs:
@@ -2051,7 +2102,7 @@ def source_health_report():
         if RUN_STARTED_AT:
             rows = con.execute(
                 """
-                SELECT source, checked_at, ok, count, error
+                SELECT source, checked_at, ok, count, error, focus
                 FROM source_health
                 WHERE checked_at >= ?
                 ORDER BY source
@@ -2060,13 +2111,13 @@ def source_health_report():
             ).fetchall()
         else:
             rows = con.execute(
-                "SELECT source, checked_at, ok, count, error FROM source_health ORDER BY source"
+                "SELECT source, checked_at, ok, count, error, focus FROM source_health ORDER BY source"
             ).fetchall()
     finally:
         con.close()
 
     sources = []
-    for source, checked_at, ok, count, error in rows:
+    for source, checked_at, ok, count, error, focus in rows:
         kind = "jobs" if str(source).startswith("JOB:") else "news"
         sources.append({
             "name": str(source).removeprefix("JOB:"),
@@ -2075,6 +2126,7 @@ def source_health_report():
             "available": bool(ok),
             "itemsFound": int(count or 0),
             "error": (error or "")[:300],
+            "focus": focus or "General ASLP",
         })
     news = [x for x in sources if x["type"] == "news"]
     jobs = [x for x in sources if x["type"] == "jobs"]
