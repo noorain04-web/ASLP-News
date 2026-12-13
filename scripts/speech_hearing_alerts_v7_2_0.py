@@ -1327,7 +1327,7 @@ def research_call_source(source_name, source_url):
         "dbtepromis.nic.in", "dbtindia.gov.in", "birac.nic.in",
         "indiascienceandtechnology.gov.in", "gov.in", "nic.in",
     ]
-    return any(domain in value for domain in trusted_domains)
+    return any(normalize(domain) in value for domain in trusted_domains)
 
 
 def extract_call_headline(article_body, fallback):
@@ -1496,6 +1496,7 @@ def collect_news(
                     article["published"]
                     or feed_published
                     or extract_date(title + " " + summary)
+                    or (extract_date(body) if call_notice else None)
                 )
 
                 if not published:
