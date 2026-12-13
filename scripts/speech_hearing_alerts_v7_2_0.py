@@ -1592,10 +1592,7 @@ def collect_news(
                     title
                 )
 
-                if was_seen(
-                    item["key"]
-                ):
-
+                if was_seen(item["key"]) and not active_funding_call:
                     continue
 
                 candidates.append(
