@@ -301,7 +301,7 @@ news_sources:
     official: true
 
   - name: "BIRAC – Calls and Funding Opportunities"
-    url: "https://birac.nic.in/cfp.php"
+    url: "https://www.birac.nic.in/cfp.php/birac_supported_projects.php"
     official: true
 
   - name: "India Science and Technology – Ongoing Calls for Proposals"
