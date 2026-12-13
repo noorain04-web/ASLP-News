@@ -24,6 +24,40 @@
       "professionalRelevance": "US-specific policy and coding developments; relevant as an international comparator, not as Indian reimbursement or licensure rules."
     },
     {
+      "title": "Starkey CTO Dr. Achin Bhowmik Elected Fellow of the National Academy of Inventors",
+      "url": "https://www.audiologyonline.com/releases/starkey-cto-dr-achin-bhowmik-29910",
+      "source": "AudiologyOnline",
+      "sources": [
+        "AudiologyOnline – Press Releases"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-10",
+      "summary": "Starkey announced that its chief technology officer, Dr. Achin Bhowmik, has been elected a Fellow of the National Academy of Inventors, recognising contributions in AI, sensory augmentation and health technology.",
+      "professionalRelevance": "An industry and innovation signal for hearing technology; this is an institutional recognition, not evidence of a new clinically validated device or treatment."
+    },
+    {
+      "title": "Serenity Medical Receives FDA Authorization for Randomized Trial of Pulsatile Tinnitus Treatment",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/serenity-medical-pulsatile-tinnitus-trial/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Professional Policy"
+      ],
+      "published": "2026-12-09",
+      "summary": "The FDA has authorised a pivotal randomised trial of a venous sinus stent for selected patients with severe pulsatile tinnitus associated with venous sinus stenosis. The device remains investigational; trial authorisation is not approval for routine clinical use.",
+      "professionalRelevance": "Reinforces the importance of identifying heartbeat-synchronous tinnitus and arranging appropriate medical evaluation rather than treating all tinnitus as primary subjective tinnitus."
+    },
+    {
       "title": "ASHA Releases 2027–2028 Advocacy Priorities",
       "url": "https://www.asha.org/news/2026/asha-releases-20272028-advocacy-priorities/",
       "source": "ASHA SLP News",
@@ -39,6 +73,57 @@
       "published": "2026-12-08",
       "summary": "ASHA's two-year public policy agenda highlights payment and coverage, access to services across the lifespan, workforce sustainability, school-based services and responsible technology policy.",
       "professionalRelevance": "Useful international policy signal for clinicians and professional bodies tracking reimbursement, service access, workforce and regulation."
+    },
+    {
+      "title": "Can Hearables Help Detect Cognitive Decline? New Research Explores the Possibility",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearables-cognitive-impairment-auditory/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-08",
+      "summary": "A small pilot study explored central auditory tests delivered through research-grade in-ear devices in adults with Alzheimer’s-related cognitive impairment. Dichotic listening measures showed the strongest association after adjustment, but the sample was only 20 participants and the device is not a validated commercial screening tool.",
+      "professionalRelevance": "Relevant to CAPD/central auditory assessment and the hearing–cognition interface. Treat as early-stage research, not a clinical diagnostic method."
+    },
+    {
+      "title": "American Hearing Research Foundation Awards Nearly $600,000 for 11 Hearing and Balance Studies",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/ahrf-awards-hearing-balance/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-08",
+      "summary": "The 2027 research grants support studies on bilateral vestibular dysfunction and experimental vestibular implants, stress-related tinnitus, age-related balance, noise-induced hearing loss and ototoxicity.",
+      "professionalRelevance": "Useful research watch across vestibular rehabilitation, tinnitus, hearing conservation and ototoxicity."
+    },
+    {
+      "title": "Vertigo in Multiple Sclerosis",
+      "url": "https://www.audiology.org/vertigo-in-multiple-sclerosis/",
+      "source": "American Academy of Audiology",
+      "sources": [
+        "AAA – Newsroom"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-08",
+      "summary": "A review of a 123-case meta-analysis highlights central vestibular pathways as potential contributors to vertigo in multiple sclerosis. Oculomotor findings may help distinguish central from peripheral presentations.",
+      "professionalRelevance": "A practical reminder for vestibular audiology: include oculomotor and neurological red flags in assessment and avoid assuming all vertigo is peripheral."
     },
     {
       "title": "Last Week in the ASHA Journals: November 30–December 6, 2026",
@@ -76,6 +161,23 @@
       "published": "2026-12-07",
       "summary": "The Ministry announced a unified digital registration system under the NCAHP framework, covering 57 allied and healthcare professions. It supports online applications, digital verification and QR-code registration certificates; initial rollout is in Gujarat, Karnataka and Himachal Pradesh.",
       "professionalRelevance": "Important national regulatory development for ASLPs. Check the portal and applicable State Council/NCAHP instructions for profession-specific eligibility and rollout before treating registration as available in every State."
+    },
+    {
+      "title": "Low-Dose Gene Therapy Improves Hearing and Partially Restores Cochlear Synaptic Function",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearing-loss-gene-therapy-low-dose-otof/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-07",
+      "summary": "An eight-participant single-arm trial of targeted OTOF gene therapy reported improved objective hearing measures and partial electrophysiological evidence of cochlear synaptic recovery. Functional speech outcomes varied, and longer follow-up is needed.",
+      "professionalRelevance": "Important emerging development in genetic hearing loss and future rehabilitation pathways; not a replacement for established cochlear-implant and habilitation pathways."
     }
   ],
   "conferences": [
@@ -202,5 +304,5 @@
     },
     "sources": []
   },
-  "editorialNote": "Launch snapshot manually checked against linked official or professional sources on 13 December 2026. Automated source-by-source health will populate after the next scheduled scan. State and central vacancies are filtered for relevant ASLP, audiology, speech-language and hearing-care roles. Always recheck the original notice before applying."
+  "editorialNote": "Launch snapshot manually checked against linked official or professional sources on 13 December 2026. Automated source-by-source health will populate after the next scheduled scan. State and central vacancies are filtered for relevant ASLP, audiology, speech-language and hearing-care roles. Always recheck the original notice before applying. Specialist professional-source coverage now includes HHTM, AAA, ASHA, AudiologyOnline, SpeechPathology.com and RCSLT. Industry announcements are labelled as such and are not presented as clinical evidence."
 }
