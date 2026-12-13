@@ -276,6 +276,39 @@ news_sources:
     url: "https://www.nidcd.nih.gov/research"
     official: true
 
+  - name: "ICMR – Calls for Proposals and Extramural Grants"
+    url: "https://www.icmr.gov.in/call-for-proposals"
+    official: true
+
+  - name: "ICMR – e-PMS Research Project Announcements"
+    url: "https://epms.icmr.org.in/"
+    official: true
+
+  - name: "Department of Health Research – DHR e-PMS Calls and Schemes"
+    url: "https://schemes.dhr.gov.in/"
+    official: true
+
+  - name: "Anusandhan National Research Foundation – Funding Calls"
+    url: "https://www.anrfonline.in/ANRF/HomePage"
+    official: true
+
+  - name: "Department of Science and Technology – Calls for Proposals"
+    url: "https://www.dst.gov.in/offerings/call-for-proposals"
+    official: true
+
+  - name: "Department of Biotechnology – eProMIS Research Funding"
+    url: "https://www.dbtepromis.nic.in/"
+    official: true
+
+  - name: "BIRAC – Calls and Funding Opportunities"
+    url: "https://birac.nic.in/cfp.php"
+    official: true
+
+  - name: "India Science and Technology – Ongoing Calls for Proposals"
+    url: "https://www.indiascienceandtechnology.gov.in/latest-updates"
+    official: true
+
+
   - name: "NIH – Research News Releases"
     url: "https://www.nih.gov/news-events/news-releases"
     official: true
