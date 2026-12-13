@@ -178,6 +178,70 @@
       "published": "2026-12-07",
       "summary": "An eight-participant single-arm trial of targeted OTOF gene therapy reported improved objective hearing measures and partial electrophysiological evidence of cochlear synaptic recovery. Functional speech outcomes varied, and longer follow-up is needed.",
       "professionalRelevance": "Important emerging development in genetic hearing loss and future rehabilitation pathways; not a replacement for established cochlear-implant and habilitation pathways."
+    },
+    {
+      "title": "ICMR ANVESHAN Extramural Grants 2027 – Small Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Open investigator-initiated grant call for research in medicine, public health and allied disciplines. The priority areas include neurological disorders, ENT conditions, early child development, ageing, disability and rehabilitation—areas where well-designed multidisciplinary ASLP-led or ASLP co-investigator projects may be relevant. Funding: ₹10 lakh to less than ₹2 crore; project duration up to 3 years. Principal Investigator and institutional eligibility conditions apply.",
+      "professionalRelevance": "Potentially relevant to ASLP research in communication disorders, neurorehabilitation, hearing, child development and disability. Check the call document for PI/institution eligibility and required multidisciplinary expertise.",
+      "region": "India",
+      "score": 28,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
+    },
+    {
+      "title": "ICMR NISCHAYAK ANVESHAN Extramural Grants 2027 – Intermediate Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962811_3_intermediatenischayakanveshangrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Investigator-initiated intermediate research grant for medical, public-health and allied-discipline projects. Priority areas include neurological disorders, ENT conditions, early child development, ageing, disability and rehabilitation. Funding: ₹2 crore to less than ₹8 crore; duration up to 4 years. This is suited to substantial, multidisciplinary institutional research programmes; PI and institutional eligibility requirements apply.",
+      "professionalRelevance": "Potentially relevant to large collaborative ASLP research programmes involving communication, hearing, neurorehabilitation, child development or disability. The call requires strong institutional capacity and a multidisciplinary team.",
+      "region": "India",
+      "score": 27,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
+    },
+    {
+      "title": "ICMR Follow-on ANVESHAN Extramural Grants 2027 – Small Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962863_2_smallanveshanfollowongrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Follow-on small extramural grant for taking promising research leads from previous ICMR-funded projects towards translation or the next stage of development. Relevant teams may consider ASLP-related work in neurological disorders, ENT, child development, ageing, disability and rehabilitation if the prior ICMR project meets the call criteria. Deadline: 20 January 2027, 5:00 PM IST.",
+      "professionalRelevance": "Relevant only to teams with qualifying prior ICMR-funded research and demonstrable outcomes with translation potential. Verify prior-project and PI eligibility in the official call.",
+      "region": "India",
+      "score": 26,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
+    },
+    {
+      "title": "ICMR Follow-on NISCHAYAK ANVESHAN Extramural Grants 2027 – Intermediate Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962653_4_intermediatenischayakanveshanfollowongrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Follow-on intermediate grant to advance high-impact research leads generated through earlier ICMR-funded projects. The programme supports multidisciplinary health research and may be relevant to established ASLP-linked projects addressing neurological disorders, ENT conditions, early child development, ageing, disability or rehabilitation. Deadline: 20 January 2027, 5:00 PM IST.",
+      "professionalRelevance": "For teams with significant outcomes from a previous ICMR project and a credible translational pathway. Check the scheme's eligibility, budget and institutional requirements before preparing a proposal.",
+      "region": "India",
+      "score": 25,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
     }
   ],
   "conferences": [
@@ -304,5 +368,5 @@
     },
     "sources": []
   },
-  "editorialNote": "Launch snapshot manually checked against linked official or professional sources on 13 December 2026. Automated source-by-source health will populate after the next scheduled scan. State and central vacancies are filtered for relevant ASLP, audiology, speech-language and hearing-care roles. Always recheck the original notice before applying. Specialist professional-source coverage now includes HHTM, AAA, ASHA, AudiologyOnline, SpeechPathology.com and RCSLT. Industry announcements are labelled as such and are not presented as clinical evidence."
+  "editorialNote": "Includes dated, relevant and non-duplicate clinical, research, policy and funding-call updates. Research opportunities are included only when an ASLP-related clinical/research area or broad allied-health eligibility is evident; follow-on grants are labelled for prior-grant holders. Vacancies are listed only while their application deadline is open. Always verify the original call and institutional eligibility."
 }
