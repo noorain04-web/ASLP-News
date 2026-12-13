@@ -119,10 +119,6 @@ news_sources:
     url: "https://www.audiologyonline.com/articles/"
     official: false
 
-  - name: "AudiologyOnline – Continuing Education"
-    url: "https://www.audiologyonline.com/ceus/"
-    official: false
-
 
   # ==============================
   # HEARING TECHNOLOGY
@@ -177,6 +173,172 @@ news_sources:
 
   - name: "Vestibular Disorders Association"
     url: "https://vestibular.org/"
+    official: true
+
+
+  # ==============================
+  # VESTIBULAR MEDICINE & BALANCE
+  # ==============================
+
+  - name: "Bárány Society – Vestibular Medicine and Research"
+    url: "https://www.thebaranysociety.org/"
+    official: true
+
+  - name: "Bárány Society – ICVD Consensus Documents"
+    url: "https://www.thebaranysociety.org/icvd-consensus-documents/"
+    official: true
+
+  - name: "Vestibular Disorders Association – Research"
+    url: "https://vestibular.org/article/get-involved/participate-in-research/current-research/"
+    official: true
+
+  - name: "Journal of Vestibular Research"
+    url: "https://content.iospress.com/journals/journal-of-vestibular-research"
+    official: false
+
+  - name: "Academy of Neurologic Physical Therapy – Vestibular Rehabilitation"
+    url: "https://www.neuropt.org/"
+    official: true
+
+
+  # ==============================
+  # TINNITUS
+  # ==============================
+
+  - name: "American Tinnitus Association"
+    url: "https://www.ata.org/"
+    official: true
+
+  - name: "AAO-HNS – Tinnitus Clinical Practice Guidelines"
+    url: "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/cpg-tinnitus-update/"
+    official: true
+
+  - name: "VA/DoD – Tinnitus Clinical Practice Guideline"
+    url: "https://healthquality.va.gov/HEALTHQUALITY/guidelines/CD/tinnitus/"
+    official: true
+
+
+  # ==============================
+  # DYSPHAGIA & FEEDING
+  # ==============================
+
+  - name: "ASHA – Adult Dysphagia Practice Portal"
+    url: "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/"
+    official: true
+
+  - name: "ASHA – Pediatric Feeding and Swallowing"
+    url: "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/"
+    official: true
+
+  - name: "ASHA – Dysphagia Evidence Maps"
+    url: "https://apps.asha.org/EvidenceMaps/"
+    official: true
+
+  - name: "International Dysphagia Diet Standardisation Initiative"
+    url: "https://www.iddsi.org/"
+    official: true
+
+  - name: "Dysphagia Research Society"
+    url: "https://www.dysphagiaresearch.org/"
+    official: true
+
+  - name: "RCSLT – Eating, Drinking and Swallowing"
+    url: "https://www.rcslt.org/speech-and-language-therapy/clinical-information/eating-drinking-and-swallowing/"
+    official: true
+
+
+  # ==============================
+  # AUGMENTATIVE & ALTERNATIVE COMMUNICATION
+  # ==============================
+
+  - name: "ASHA – AAC Practice Portal"
+    url: "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"
+    official: true
+
+  - name: "ISAAC – AAC News"
+    url: "https://isaac-online.org/english/news/"
+    official: true
+
+  - name: "Communication Matters – AAC News and Resources"
+    url: "https://www.communicationmatters.org.uk/"
+    official: true
+
+  - name: "Assistive Technology Industry Association"
+    url: "https://www.atia.org/"
+    official: true
+
+
+  # ==============================
+  # RESEARCH, DIGITAL HEALTH & TECHNOLOGY
+  # ==============================
+
+  - name: "NIDCD – Research"
+    url: "https://www.nidcd.nih.gov/research"
+    official: true
+
+  - name: "NIH – Research News Releases"
+    url: "https://www.nih.gov/news-events/news-releases"
+    official: true
+
+  - name: "PubMed – Speech, Language, Hearing and Balance Research"
+    url: "https://pubmed.ncbi.nlm.nih.gov/"
+    official: true
+
+  - name: "ClinicalTrials.gov – Clinical Studies"
+    url: "https://clinicaltrials.gov/"
+    official: true
+
+  - name: "FDA – Medical Devices"
+    url: "https://www.fda.gov/medical-devices"
+    official: true
+
+  - name: "IEEE Engineering in Medicine and Biology Society"
+    url: "https://www.embs.org/"
+    official: true
+
+  - name: "Cochrane – Evidence"
+    url: "https://www.cochrane.org/evidence"
+    official: true
+
+
+  # ==============================
+  # PROFESSIONAL POLICY, REGULATION & ADVOCACY
+  # ==============================
+
+  - name: "RCI – Circulars and Notifications"
+    url: "https://rehabcouncil.nic.in/document-category/circulars-notifications/"
+    official: true
+
+  - name: "NCAHP – National Commission for Allied and Healthcare Professions"
+    url: "https://ncahp.abdm.gov.in/"
+    official: true
+
+  - name: "DEPwD – Notifications"
+    url: "https://depwd.gov.in/en/notifications/"
+    official: true
+
+  - name: "Ministry of Health and Family Welfare"
+    url: "https://www.mohfw.gov.in/"
+    official: true
+
+  - name: "eGazette of India"
+    url: "https://egazette.gov.in/"
+    official: true
+
+  - name: "PIB – Health and Social Justice Releases"
+    url: "https://pib.gov.in/"
+    official: true
+
+  - name: "WHO – Assistive Technology"
+    url: "https://www.who.int/health-topics/assistive-technology"
+    official: true
+
+  - name: "ASHA – Advocacy and Policy"
+    url: "https://www.asha.org/advocacy/"
+    official: true
+
+  - name: "RCSLT – Policy and Influencing"
+    url: "https://www.rcslt.org/policy-and-influencing/"
     official: true
 
 
