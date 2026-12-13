@@ -188,6 +188,16 @@ job_sources:
     government_only: true
     level: "Central"
 
+  - name: "PDUNIPPD CDEIC ASLP Recruitment – Advertisement 01/2026"
+    url: "https://pdunippd.nic.in/notice/applications-are-invited-for-the-various-posts-at-cdeic/"
+    official: true
+    direct_document: true
+    government_only: true
+    level: "Central"
+    job_title: "Audiologist & Speech-Language Pathologist (ASLP) – CDEIC"
+    location: "PDUNIPPD New Delhi and CRCs at Lucknow, Varanasi, Srinagar and Jaipur"
+    details: "Five centre-wise ASLP positions (one at each centre); BASLP or higher with at least 2 years of relevant post-qualification experience; ₹50,000 per month; purely contractual for 11 months or until project closure. Email copy by 22 Dec 2026, 5:00 PM and signed hard copy by Speed Post by 23 Dec 2026, 5:00 PM. Application fee: ₹1,000 UR/EWS/OBC, ₹500 SC/ST; PwD exempt."
+
   # National institutes and central government bodies
   - name: "AIISH Job Opportunities"
     url: "https://aiishmysore.in/others/job-opportunities"
