@@ -107,10 +107,6 @@ news_sources:
     url: "https://www.audiology.org/news-and-publications/newsroom/"
     official: true
 
-  - name: "AAA – Clinical Practice & Professional Resources"
-    url: "https://www.audiology.org/practice-resources/"
-    official: true
-
   - name: "AudiologyOnline – Press Releases"
     url: "https://www.audiologyonline.com/releases/"
     official: false
@@ -146,12 +142,12 @@ news_sources:
   # ==============================
 
   - name: "ASHA – Speech-Language Pathology News"
-    url: "https://www.asha.org/news/speech-language-pathology-news/"
+    url: "https://www.asha.org/news/slp-news/"
     official: true
 
-  - name: "ASHA – Practice Portal Updates"
-    url: "https://www.asha.org/practice-portal/"
-    official: true
+  - name: "SpeechPathology.com – Clinical Articles"
+    url: "https://www.speechpathology.com/articles/"
+    official: false
 
   - name: "RCSLT – News"
     url: "https://www.rcslt.org/news/"
