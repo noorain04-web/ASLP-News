@@ -1743,7 +1743,9 @@ def collect_jobs(config):
                         "government of india", "ministry", "aiims", "pgimer",
                         "nimhans", "national institute", "state health society",
                         "district health society", "government of tamil nadu",
-                        "chengalpattu district",
+                        "chengalpattu district", "national health mission",
+                        "ut administration", "government of karnataka",
+                        "district health and family welfare society",
                     ]
                     if not any(term in employer_text for term in public_employer_terms):
                         continue
