@@ -283,7 +283,8 @@ TOPICS = {
         "speech and language therapy", "speech therapy",
     ],
     "Professional Policy": [
-        "advocacy", "workforce", "service delivery", "coverage", "payment policy",
+        "asha advocate", "advocacy", "policy priorities", "workforce",
+        "service delivery", "coverage", "payment policy",
         "scope of practice",
         "professional standard",
         "clinical guideline",
@@ -1268,9 +1269,7 @@ def collect_news(
 
                 published = (
                     article["published"]
-                    or extract_date(
-                        combined
-                    )
+                    or extract_date(title + " " + summary)
                 )
 
                 if not published:
