@@ -172,7 +172,8 @@ function renderAll(){
  $('heroDate').textContent=fmtDate(date);
  $('updatedLabel').innerHTML='Updated<br>'+esc(digest.updatedAt?new Date(digest.updatedAt).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Awaiting scan');
  $('statNews').textContent=(digest.news||[]).length;
- $('heroSummary').textContent=(digest.news||[]).length+' relevant updates · '+(digest.conferences||[]).length+' upcoming conferences · '+(digest.jobs||[]).length+' public vacancies in this snapshot.';
+ const indiaNews=(digest.news||[]).filter(item=>regionOf(item)==='India').length;
+ $('heroSummary').textContent=(digest.news||[]).length+' relevant updates · '+(digest.conferences||[]).length+' upcoming conferences · '+(digest.jobs||[]).length+' public vacancies. '+(indiaNews?'Includes '+indiaNews+' India-specific news update(s).':'No India-specific news item met the 7-day verification standard; Indian vacancies and conferences are listed separately.');
  renderNews();renderConferences();renderJobs();renderSources();
 }
 async function loadDigest(){
