@@ -1449,25 +1449,6 @@ KNOWN_CONFERENCES = [
     },
 
 
-        "start":
-            "2027-01-29",
-
-        "end":
-            "2027-01-31",
-
-        "location":
-            "Visakhapatnam, Andhra Pradesh, India",
-
-        "organizer":
-            "Indian Speech-Language and Hearing Association",
-
-        "url":
-            "https://ishacon2027.com/",
-
-        "priority":
-            100,
-    },
-
     {
         "name":
             "AAA Annual Convention 2027",
