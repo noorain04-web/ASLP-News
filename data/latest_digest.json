@@ -6,23 +6,6 @@
   "conferenceWindowDays": 90,
   "news": [
     {
-      "title": "ASHA Releases 2027–2028 Advocacy Priorities",
-      "url": "https://www.asha.org/news/2026/asha-releases-20272028-advocacy-priorities/",
-      "source": "ASHA SLP News",
-      "sources": [
-        "ASHA SLP News"
-      ],
-      "official": true,
-      "region": "International",
-      "topics": [
-        "Speech-Language Pathology",
-        "Professional Policy"
-      ],
-      "published": "2026-12-08",
-      "summary": "ASHA's two-year public policy agenda highlights payment and coverage, access to services across the lifespan, workforce sustainability, school-based services and responsible technology policy.",
-      "professionalRelevance": "Useful international policy signal for clinicians and professional bodies tracking reimbursement, service access, workforce and regulation."
-    },
-    {
       "title": "ASHA Advocate: December 11, 2026",
       "url": "https://www.asha.org/news/2026/asha-advocate-12112026/",
       "source": "ASHA Advocacy News",
@@ -41,6 +24,23 @@
       "professionalRelevance": "US-specific policy and coding developments; relevant as an international comparator, not as Indian reimbursement or licensure rules."
     },
     {
+      "title": "ASHA Releases 2027–2028 Advocacy Priorities",
+      "url": "https://www.asha.org/news/2026/asha-releases-20272028-advocacy-priorities/",
+      "source": "ASHA SLP News",
+      "sources": [
+        "ASHA SLP News"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Speech-Language Pathology",
+        "Professional Policy"
+      ],
+      "published": "2026-12-08",
+      "summary": "ASHA's two-year public policy agenda highlights payment and coverage, access to services across the lifespan, workforce sustainability, school-based services and responsible technology policy.",
+      "professionalRelevance": "Useful international policy signal for clinicians and professional bodies tracking reimbursement, service access, workforce and regulation."
+    },
+    {
       "title": "Last Week in the ASHA Journals: November 30–December 6, 2026",
       "url": "https://academy.pubs.asha.org/2026/12/last-week-in-the-asha-journals-november-30-december-6-2026/",
       "source": "ASHA Journals Academy",
@@ -57,6 +57,25 @@
       "published": "2026-12-07",
       "summary": "A weekly research roundup includes work on pediatric hearing-health pathways, noise-exposure screening, low-gain hearing aids, cleft-related communication outcomes and voice disorders.",
       "professionalRelevance": "A useful evidence scan across audiology and speech-language pathology; open the journal roundup for individual papers and methods."
+    },
+    {
+      "title": "MoHFW launches Swasthya Sangam digital registration system for allied and healthcare professionals",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346613&lang=1&reg=1",
+      "source": "Press Information Bureau – Ministry of Health and Family Welfare",
+      "sources": [
+        "Press Information Bureau"
+      ],
+      "official": true,
+      "region": "India",
+      "topics": [
+        "Professional Policy",
+        "Audiology",
+        "Speech-Language Pathology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-07",
+      "summary": "The Ministry announced a unified digital registration system under the NCAHP framework, covering 57 allied and healthcare professions. It supports online applications, digital verification and QR-code registration certificates; initial rollout is in Gujarat, Karnataka and Himachal Pradesh.",
+      "professionalRelevance": "Important national regulatory development for ASLPs. Check the portal and applicable State Council/NCAHP instructions for profession-specific eligibility and rollout before treating registration as available in every State."
     }
   ],
   "conferences": [
@@ -114,6 +133,17 @@
       "source": "AIISH official Advertisement No. 25/2026"
     },
     {
+      "title": "Audiologist – District Health and Family Welfare Society, Mysuru",
+      "institution": "Government of Karnataka – National Health Mission, Mysuru District",
+      "url": "https://cdn.s3waas.gov.in/s30d3180d672e08b4c5312dcdafdf6ef36/uploads/2026/12/17966379518398.pdf",
+      "deadline": "2026-12-16",
+      "governmentLevel": "State",
+      "location": "Mysuru District, Karnataka",
+      "qualification": "Degree in Audiology and Speech-Language Pathology / B.Sc. Speech & Hearing with RCI-recognised certificate; minimum one year of experience; age up to 45 years.",
+      "details": "One temporary contractual Audiologist post under NHM NPPCD. Apply in person at the District Health and Family Welfare Office, Nazarabad, Mysuru, by 16 Dec 2026. No application fee; salary as per NHM HR Annexure 2026–27. Kannada and English language ability required.",
+      "source": "Government of Karnataka official recruitment notification"
+    },
+    {
       "title": "Audiometric Technician – District Health Society, Chengalpattu",
       "institution": "District Health Society, Chengalpattu District, Government of Tamil Nadu",
       "url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
@@ -123,6 +153,17 @@
       "qualification": "Diploma in Audiometry.",
       "details": "One temporary contractual Audiometric Technician post; consolidated pay ₹15,000/month. Application period 10–19 Dec 2026; last date 19 Dec 2026 before 5:45 PM. Check the district notice for the complete application procedure and eligibility.",
       "source": "Chengalpattu District official recruitment notice"
+    },
+    {
+      "title": "Audiologist cum Speech Therapist – DEIC, Daman",
+      "institution": "National Health Mission, UT of Dadra & Nagar Haveli and Daman & Diu",
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612031742406965.pdf",
+      "deadline": "2026-12-19",
+      "governmentLevel": "State",
+      "location": "Daman, UT of Dadra & Nagar Haveli and Daman & Diu",
+      "qualification": "B.Sc. in Speech, Language & Hearing Science.",
+      "details": "One short-term contractual post under NHM; ₹25,000/month. Walk-in interview on 19 Dec 2026 at 10:00 AM; report at 9:00 AM for document verification. Venue: Conference Hall, NAMO Hospital, Daman.",
+      "source": "NHM DNHDD official recruitment advertisement"
     },
     {
       "title": "Audiologist & Speech-Language Pathologist (ASLP) – CDEIC",
