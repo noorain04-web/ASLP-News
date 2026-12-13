@@ -76,6 +76,59 @@ news_sources:
 
 
   # ==============================
+  # SPECIALIST AUDIOLOGY & HEARING HEALTH NEWSROOMS
+  # ==============================
+
+  - name: "HHTM – Hearing News Watch"
+    url: "https://hearinghealthmatters.org/hearing-news-watch/"
+    official: false
+
+  - name: "HHTM – Hearing Technologies"
+    url: "https://hearinghealthmatters.org/hearing-technologies/"
+    official: false
+
+  - name: "HHTM – Dizziness Depot"
+    url: "https://hearinghealthmatters.org/dizziness-depot/"
+    official: false
+
+  - name: "HHTM – Tinnitus Education Corner"
+    url: "https://hearinghealthmatters.org/tinnitus-education-corner/"
+    official: false
+
+  - name: "HHTM – Hearing Economics"
+    url: "https://hearinghealthmatters.org/hearing-economics/"
+    official: false
+
+  - name: "HHTM – Hear in Private Practice"
+    url: "https://hearinghealthmatters.org/hear-in-private-practice/"
+    official: false
+
+  - name: "AAA – Newsroom"
+    url: "https://www.audiology.org/news-and-publications/newsroom/"
+    official: true
+
+  - name: "AAA – Clinical Practice & Professional Resources"
+    url: "https://www.audiology.org/practice-resources/"
+    official: true
+
+  - name: "AudiologyOnline – Press Releases"
+    url: "https://www.audiologyonline.com/releases/"
+    official: false
+
+  - name: "AudiologyOnline – AO News"
+    url: "https://www.audiologyonline.com/releases/ao-news/"
+    official: false
+
+  - name: "AudiologyOnline – Clinical Articles"
+    url: "https://www.audiologyonline.com/articles/"
+    official: false
+
+  - name: "AudiologyOnline – Continuing Education"
+    url: "https://www.audiologyonline.com/ceus/"
+    official: false
+
+
+  # ==============================
   # HEARING TECHNOLOGY
   # ==============================
 
@@ -86,6 +139,31 @@ news_sources:
   - name: "Hearing Tracker"
     url: "https://www.hearingtracker.com/"
     official: false
+
+
+  # ==============================
+  # SPEECH-LANGUAGE PATHOLOGY & COMMUNICATION DISORDERS
+  # ==============================
+
+  - name: "ASHA – Speech-Language Pathology News"
+    url: "https://www.asha.org/news/speech-language-pathology-news/"
+    official: true
+
+  - name: "ASHA – Practice Portal Updates"
+    url: "https://www.asha.org/practice-portal/"
+    official: true
+
+  - name: "RCSLT – News"
+    url: "https://www.rcslt.org/news/"
+    official: true
+
+  - name: "RCSLT – Policy and Campaigns"
+    url: "https://www.rcslt.org/policy/"
+    official: true
+
+  - name: "NIDCD – News and Events"
+    url: "https://www.nidcd.nih.gov/news"
+    official: true
 
 
   # ==============================
