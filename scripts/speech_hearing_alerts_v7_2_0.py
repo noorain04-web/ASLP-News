@@ -275,6 +275,25 @@ TOPICS = {
         "speech technology",
         "wearable",
         "diagnostic technology",
+        "call for proposals",
+        "call for research proposals",
+        "research grant",
+        "research funding",
+        "extramural grant",
+        "extramural research",
+        "investigator initiated",
+        "project proposal",
+        "funding opportunity",
+        "seed grant",
+        "research fellowship",
+        "grant-in-aid",
+        "grant in aid",
+        "expression of interest",
+        "eoi",
+        "anveshan",
+        "nischayak",
+        "dhr-hrd",
+        "research scheme",
     ],
 
     "Speech-Language Pathology": [
@@ -382,6 +401,12 @@ HIGH_VALUE = [
     "coding",
     "position statement",
     "public consultation",
+    "call for proposals",
+    "research grant",
+    "extramural",
+    "funding opportunity",
+    "grant-in-aid",
+    "fellowship",
 ]
 
 
@@ -1249,6 +1274,65 @@ def source_focus(name, url=""):
 
 
 # ============================================================
+# RESEARCH FUNDING / CALL RELEVANCE
+# ============================================================
+
+RESEARCH_CALL_SIGNALS = [
+    "call for proposal", "call for research", "research grant",
+    "extramural", "funding opportunity", "grant-in-aid", "grant in aid",
+    "investigator initiated", "expression of interest", "eoi",
+    "research fellowship", "project proposal", "seed grant",
+]
+
+ASLP_RESEARCH_AREAS = [
+    "audiology", "hearing loss", "hearing impairment", "cochlear implant",
+    "speech", "speech-language", "speech language", "language disorder",
+    "communication disorder", "communication disorders", "aphasia",
+    "dysarthria", "stuttering", "autism", "neurodevelopment",
+    "developmental delay", "dysphagia", "swallowing", "feeding disorder",
+    "voice disorder", "laryngeal", "vestibular", "balance disorder",
+    "vertigo", "tinnitus", "assistive technology", "augmentative",
+    "alternative communication", "aac", "rehabilitation", "stroke",
+    "traumatic brain injury", "dementia", "parkinson", "neurological",
+    "disability", "cognitive", "neurogenic", "sensory impairment",
+]
+
+def is_research_call(text):
+    value = normalize(text)
+    return any(normalize(term) in value for term in RESEARCH_CALL_SIGNALS)
+
+def research_call_relevance(text):
+    value = normalize(text)
+    matched = [term for term in ASLP_RESEARCH_AREAS if normalize(term) in value]
+    return bool(matched), matched[:8]
+
+
+def research_call_source(source_name, source_url):
+    value = normalize(str(source_name) + " " + str(source_url))
+    trusted_domains = [
+        "icmr.gov.in", "epms.icmr.org.in", "schemes.dhr.gov.in",
+        "dhr.gov.in", "anrfonline.in", "serbonline.in", "dst.gov.in",
+        "dbtepromis.nic.in", "dbtindia.gov.in", "birac.nic.in",
+        "indiascienceandtechnology.gov.in", "gov.in", "nic.in",
+    ]
+    return any(domain in value for domain in trusted_domains)
+
+
+def extract_call_headline(article_body, fallback):
+    if normalize(fallback) not in {"open document", "view", "download", "read more", "click here"}:
+        return fallback
+    for line in (article_body or "").splitlines():
+        line = clean_text(line)
+        normalized = normalize(line)
+        if len(line) >= 18 and any(term in normalized for term in [
+            "call for", "research proposal", "extramural", "grant",
+            "funding", "fellowship", "expression of interest",
+        ]):
+            return line[:240]
+    return fallback
+
+
+# ============================================================
 # NEWS COLLECTION
 # ============================================================
 
@@ -1329,8 +1413,10 @@ def collect_news(
 
                 title = (
                     article["title"]
+                    or extract_call_headline(article.get("body", ""), link_title)
                     or link_title
                 )
+                title = extract_call_headline(article.get("body", ""), title)
 
                 summary = article["summary"] or feed_summary
 
@@ -1365,6 +1451,26 @@ def collect_news(
                 detected = topics_for(
                     combined
                 )
+
+                # Funding calls are retained only when a central-government
+                # funding notice has a clear ASLP/communication/rehabilitation
+                # connection, or is a broad investigator-led health grant
+                # that can reasonably support multidisciplinary ASLP work.
+                call_notice = is_research_call(title + " " + summary + " " + body)
+                relevant_call, matched_areas = research_call_relevance(title + " " + summary + " " + body)
+                broad_health_call = (
+                    call_notice
+                    and research_call_source(name, url)
+                    and any(term in normalize(title + " " + summary + " " + body) for term in [
+                        "health research", "biomedical research", "medical research",
+                        "allied disciplines", "multidisciplinary", "investigator initiated",
+                    ])
+                )
+                if call_notice and not (relevant_call or broad_health_call):
+                    continue
+                if call_notice and (relevant_call or broad_health_call):
+                    if "Research / AI / Technology" not in detected:
+                        detected.append("Research / AI / Technology")
 
                 if not detected:
 
@@ -1431,6 +1537,20 @@ def collect_news(
 
                     "body":
                         body,
+
+                    "content_type":
+                        "Research funding call" if call_notice else "News / research update",
+
+                    "research_relevance":
+                        (
+                            "Direct ASLP-area match: " + ", ".join(matched_areas)
+                            if relevant_call
+                            else (
+                                "Broad biomedical/health research funding; multidisciplinary ASLP participation may be possible subject to scheme eligibility."
+                                if broad_health_call
+                                else ""
+                            )
+                        ),
                 }
 
                 item["score"] = news_score(
@@ -2312,7 +2432,11 @@ def main():
         "topics": item.get("topics", []),
         "published": item["published"].isoformat() if item.get("published") else "",
         "summary": item.get("summary", ""),
-        "professionalRelevance": professional_impact(item),
+        "professionalRelevance": (
+            item.get("research_relevance")
+            or professional_impact(item)
+        ),
+        "contentType": item.get("content_type", "News / research update"),
         "region": "India" if any(token in (str(item.get("source", "")) + " " + str(item.get("url", ""))).lower() for token in ("isha", "aiish", "rci", "ncahp", "gov.in", "nic.in", "india")) else "International",
         "score": item.get("score", 0),
     } for item in news]
