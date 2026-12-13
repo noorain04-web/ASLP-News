@@ -1470,6 +1470,9 @@ def collect_news(
                 # connection, or is a broad investigator-led health grant
                 # that can reasonably support multidisciplinary ASLP work.
                 call_notice = is_research_call(title + " " + summary + " " + body)
+                call_deadline = extract_deadline(title + " " + summary + " " + body) if call_notice else None
+                if call_notice and call_deadline and call_deadline < today():
+                    continue
                 relevant_call, matched_areas = research_call_relevance(title + " " + summary + " " + body)
                 broad_health_call = (
                     call_notice
@@ -1564,6 +1567,9 @@ def collect_news(
                                 else ""
                             )
                         ),
+
+                    "application_deadline":
+                        call_deadline,
                 }
 
                 item["score"] = news_score(
@@ -2450,6 +2456,7 @@ def main():
             or professional_impact(item)
         ),
         "contentType": item.get("content_type", "News / research update"),
+        "applicationDeadline": item["application_deadline"].isoformat() if item.get("application_deadline") else "",
         "region": "India" if any(token in (str(item.get("source", "")) + " " + str(item.get("url", ""))).lower() for token in ("isha", "aiish", "rci", "ncahp", "gov.in", "nic.in", "india")) else "International",
         "score": item.get("score", 0),
     } for item in news]
