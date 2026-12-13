@@ -1240,7 +1240,7 @@ def source_focus(name, url=""):
         ("Dysphagia & feeding", ["dysphagia", "swallow", "feeding", "iddsi"]),
         ("AAC", ["aac", "augmentative", "alternative communication", "communication matters", "atia"]),
         ("Research & technology", ["pubmed", "clinicaltrials", "nidcd", "nih", "fda", "ieee", "cochrane", "technology", "research"]),
-        ("Professional policy", ["rci", "ncahp", "depwd", "gazette", "pib", "ministry", "policy", "advocacy", "asha", "rcslt"]),
+        ("Professional policy", ["rci", "ncahp", "depwd", "gazette", "pib", "ministry", "policy", "advocacy", "notifications"]),
         ("Audiology & hearing", ["audiology", "hearing", "hhtm", "aaa", "bsa"]),
         ("Speech-language pathology", ["speech", "slp", "asha", "rcslt", "aiish"]),
     ]
@@ -1277,6 +1277,10 @@ def collect_news(
             continue
 
         accepted = 0
+        focus = source_focus(name, url)
+        specialist_source = any(label in focus for label in [
+            "Vestibular", "Tinnitus", "Dysphagia & feeding", "AAC"
+        ])
 
         try:
 
@@ -1302,8 +1306,10 @@ def collect_news(
                 detected = topics_for(
                     quick_text
                 )
-                if not detected:
-
+                # Specialist association/journal feeds often use concise or
+                # non-descriptive headlines. Inspect their linked articles so
+                # the clinical topic can be identified from the article body.
+                if not detected and not specialist_source:
                     continue
 
                 if static_resource(
@@ -1456,7 +1462,7 @@ def collect_news(
                 name,
                 True,
                 accepted,
-                focus=source_focus(name, url),
+                focus=focus,
             )
 
         except Exception as exc:
