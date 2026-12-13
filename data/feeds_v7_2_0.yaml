@@ -8,6 +8,14 @@ news_sources:
     url: "https://ishaindia.org.in/"
     official: true
 
+  - name: "ISHA News and Events"
+    url: "https://www.ishaindia.org.in/news_events"
+    official: true
+
+  - name: "ISHA Professional Announcements"
+    url: "https://www.ishaindia.org.in/view_announcement"
+    official: true
+
   - name: "RCI"
     url: "https://rehabcouncil.nic.in/"
     official: true
@@ -35,6 +43,10 @@ news_sources:
 
   - name: "ASHA Leader"
     url: "https://leader.pubs.asha.org/"
+    official: true
+
+  - name: "ASHA Journals Academy"
+    url: "https://academy.pubs.asha.org/"
     official: true
 
 
@@ -167,6 +179,14 @@ news_sources:
     official: true
 
 job_sources:
+
+  # Verified public-sector recruitment notice listed by ISHA; direct PDF is the original advertisement.
+  - name: "AIISH December 2026 Recruitment Advertisement"
+    url: "https://ishaindia.org.in/public/PDF/1796792436_Advt.%2025.pdf"
+    official: true
+    direct_document: true
+    government_only: true
+    level: "Central"
 
   # National institutes and central government bodies
   - name: "AIISH Job Opportunities"
