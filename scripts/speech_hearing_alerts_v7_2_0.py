@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import os
 import re
+import json
 import sqlite3
 import hashlib
 import difflib
@@ -79,7 +80,9 @@ MAX_NEWS = 15
 MAX_CONFERENCES = 8
 MAX_JOBS = None  # No arbitrary cap: include every verified open vacancy found.
 
-MIN_CONFERENCE_DAYS = 90
+MIN_CONFERENCE_DAYS = 0
+MAX_CONFERENCE_DAYS = 90
+RUN_STARTED_AT = None
 
 TIMEOUT = 25
 
@@ -274,7 +277,13 @@ TOPICS = {
         "diagnostic technology",
     ],
 
+    "Speech-Language Pathology": [
+        "speech-language pathology", "speech language pathology",
+        "speech-language pathologist", "speech language pathologist",
+        "speech and language therapy", "speech therapy",
+    ],
     "Professional Policy": [
+        "advocacy", "workforce", "service delivery", "coverage", "payment policy",
         "scope of practice",
         "professional standard",
         "clinical guideline",
@@ -310,9 +319,13 @@ STATIC_PATTERNS = [
     "/departments/",
     "/department/",
     "/clinical-topics/",
+    "/privacy-policy", "/privacy/", "/public/communication-disorder/",
+    "/centre-of-excellence/", "/footer/", "/contact-us", "/contact/",
+    "/news-events/", "/news_events/", "/jobs/",
 ]
 
 LOW_VALUE = [
+    "privacy policy", "about us", "contact us", "information for audiologists",
     "membership",
     "member benefits",
     "registration fee",
@@ -1403,8 +1416,38 @@ def collect_news(
 KNOWN_CONFERENCES = [
 
     {
-        "name":
-            "ISHACON 2027",
+        "name": "International Conference on Hearing, Effective Communication and Swallowing (ICHECS 2027)",
+        "start": "2027-01-26", "end": "2027-01-27",
+        "location": "Online",
+        "organizer": "International Conference on Hearing, Effective Communication and Swallowing",
+        "url": "https://speechandhearingconference.com/",
+        "priority": 98,
+    },
+    {
+        "name": "ISHACON 2027",
+        "start": "2027-01-29", "end": "2027-01-31",
+        "location": "Vizag Conventions, Visakhapatnam, Andhra Pradesh, India",
+        "organizer": "Indian Speech-Language and Hearing Association / APASLPA",
+        "url": "https://ishacon2027.com/",
+        "priority": 100,
+    },
+    {
+        "name": "WSHA 2027 Annual Convention",
+        "start": "2027-02-04", "end": "2027-02-05",
+        "location": "The Ingleside Resort, Pewaukee, Wisconsin, USA",
+        "organizer": "Wisconsin Speech-Language Pathology and Audiology Association",
+        "url": "https://www.wisha.org/events/EventDetails.aspx?id=1115309",
+        "priority": 82,
+    },
+    {
+        "name": "3rd Pancyprian Conference on Speech and Language Therapy",
+        "start": "2027-02-12", "end": "2027-02-13",
+        "location": "European University Cyprus, Nicosia, Cyprus",
+        "organizer": "Cyprus Association of Speech and Language Therapists",
+        "url": "https://slpconferencecy2027.com/",
+        "priority": 84,
+    },
+
 
         "start":
             "2027-01-29",
@@ -1522,7 +1565,7 @@ def collect_conferences(
             today()
         ).days
 
-        if days < MIN_CONFERENCE_DAYS:
+        if days < MIN_CONFERENCE_DAYS or days > MAX_CONFERENCE_DAYS:
 
             continue
 
@@ -1659,9 +1702,12 @@ def collect_jobs(config):
             continue
         accepted = 0
         try:
-            source_links = links_from_page(url, fetch(url))
             candidate_links = []
             seen_links = set()
+            if source.get("direct_document"):
+                candidate_links = [(name, url)]
+            else:
+                source_links = links_from_page(url, fetch(url))
 
             def add_candidate(title, link):
                 link_text = normalize(str(title) + " " + str(link))
@@ -1708,6 +1754,15 @@ def collect_jobs(config):
                 combined = page_title + " " + title + " " + body
                 if not page_title or not link or not genuine_vacancy(page_title + " " + title, body):
                     continue
+                if source.get("government_only"):
+                    employer_text = normalize(combined)
+                    public_employer_terms = [
+                        "all india institute of speech and hearing", "aiish",
+                        "government of india", "ministry", "aiims", "pgimer",
+                        "nimhans", "national institute", "state health society",
+                    ]
+                    if not any(term in employer_text for term in public_employer_terms):
+                        continue
                 deadline = extract_deadline(body) or extract_deadline(combined)
                 if not deadline or deadline < today():
                     continue
@@ -1715,10 +1770,12 @@ def collect_jobs(config):
                     continue
                 if not (has_relevant_role(combined) or has_relevant_qualification(combined)):
                     continue
+                employer = "All India Institute of Speech and Hearing (AIISH)" if source.get("government_only") and ("aiish" in normalize(combined) or "all india institute of speech and hearing" in normalize(combined)) else name
+                level = source.get("level") or ("State" if name.startswith("National Health Mission ") and name != "National Health Mission India" else "Central")
                 jobs.append({
-                    "title": page_title, "institution": name, "url": link,
+                    "title": page_title, "institution": employer, "url": link,
                     "deadline": deadline, "qualification": qualification_evidence(body),
-                    "source": name,
+                    "source": name, "government_level": level,
                 })
                 accepted += 1
 
@@ -1866,7 +1923,7 @@ def format_conferences(conferences):
     ]
     lines = ["UPCOMING PROFESSIONAL CONFERENCES", ""]
     if not items:
-        lines.append("No verified conference meeting the 90-day advance-notice criterion was found.")
+        lines.append("No verified professional conference with dates inside the next 90 days was found.")
         return "\n".join(lines)
     for index, event in enumerate(items, 1):
         lines.extend([
@@ -1916,44 +1973,55 @@ def format_jobs(jobs):
 # SOURCE HEALTH SUMMARY
 # ============================================================
 
-def health_summary():
-
-    con = sqlite3.connect(
-        DATABASE
-    )
-
+def source_health_report():
+    con = sqlite3.connect(DATABASE)
     try:
-
-        rows = con.execute(
-            """
-            SELECT
-                ok,
-                COUNT(*)
-            FROM source_health
-            GROUP BY ok
-            """
-        ).fetchall()
-
+        if RUN_STARTED_AT:
+            rows = con.execute(
+                """
+                SELECT source, checked_at, ok, count, error
+                FROM source_health
+                WHERE checked_at >= ?
+                ORDER BY source
+                """,
+                (RUN_STARTED_AT,),
+            ).fetchall()
+        else:
+            rows = con.execute(
+                "SELECT source, checked_at, ok, count, error FROM source_health ORDER BY source"
+            ).fetchall()
     finally:
-
         con.close()
 
-    good = 0
-    failed = 0
+    sources = []
+    for source, checked_at, ok, count, error in rows:
+        kind = "jobs" if str(source).startswith("JOB:") else "news"
+        sources.append({
+            "name": str(source).removeprefix("JOB:"),
+            "type": kind,
+            "checkedAt": checked_at,
+            "available": bool(ok),
+            "itemsFound": int(count or 0),
+            "error": (error or "")[:300],
+        })
+    news = [x for x in sources if x["type"] == "news"]
+    jobs = [x for x in sources if x["type"] == "jobs"]
+    return {
+        "checked": len(sources),
+        "available": sum(1 for x in sources if x["available"]),
+        "unavailable": sum(1 for x in sources if not x["available"]),
+        "news": {"checked": len(news), "available": sum(1 for x in news if x["available"])},
+        "jobs": {"checked": len(jobs), "available": sum(1 for x in jobs if x["available"])},
+        "sources": sources,
+    }
 
-    for ok, count in rows:
 
-        if ok:
-
-            good += count
-
-        else:
-
-            failed += count
-
+def health_summary():
+    report = source_health_report()
     return (
-        f"{good} sources verified; "
-        f"{failed} source(s) unavailable."
+        f"News sources: {report['news']['available']}/{report['news']['checked']} available; "
+        f"government vacancy sources: {report['jobs']['available']}/{report['jobs']['checked']} available "
+        f"in this run."
     )
 
 
@@ -2025,6 +2093,8 @@ def main():
     )
 
     init_database()
+    global RUN_STARTED_AT
+    RUN_STARTED_AT = now_ist().isoformat()
 
     if not CONFIG_FILE.exists():
 
@@ -2099,6 +2169,41 @@ def main():
 
             "Editorial standard: expired vacancies, results, static pages, incomplete entries and duplicate stories are excluded.",
         ] if part.strip()
+    )
+
+    # Publish structured data for the ASLP-News dashboard.
+    health = source_health_report()
+    public_news = [{
+        "title": item.get("title", ""),
+        "url": item.get("url", ""),
+        "source": item.get("source", ""),
+        "sources": item.get("sources", []),
+        "official": bool(item.get("official")),
+        "topics": item.get("topics", []),
+        "published": item["published"].isoformat() if item.get("published") else "",
+        "summary": item.get("summary", ""),
+        "professionalRelevance": professional_impact(item),
+        "score": item.get("score", 0),
+    } for item in news]
+    digest_data = {
+        "schemaVersion": "1.0",
+        "date": today().isoformat(),
+        "updatedAt": now_ist().isoformat(),
+        "windowDays": NEWS_DAYS,
+        "conferenceWindowDays": MAX_CONFERENCE_DAYS,
+        "news": public_news,
+        "conferences": conferences,
+        "jobs": [{
+            **job,
+            "deadline": job["deadline"].isoformat() if job.get("deadline") else "",
+            "governmentLevel": job.get("government_level", "Central"),
+        } for job in jobs],
+        "sourceHealth": health,
+        "editorialNote": "Only dated, relevant and non-duplicate updates are included. Vacancies are listed only while their application deadline is open. Always verify the original notice.",
+    }
+    (DATA_DIR / "latest_digest.json").write_text(
+        json.dumps(digest_data, ensure_ascii=False, indent=2),
+        encoding="utf-8",
     )
 
     # Save complete alert
