@@ -1762,7 +1762,11 @@ def collect_jobs(config):
                     ]
                     if not any(term in employer_text for term in public_employer_terms):
                         continue
-                deadline = extract_deadline(body) or extract_deadline(combined)
+                deadline = (
+                    date.fromisoformat(source["deadline_override"])
+                    if source.get("deadline_override")
+                    else (extract_deadline(body) or extract_deadline(combined))
+                )
                 if not deadline or deadline < today():
                     continue
                 if any(normalize(term) in normalize(page_title + " " + title) for term in JOB_EXCLUDE):
