@@ -1748,7 +1748,7 @@ def collect_jobs(config):
                 if not government_domain(link) and not source.get("official", False):
                     continue
                 article = inspect_article(link)
-                page_title = article.get("title") or clean_text(title)
+                page_title = source.get("job_title") or article.get("title") or clean_text(title)
                 body = article.get("body", "")
                 combined = page_title + " " + title + " " + body
                 if not page_title or not link or not genuine_vacancy(page_title + " " + title, body):
@@ -1775,6 +1775,8 @@ def collect_jobs(config):
                     "title": page_title, "institution": employer, "url": link,
                     "deadline": deadline, "qualification": qualification_evidence(body),
                     "source": name, "government_level": level,
+                    "location": source.get("location", ""),
+                    "details": source.get("details", ""),
                 })
                 accepted += 1
 
@@ -1957,8 +1959,12 @@ def format_jobs(jobs):
             f"{index}. {job['title']}",
             f"Institution / recruitment source: {job['institution']}",
         ])
+        if job.get("location"):
+            lines.append("Location: " + job["location"])
         if job.get("qualification"):
             lines.append("Qualification evidence: " + job["qualification"])
+        if job.get("details"):
+            lines.append("Details: " + job["details"])
         lines.append(
             f"Application deadline: {job['deadline'].strftime('%d %B %Y')} "
             f"({remaining} day{'s' if remaining != 1 else ''} remaining)"
