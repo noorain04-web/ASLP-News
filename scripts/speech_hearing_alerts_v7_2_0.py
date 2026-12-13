@@ -1658,6 +1658,21 @@ def collect_news(
     ]
     selected = []
     selected_keys = set()
+
+    # Keep open research funding calls visible together; unlike ordinary news,
+    # these remain actionable until their stated submission deadline.
+    active_calls = [
+        item for item in final
+        if item.get("content_type") == "Research funding call"
+        and item.get("application_deadline")
+        and item["application_deadline"] >= today()
+    ]
+    for item in active_calls[:4]:
+        key = item.get("key") or hash_key(item.get("url", ""))
+        if key not in selected_keys and len(selected) < MAX_NEWS:
+            selected.append(item)
+            selected_keys.add(key)
+
     for topic in priority_topics:
         topic_items = [item for item in final if topic in item.get("topics", [])]
         for item in topic_items[:3]:
