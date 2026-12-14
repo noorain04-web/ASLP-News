@@ -14,7 +14,7 @@
 @media(max-width:540px){.hero h1{font-size:2rem}.hero{border-radius:16px}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:1.5rem}.section-head{align-items:start;flex-direction:column}.conference-grid,.job-grid{grid-template-columns:1fr}.source-grid{grid-template-columns:1fr 1fr}.source-list{grid-template-columns:1fr}.subscribe{align-items:flex-start;flex-direction:column}.story-foot{align-items:flex-start;flex-direction:column}.search{width:100%}.footer{flex-direction:column}}
 .clinical-brief{margin-top:12px;border:1px solid var(--line);border-radius:12px;background:#fbfdfd;padding:12px 14px}.clinical-brief summary{cursor:pointer;color:var(--navy2);font-weight:800;font-size:.88rem}.brief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}.brief-field{min-width:0}.brief-field p{margin:4px 0 0;color:var(--ink);font-size:.84rem;line-height:1.55}.brief-field:last-child{grid-column:1/-1}@media(max-width:650px){.brief-grid{grid-template-columns:1fr}.brief-field:last-child{grid-column:auto}}.guideline-library{scroll-margin-top:92px}.guideline-note{background:#f5f8f9;border:1px solid var(--line);border-radius:11px;padding:12px 14px;color:#536978;font-size:.8rem;line-height:1.55;margin-bottom:13px}.guideline-note strong{color:var(--navy)}.guideline-controls{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:10px;margin:12px 0}.guideline-controls label{display:grid;gap:5px;font-size:.72rem;font-weight:800;color:var(--muted)}.guideline-controls input,.guideline-controls select{width:100%;min-height:42px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:.82rem}.guideline-count{font-size:.76rem;color:var(--muted);margin:6px 0 10px}.guideline-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.guideline-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px;display:flex;flex-direction:column;min-width:0}.guideline-meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.guideline-chip{font-size:.65rem;font-weight:800;padding:4px 7px;border-radius:20px;background:#edf3f5;color:#385466}.guideline-chip.india{background:#e5f3ec;color:#286347}.guideline-card h3{font-size:.94rem;line-height:1.35;margin:0 0 5px;color:var(--navy)}.guideline-org{font-size:.74rem;font-weight:750;color:#536978;margin:0 0 8px}.guideline-card p{font-size:.78rem;line-height:1.5;color:#5b6e7b;margin:0 0 9px}.guideline-scope{font-size:.7rem;color:#6b7881;margin-top:auto;padding-top:7px}.guideline-card .read-link{margin-top:10px;align-self:flex-start}.guideline-footnote{font-size:.72rem;color:var(--muted);margin:12px 0 0}@media(max-width:650px){.guideline-controls{grid-template-columns:1fr}.guideline-grid{grid-template-columns:1fr}}
 .protocol-controls{display:grid;grid-template-columns:minmax(220px,1.5fr) minmax(190px,.8fr);gap:12px;margin:16px 0 8px}.protocol-controls label{display:grid;gap:6px;color:var(--muted);font-size:.8rem;font-weight:700}.protocol-controls input,.protocol-controls select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink)}.protocol-count{font-size:.8rem;color:var(--muted);margin:8px 0 12px}.protocol-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.protocol-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:var(--shadow)}.protocol-card h3{font-size:1.02rem;line-height:1.35;margin:10px 0}.protocol-top{display:flex;flex-wrap:wrap;gap:7px}.protocol-card ol{padding-left:20px;margin:10px 0 14px}.protocol-card li{padding-left:3px;margin:6px 0;font-size:.88rem}.protocol-status{background:#f3f8f8;border-left:3px solid var(--teal);padding:10px 12px;border-radius:7px;font-size:.83rem}.protocol-links{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:.8rem;font-weight:700}.updates-howto{margin:10px 0 14px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#f7fafb;font-size:.84rem}.updates-howto strong{color:var(--navy)}@media(max-width:760px){.protocol-grid{grid-template-columns:1fr}.protocol-controls{grid-template-columns:1fr}}
-</style>
+\n.digest-freshness{margin:10px 0 15px;padding:11px 13px;border:1px solid #d8e4e9;border-radius:10px;background:#f4f8fa;color:#526777;font-size:.8rem;line-height:1.45}.digest-freshness strong{color:var(--navy)}.digest-freshness.warn{border-color:#e5d9bd;background:#fffaf0;color:#705b32}.digest-freshness.ok{border-color:#cfe2d8;background:#f3faf6;color:#315f49}\n</style>
 </head>
 <body>
 <header class="topbar">
@@ -63,6 +63,7 @@
   <div class="section-head"><div><div class="kicker">Two professional desks</div><h2>Latest ASLP Clinical & Research Updates</h2><p>Choose Clinicians for practice-focused updates or Teaching & Research for academic developments. The feed shows source publication dates and links to original reports.</p></div><input id="newsSearch" class="search" type="search" placeholder="Search topics, titles or sources…" aria-label="Search updates"></div>
   <div class="audience-switch" id="audienceSwitch" role="tablist" aria-label="Professional update sections"><button class="audience-tab active" type="button" data-audience="clinicians" role="tab" aria-selected="true"><span class="audience-icon">◉</span><span><strong>1. Clinicians</strong><small>Evidence-based care, screening, diagnosis, technology & rehabilitation</small></span></button><button class="audience-tab" type="button" data-audience="research" role="tab" aria-selected="false"><span class="audience-icon">▤</span><span><strong>2. Teaching & Research</strong><small>Evidence, publications, teaching & funding</small></span></button></div>
   <div class="updates-howto"><strong>Where to find updates:</strong> Clinicians is selected by default. Use the two tabs below to switch streams, then filter by specialty and India / International. Select “Read original source” on any item to verify the full update.</div>
+  <div class="digest-freshness" id="digestFreshness" role="status" aria-live="polite">Checking update freshness and source verification…</div>
   <p class="audience-note" id="audienceNote">Evidence-based clinical updates for day-to-day practice: screening and early identification; assessment, test selection and interpretation; differential diagnosis; intervention, rehabilitation and counselling; new hearing aids, cochlear implants, bone-conduction and other implantable devices; assistive listening technology and diagnostic equipment. Clinically relevant research and guidelines belong here as well as technology updates. Manufacturer claims are clearly labelled and must not be treated as independent evidence.</p>
   <section class="clinical-practice-hub" aria-label="Clinical practice coverage">
    <div class="clinical-hub-heading"><div><div class="kicker">Clinical practice hub</div><h3>From evidence to clinical decisions</h3><p>Prioritise updates that can inform screening, assessment, diagnosis, intervention and follow-up—not just announcements.</p></div><span class="clinical-hub-tag">Clinician-focused</span></div>
@@ -264,9 +265,18 @@ function clinicalBriefMarkup(item){
  ];
  return '<details class="clinical-brief"><summary>Clinical practice brief</summary><div class="brief-grid">'+fields.map(([label,value])=>'<div class="brief-field"><span class="context-label">'+esc(label)+'</span><p>'+esc(value)+'</p></div>').join('')+'</div></details>';
 }
+function isCurrentNews(item){
+ const published=String(item.published||"").slice(0,10);
+ if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(published))return false;
+ const todayIST=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata"}).format(new Date());
+ const age=Math.floor((Date.parse(todayIST+"T00:00:00Z")-Date.parse(published+"T00:00:00Z"))/86400000);
+ const activeFunding=item.contentType==="Research funding call"&&item.applicationDeadline&&item.applicationDeadline>=todayIST;
+ return age>=0&&(age<=7||Boolean(activeFunding));
+}
+function currentNewsItems(){return (digest.news||[]).filter(isCurrentNews);}
 function renderNews(){
  const q=$('newsSearch').value.trim().toLowerCase();
- const items=(digest.news||[]).filter(item=>{
+ const items=currentNewsItems().filter(item=>{
   const region=regionOf(item),topics=item.topics||[];
   const topic=$('topicFilter')?.value||'all',regionChoice=$('regionFilter')?.value||'all';const matches=audienceOf(item)===activeAudience&&(topic==='all'||topics.includes(topic))&&(regionChoice==='all'||regionChoice===region);
   const hay=[item.title,item.summary,item.source,item.professionalRelevance,item.evidenceType,item.evidenceNote,(item.sources||[]).join(' '),topics.join(' ')].join(' ').toLowerCase();
@@ -349,9 +359,20 @@ function renderAll(){
  const date=digest.date||new Date().toISOString().slice(0,10);
  $('heroDate').textContent=fmtDate(date);
  $('updatedLabel').innerHTML='Updated<br>'+esc(digest.updatedAt?new Date(digest.updatedAt).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Awaiting scan');
- $('statNews').textContent=(digest.news||[]).length;
- const indiaNews=(digest.news||[]).filter(item=>regionOf(item)==='India').length;
- $('heroSummary').textContent=(digest.news||[]).length+' relevant updates · '+(digest.conferences||[]).length+' upcoming conferences · '+(digest.jobs||[]).length+' public vacancies. '+(indiaNews?'Includes '+indiaNews+' India-specific news update(s).':'No India-specific news item met the 7-day verification standard; Indian vacancies and conferences are listed separately.');
+ const current=currentNewsItems(),all=(digest.news||[]),withheld=Math.max(0,all.length-current.length),health=digest.sourceHealth||{},checked=Number(health.checked||0),available=Number(health.available||0);
+ $('statNews').textContent=current.length;
+ const indiaNews=current.filter(item=>regionOf(item)==='India').length;
+ $('heroSummary').textContent=current.length+' current updates · '+(digest.conferences||[]).length+' upcoming conferences · '+(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=date).length+' open public vacancies. '+(indiaNews?'Includes '+indiaNews+' India-specific updates.':'No India-specific news update is currently in the 7-day feed; Indian vacancies and conferences are listed separately.');
+ const status=$('digestFreshness');
+ if(status){
+  if(checked>0){
+   status.className='digest-freshness '+(available===0?'warn':'ok');
+   status.innerHTML='<strong>Automated source scan:</strong> '+available+'/'+checked+' sources reachable in the latest recorded scan. Showing '+current.length+' updates from the last 7 days plus open funding calls.'+(withheld?' '+withheld+' older or undated item(s) are withheld from the current feed.':'');
+  }else{
+   status.className='digest-freshness warn';
+   status.innerHTML='<strong>Verification notice:</strong> This snapshot does not contain source-by-source results from a completed automated scan. Showing '+current.length+' dated updates from the last 7 days plus open funding calls; '+withheld+' older or undated item(s) are withheld. Check original links until a fresh scan is confirmed.';
+  }
+ }
  renderNews();renderConferences();renderJobs();renderSources();
 }
 async function loadDigest(){
