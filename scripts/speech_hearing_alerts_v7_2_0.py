@@ -2492,11 +2492,27 @@ def source_health_report():
 
 def health_summary():
     report = source_health_report()
-    return (
+    summary = (
         f"News sources: {report['news']['available']}/{report['news']['checked']} available; "
         f"government vacancy sources: {report['jobs']['available']}/{report['jobs']['checked']} available "
         f"in this run."
     )
+    news_sources = [item for item in report["sources"] if item["type"] == "news"]
+    failed_news = [item for item in news_sources if not item["available"]]
+    if news_sources and not report["news"]["available"]:
+        summary += (
+            "\\nWARNING: No monitored news source was reachable. "
+            "This is a source-access failure, not evidence that no relevant news exists. "
+            "The previous populated digest is retained and must be treated as unverified."
+        )
+    elif failed_news:
+        summary += f"\\nUnavailable news sources: {len(failed_news)}."
+    if failed_news:
+        summary += "\\nSource diagnostics (first 8 failures):"
+        for item in failed_news[:8]:
+            detail = item.get("error") or "No error detail returned."
+            summary += f"\\n- {item['name']}: {detail[:220]}"
+    return summary
 
 
 # ============================================================
@@ -2682,7 +2698,13 @@ def main():
             "governmentLevel": job.get("government_level", "Central"),
         } for job in jobs],
         "sourceHealth": health,
-        "editorialNote": "Only dated, relevant and non-duplicate updates are included. Vacancies are listed only while their application deadline is open. Always verify the original notice.",
+        "editorialNote": (
+            "SOURCE ACCESS FAILURE: no monitored news source was reachable in this run. "
+            "The previous populated digest is retained for reference and must not be interpreted as current or complete. "
+            "Always verify original sources."
+            if health.get("news", {}).get("checked", 0) and not health.get("news", {}).get("available", 0)
+            else "Only dated, relevant and non-duplicate updates are included. Vacancies are listed only while their application deadline is open. Always verify the original notice."
+        ),
     }
     digest_path = DATA_DIR / "latest_digest.json"
     if not public_news and digest_path.exists():
@@ -2695,11 +2717,14 @@ def main():
             if previous_news:
                 digest_data["news"] = previous_news
                 digest_data["editorialNote"] = (
-                    "The latest automated scan did not retrieve any qualifying news items. "
-                    "The last populated, previously verified news digest is being retained "
-                    "rather than showing an empty dashboard. Check source-health status; "
-                    "new items will replace this snapshot when a scan succeeds. "
-                    "Always verify the original notice."
+                    "No current news items were verified in this run. "
+                    + (
+                        "No monitored news source was reachable; this is a source-access failure, not evidence that no relevant news exists. "
+                        if health.get("news", {}).get("checked", 0) and not health.get("news", {}).get("available", 0)
+                        else "Reachable sources returned no qualifying new items in this run. "
+                    )
+                    + f"The last populated digest ({len(previous_news)} items) is retained for reference and must not be treated as a current, complete news feed. "
+                    "Always verify original sources."
                 )
                 print(f"WARNING: Empty news scan; retaining {len(previous_news)} previously verified news items.")
         except Exception as exc:
