@@ -103,7 +103,7 @@ TOPICS = {
     "Paediatric Audiology": [
         "paediatric audiology", "pediatric audiology", "paediatric hearing", "pediatric hearing",
         "newborn hearing screening", "infant hearing", "early hearing detection", "early intervention",
-        "childhood hearing loss", "congenital hearing loss", "school hearing screening",
+        "childhood hearing loss", "congenital hearing loss", "school hearing screening", "universal newborn hearing screening", "newborn hearing programme", "hearing screening programme", "hearing screening protocol", "early identification", "early intervention programme",
     ],
 
     "Adult & Geriatric Audiology": [
@@ -114,7 +114,7 @@ TOPICS = {
     "Diagnostic Audiology": [
         "pure-tone audiometry", "pure tone audiometry", "behavioural audiometry", "behavioral audiometry",
         "speech audiometry", "speech perception", "tympanometry", "immittance", "acoustic reflex",
-        "hearing assessment", "audiological assessment", "diagnostic audiology",
+        "hearing assessment", "audiological assessment", "diagnostic audiology", "differential diagnosis", "diagnostic pathway", "diagnostic protocol", "speech in noise test", "auditory neuropathy spectrum disorder", "auditory neuropathy",
     ],
 
     "Electrophysiology & Objective Tests": [
@@ -145,19 +145,19 @@ TOPICS = {
         "hearing aid", "hearing aids", "hearing aid fitting", "hearing aid technology",
         "assistive listening", "remote microphone", "fm system", "auracast", "bluetooth le audio",
         "hearing loop", "personal sound amplification", "bone conduction device",
-        "hearing rehabilitation", "hearing assistive technology",
+        "hearing rehabilitation", "hearing assistive technology", "hearing aid verification", "real ear measurement", "probe microphone", "hearing aid outcomes", "cochlear implant candidacy", "implant mapping", "implant rehabilitation", "remote microphone system",
     ],
 
     "Developmental & Neurodevelopmental": [
         "autism", "autism spectrum disorder", "adhd", "attention deficit hyperactivity",
         "intellectual disability", "intellectual developmental disorder", "learning disability",
-        "learning disorder", "specific learning disorder", "developmental disability",
+        "learning disorder", "specific learning disorder", "developmental disability", "developmental screening", "early communication intervention", "parent mediated intervention",
         "neurodevelopmental disorder", "social communication disorder",
     ],
 
     "Language & Learning Disorders": [
         "developmental language disorder", "language disorder", "language delay",
-        "language impairment", "specific language impairment", "literacy disorder",
+        "language impairment", "specific language impairment", "literacy disorder", "language assessment", "language intervention", "language therapy", "language outcomes",
         "reading disorder", "dyslexia", "written language",
     ],
 
@@ -213,7 +213,7 @@ TOPICS = {
         "stammer",
         "cluttering",
         "fluency disorder",
-        "fluency",
+        "fluency", "stuttering assessment", "stuttering intervention", "cluttering assessment",
     ],
 
     "Speech Sound Disorders": [
@@ -223,7 +223,7 @@ TOPICS = {
         "speech-sound disorder",
         "phonological disorder",
         "phonology",
-        "speech intelligibility",
+        "speech intelligibility", "speech sound assessment", "phonological intervention", "articulation therapy", "speech sound intervention",
     ],
 
     "Apraxia / Motor Speech": [
@@ -235,12 +235,12 @@ TOPICS = {
 
     "Dysarthria": [
         "dysarthria",
-        "dysarthric",
+        "dysarthric", "dysarthria assessment", "dysarthria treatment", "motor speech assessment",
     ],
 
     "Aphasia": [
         "aphasia",
-        "aphasic",
+        "aphasic", "aphasia assessment", "aphasia therapy", "post stroke aphasia",
         "language rehabilitation",
         "post-stroke language",
     ],
@@ -271,7 +271,7 @@ TOPICS = {
         "vocal folds",
         "vocal cord",
         "laryng",
-        "voice therapy",
+        "voice therapy", "voice assessment", "voice rehabilitation", "vocal hygiene",
     ],
 
     "Dysphagia / Feeding": [
@@ -280,7 +280,7 @@ TOPICS = {
         "swallow disorder",
         "feeding disorder",
         "pediatric feeding",
-        "aspiration",
+        "aspiration", "clinical swallowing assessment", "instrumental swallowing assessment", "fiberoptic endoscopic evaluation of swallowing", "videofluoroscopic swallowing study", "swallowing rehabilitation", "feeding intervention",
         "fees",
         "vfss",
         "videofluoroscopic swallow",
@@ -474,6 +474,10 @@ HIGH_VALUE = [
     "funding opportunity",
     "grant-in-aid",
     "fellowship",
+    "screening protocol", "early identification", "diagnostic pathway",
+    "clinical assessment", "validated assessment", "outcome measure",
+    "patient-reported outcome", "auditory rehabilitation", "speech-language intervention",
+    "swallowing assessment", "dysphagia management", "hearing aid verification",
 ]
 
 
@@ -1231,6 +1235,21 @@ def news_score(item):
 
             score += 2
 
+    # Additional weight for clinically actionable material. This favours
+    # practice guidance and assessment/intervention updates over generic news.
+    clinical_action_terms = [
+        "screening protocol", "clinical practice guideline", "practice guideline",
+        "diagnostic pathway", "differential diagnosis", "assessment protocol",
+        "diagnostic accuracy", "treatment outcome", "therapy outcome",
+        "evidence-based practice", "evidence based practice",
+        "hearing aid verification", "real ear measurement",
+        "auditory rehabilitation", "speech-language intervention",
+        "swallowing assessment", "dysphagia management",
+        "clinical recommendations", "consensus statement",
+    ]
+    if any(normalize(term) in text for term in clinical_action_terms):
+        score += 7
+
     # Current article signal
     if item.get(
         "published"
@@ -1725,7 +1744,17 @@ def collect_news(
 
     # Reserve space for specialist topics so general/high-volume sources do not dominate.
     priority_topics = [
-        "Vestibular", "Tinnitus", "Dysphagia / Feeding", "AAC",
+        "Paediatric Audiology", "Adult & Geriatric Audiology",
+        "Diagnostic Audiology", "Electrophysiology & Objective Tests",
+        "Occupational Hearing & Conservation", "Ototoxicity",
+        "CAPD / Auditory Processing", "Hearing Aids & Assistive Listening",
+        "Cochlear Implant", "Vestibular", "Tinnitus",
+        "Developmental & Neurodevelopmental", "Language & Learning Disorders",
+        "Developmental Language", "Speech Sound Disorders", "Stuttering / Fluency",
+        "Voice", "Cleft / Craniofacial", "Apraxia / Motor Speech",
+        "Dysarthria", "Aphasia", "Neurogenic Communication",
+        "Dysphagia / Feeding", "AAC", "Orofacial Myofunctional",
+        "Head & Neck", "Cognitive-Communication",
         "Research / AI / Technology", "Professional Policy",
     ]
     selected = []
