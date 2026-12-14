@@ -76,7 +76,7 @@ IST = ZoneInfo("Asia/Kolkata")
 NEWS_DAYS = 7
 MEMORY_DAYS = 30
 
-MAX_NEWS = 15
+MAX_NEWS = 40
 MAX_CONFERENCES = 8
 MAX_JOBS = None  # No arbitrary cap: include every verified open vacancy found.
 
@@ -99,6 +99,73 @@ HEADERS = {
 # ============================================================
 
 TOPICS = {
+
+    "Paediatric Audiology": [
+        "paediatric audiology", "pediatric audiology", "paediatric hearing", "pediatric hearing",
+        "newborn hearing screening", "infant hearing", "early hearing detection", "early intervention",
+        "childhood hearing loss", "congenital hearing loss", "school hearing screening",
+    ],
+
+    "Adult & Geriatric Audiology": [
+        "presbycusis", "age-related hearing loss", "age related hearing loss", "geriatric hearing",
+        "adult-onset hearing loss", "adult hearing loss", "hearing loss in older adults",
+    ],
+
+    "Diagnostic Audiology": [
+        "pure-tone audiometry", "pure tone audiometry", "behavioural audiometry", "behavioral audiometry",
+        "speech audiometry", "speech perception", "tympanometry", "immittance", "acoustic reflex",
+        "hearing assessment", "audiological assessment", "diagnostic audiology",
+    ],
+
+    "Electrophysiology & Objective Tests": [
+        "auditory brainstem response", "auditory brainstem responses", "abr", " bera ",
+        "auditory steady-state response", "assr", "otoacoustic emission", "otoacoustic emissions",
+        "oae", "dpoae", "teoae", "electrocochleography", "ecochg", "auditory evoked potential",
+        "cortical auditory evoked", "middle latency response", "acoustic emission",
+    ],
+
+    "Occupational Hearing & Conservation": [
+        "occupational hearing loss", "occupational noise", "noise-induced hearing loss",
+        "noise induced hearing loss", "hearing conservation", "industrial hearing loss",
+        "workplace noise", "occupational audiology", "noise exposure",
+    ],
+
+    "Ototoxicity": [
+        "ototoxicity", "ototoxic", "cisplatin hearing", "aminoglycoside hearing",
+        "drug-induced hearing loss", "drug induced hearing loss", "otoprotective",
+    ],
+
+    "CAPD / Auditory Processing": [
+        "central auditory processing", "central auditory processing disorder",
+        "auditory processing disorder", "auditory processing", "capd", "apd",
+        "listening difficulties", "dichotic listening", "temporal processing",
+    ],
+
+    "Hearing Aids & Assistive Listening": [
+        "hearing aid", "hearing aids", "hearing aid fitting", "hearing aid technology",
+        "assistive listening", "remote microphone", "fm system", "auracast", "bluetooth le audio",
+        "hearing loop", "personal sound amplification", "bone conduction device",
+        "hearing rehabilitation", "hearing assistive technology",
+    ],
+
+    "Developmental & Neurodevelopmental": [
+        "autism", "autism spectrum disorder", "adhd", "attention deficit hyperactivity",
+        "intellectual disability", "intellectual developmental disorder", "learning disability",
+        "learning disorder", "specific learning disorder", "developmental disability",
+        "neurodevelopmental disorder", "social communication disorder",
+    ],
+
+    "Language & Learning Disorders": [
+        "developmental language disorder", "language disorder", "language delay",
+        "language impairment", "specific language impairment", "literacy disorder",
+        "reading disorder", "dyslexia", "written language",
+    ],
+
+    "Cognitive-Communication": [
+        "cognitive communication", "cognitive-communication", "right hemisphere disorder",
+        "executive function", "traumatic brain injury", "brain injury communication",
+        "dementia communication", "cognitive rehabilitation",
+    ],
 
     "Audiology": [
         "audiology",
