@@ -2380,16 +2380,26 @@ def format_news(news):
         sources = [source for source in item.get("sources", []) if source]
         if not sources and item.get("source"):
             sources = [item["source"]]
+        region = "India" if any(
+            token in (str(item.get("source", "")) + " " + str(item.get("url", ""))).lower()
+            for token in ("isha", "aiish", "rci", "ncahp", "gov.in", "nic.in", "india")
+        ) else "International"
+        brief = clinical_brief(item)
         lines.extend([
             f"{index}. {item['title']}",
             f"Source: {', '.join(dict.fromkeys(sources))}",
+            f"Region: {region}",
+            f"Update / evidence type: {brief['evidenceType']}",
         ])
         if topics:
-            lines.append("Area: " + ", ".join(topics[:4]))
-        impact = professional_impact(item)
-        if impact:
-            lines.append("Professional relevance: " + impact)
-        lines.append("Source link: " + item["url"])
+            lines.append("Clinical / professional area: " + ", ".join(topics[:5]))
+        lines.append("Summary: " + brief["keyUpdate"])
+        lines.append("Population: " + brief["patientPopulation"])
+        lines.append("Practice considerations: " + brief["practiceConsiderations"])
+        lines.append("Evidence limitations: " + brief["limitations"])
+        if item.get("application_deadline"):
+            lines.append("Application deadline: " + item["application_deadline"].strftime("%d %B %Y"))
+        lines.append("Original source: " + item["url"])
         lines.append("")
     return "\n".join(lines).rstrip()
 
@@ -2664,6 +2674,14 @@ def main():
 
             format_jobs(
                 jobs
+            ),
+
+            (
+                "CLINICAL PROTOCOLS & GUIDELINES LIBRARY\n"
+                "The ASLP-News website includes 11 practical clinical workflow pathways and 44 curated guideline / evidence resources. "
+                "India-specific programme guidance is distinguished from international recommendations and local institutional pathways.\n"
+                "India-specific protocols: https://noorain04-web.github.io/ASLP-News/#protocols\n"
+                "Guidelines and evidence library: https://noorain04-web.github.io/ASLP-News/#guidelines"
             ),
 
             "SOURCE STATUS\n" + health_summary(),
