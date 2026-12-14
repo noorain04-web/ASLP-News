@@ -1,1394 +1,372 @@
 {
   "schemaVersion": "1.0",
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T01:03:03.598663+05:30",
+  "updatedAt": "2026-12-14T09:14:00+05:30",
   "windowDays": 7,
   "conferenceWindowDays": 90,
-  "news": [],
-  "conferences": [
+  "news": [
     {
-      "name": "ISHACON 2027",
-      "start": "2027-01-29",
-      "end": "2027-01-31",
-      "location": "Visakhapatnam, Andhra Pradesh, India",
-      "organizer": "Indian Speech-Language and Hearing Association",
-      "url": "https://ishacon2027.com/",
-      "priority": 100,
-      "days_away": 46
+      "title": "ASHA Advocate: December 11, 2026",
+      "url": "https://www.asha.org/news/2026/asha-advocate-12112026/",
+      "source": "ASHA Advocacy News",
+      "sources": [
+        "ASHA Advocacy News"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Speech-Language Pathology",
+        "Audiology",
+        "Professional Policy"
+      ],
+      "published": "2026-12-11",
+      "summary": "The latest advocacy bulletin discusses the next steps for federal policy proposals, preparation for new SLP treatment-code changes in 2027, and expansion of the Audiology & Speech-Language Pathology Interstate Compact in the United States.",
+      "professionalRelevance": "US-specific policy and coding developments; relevant as an international comparator, not as Indian reimbursement or licensure rules."
     },
+    {
+      "title": "Starkey CTO Dr. Achin Bhowmik Elected Fellow of the National Academy of Inventors",
+      "url": "https://www.audiologyonline.com/releases/starkey-cto-dr-achin-bhowmik-29910",
+      "source": "AudiologyOnline",
+      "sources": [
+        "AudiologyOnline – Press Releases"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-10",
+      "summary": "Starkey announced that its chief technology officer, Dr. Achin Bhowmik, has been elected a Fellow of the National Academy of Inventors, recognising contributions in AI, sensory augmentation and health technology.",
+      "professionalRelevance": "An industry and innovation signal for hearing technology; this is an institutional recognition, not evidence of a new clinically validated device or treatment."
+    },
+    {
+      "title": "Serenity Medical Receives FDA Authorization for Randomized Trial of Pulsatile Tinnitus Treatment",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/serenity-medical-pulsatile-tinnitus-trial/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Professional Policy"
+      ],
+      "published": "2026-12-09",
+      "summary": "The FDA has authorised a pivotal randomised trial of a venous sinus stent for selected patients with severe pulsatile tinnitus associated with venous sinus stenosis. The device remains investigational; trial authorisation is not approval for routine clinical use.",
+      "professionalRelevance": "Reinforces the importance of identifying heartbeat-synchronous tinnitus and arranging appropriate medical evaluation rather than treating all tinnitus as primary subjective tinnitus."
+    },
+    {
+      "title": "ASHA Releases 2027–2028 Advocacy Priorities",
+      "url": "https://www.asha.org/news/2026/asha-releases-20272028-advocacy-priorities/",
+      "source": "ASHA SLP News",
+      "sources": [
+        "ASHA SLP News"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Speech-Language Pathology",
+        "Professional Policy"
+      ],
+      "published": "2026-12-08",
+      "summary": "ASHA's two-year public policy agenda highlights payment and coverage, access to services across the lifespan, workforce sustainability, school-based services and responsible technology policy.",
+      "professionalRelevance": "Useful international policy signal for clinicians and professional bodies tracking reimbursement, service access, workforce and regulation."
+    },
+    {
+      "title": "Can Hearables Help Detect Cognitive Decline? New Research Explores the Possibility",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearables-cognitive-impairment-auditory/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-08",
+      "summary": "A small pilot study explored central auditory tests delivered through research-grade in-ear devices in adults with Alzheimer’s-related cognitive impairment. Dichotic listening measures showed the strongest association after adjustment, but the sample was only 20 participants and the device is not a validated commercial screening tool.",
+      "professionalRelevance": "Relevant to CAPD/central auditory assessment and the hearing–cognition interface. Treat as early-stage research, not a clinical diagnostic method."
+    },
+    {
+      "title": "American Hearing Research Foundation Awards Nearly $600,000 for 11 Hearing and Balance Studies",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/ahrf-awards-hearing-balance/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-08",
+      "summary": "The 2027 research grants support studies on bilateral vestibular dysfunction and experimental vestibular implants, stress-related tinnitus, age-related balance, noise-induced hearing loss and ototoxicity.",
+      "professionalRelevance": "Useful research watch across vestibular rehabilitation, tinnitus, hearing conservation and ototoxicity."
+    },
+    {
+      "title": "Vertigo in Multiple Sclerosis",
+      "url": "https://www.audiology.org/vertigo-in-multiple-sclerosis/",
+      "source": "American Academy of Audiology",
+      "sources": [
+        "AAA – Newsroom"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-08",
+      "summary": "A review of a 123-case meta-analysis highlights central vestibular pathways as potential contributors to vertigo in multiple sclerosis. Oculomotor findings may help distinguish central from peripheral presentations.",
+      "professionalRelevance": "A practical reminder for vestibular audiology: include oculomotor and neurological red flags in assessment and avoid assuming all vertigo is peripheral."
+    },
+    {
+      "title": "Last Week in the ASHA Journals: November 30–December 6, 2026",
+      "url": "https://academy.pubs.asha.org/2026/12/last-week-in-the-asha-journals-november-30-december-6-2026/",
+      "source": "ASHA Journals Academy",
+      "sources": [
+        "ASHA Journals Academy"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Speech-Language Pathology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-07",
+      "summary": "A weekly research roundup includes work on pediatric hearing-health pathways, noise-exposure screening, low-gain hearing aids, cleft-related communication outcomes and voice disorders.",
+      "professionalRelevance": "A useful evidence scan across audiology and speech-language pathology; open the journal roundup for individual papers and methods."
+    },
+    {
+      "title": "MoHFW launches Swasthya Sangam digital registration system for allied and healthcare professionals",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346613&lang=1&reg=1",
+      "source": "Press Information Bureau – Ministry of Health and Family Welfare",
+      "sources": [
+        "Press Information Bureau"
+      ],
+      "official": true,
+      "region": "India",
+      "topics": [
+        "Professional Policy",
+        "Audiology",
+        "Speech-Language Pathology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-07",
+      "summary": "The Ministry announced a unified digital registration system under the NCAHP framework, covering 57 allied and healthcare professions. It supports online applications, digital verification and QR-code registration certificates; initial rollout is in Gujarat, Karnataka and Himachal Pradesh.",
+      "professionalRelevance": "Important national regulatory development for ASLPs. Check the portal and applicable State Council/NCAHP instructions for profession-specific eligibility and rollout before treating registration as available in every State."
+    },
+    {
+      "title": "Low-Dose Gene Therapy Improves Hearing and Partially Restores Cochlear Synaptic Function",
+      "url": "https://hearinghealthmatters.org/hearing-news-watch/2026/hearing-loss-gene-therapy-low-dose-otof/",
+      "source": "Hearing Health & Technology Matters",
+      "sources": [
+        "HHTM – Hearing News Watch"
+      ],
+      "official": false,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Research / AI / Technology"
+      ],
+      "published": "2026-12-07",
+      "summary": "An eight-participant single-arm trial of targeted OTOF gene therapy reported improved objective hearing measures and partial electrophysiological evidence of cochlear synaptic recovery. Functional speech outcomes varied, and longer follow-up is needed.",
+      "professionalRelevance": "Important emerging development in genetic hearing loss and future rehabilitation pathways; not a replacement for established cochlear-implant and habilitation pathways."
+    },
+    {
+      "title": "ICMR ANVESHAN Extramural Grants 2027 – Small Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Open investigator-initiated grant call for research in medicine, public health and allied disciplines. The priority areas include neurological disorders, ENT conditions, early child development, ageing, disability and rehabilitation—areas where well-designed multidisciplinary ASLP-led or ASLP co-investigator projects may be relevant. Funding: ₹10 lakh to less than ₹2 crore; project duration up to 3 years. Principal Investigator and institutional eligibility conditions apply.",
+      "professionalRelevance": "Potentially relevant to ASLP research in communication disorders, neurorehabilitation, hearing, child development and disability. Check the call document for PI/institution eligibility and required multidisciplinary expertise.",
+      "region": "India",
+      "score": 28,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
+    },
+    {
+      "title": "ICMR NISCHAYAK ANVESHAN Extramural Grants 2027 – Intermediate Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962811_3_intermediatenischayakanveshangrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Investigator-initiated intermediate research grant for medical, public-health and allied-discipline projects. Priority areas include neurological disorders, ENT conditions, early child development, ageing, disability and rehabilitation. Funding: ₹2 crore to less than ₹8 crore; duration up to 4 years. This is suited to substantial, multidisciplinary institutional research programmes; PI and institutional eligibility requirements apply.",
+      "professionalRelevance": "Potentially relevant to large collaborative ASLP research programmes involving communication, hearing, neurorehabilitation, child development or disability. The call requires strong institutional capacity and a multidisciplinary team.",
+      "region": "India",
+      "score": 27,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
+    },
+    {
+      "title": "ICMR Follow-on ANVESHAN Extramural Grants 2027 – Small Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962863_2_smallanveshanfollowongrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Follow-on small extramural grant for taking promising research leads from previous ICMR-funded projects towards translation or the next stage of development. Relevant teams may consider ASLP-related work in neurological disorders, ENT, child development, ageing, disability and rehabilitation if the prior ICMR project meets the call criteria. Deadline: 20 January 2027, 5:00 PM IST.",
+      "professionalRelevance": "Relevant only to teams with qualifying prior ICMR-funded research and demonstrable outcomes with translation potential. Verify prior-project and PI eligibility in the official call.",
+      "region": "India",
+      "score": 26,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
+    },
+    {
+      "title": "ICMR Follow-on NISCHAYAK ANVESHAN Extramural Grants 2027 – Intermediate Grant",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962653_4_intermediatenischayakanveshanfollowongrants2027.pdf",
+      "source": "ICMR – Extramural Research Programme",
+      "official": true,
+      "topics": [
+        "Research / AI / Technology"
+      ],
+      "published": "2026-11-06",
+      "summary": "Follow-on intermediate grant to advance high-impact research leads generated through earlier ICMR-funded projects. The programme supports multidisciplinary health research and may be relevant to established ASLP-linked projects addressing neurological disorders, ENT conditions, early child development, ageing, disability or rehabilitation. Deadline: 20 January 2027, 5:00 PM IST.",
+      "professionalRelevance": "For teams with significant outcomes from a previous ICMR project and a credible translational pathway. Check the scheme's eligibility, budget and institutional requirements before preparing a proposal.",
+      "region": "India",
+      "score": 25,
+      "contentType": "Research funding call",
+      "applicationDeadline": "2027-01-20"
+    }
+  ],
+  "conferences": [
     {
       "name": "International Conference on Hearing, Effective Communication and Swallowing (ICHECS 2027)",
       "start": "2027-01-26",
       "end": "2027-01-27",
+      "days_away": 44,
       "location": "Online",
       "organizer": "International Conference on Hearing, Effective Communication and Swallowing",
       "url": "https://speechandhearingconference.com/",
-      "priority": 98,
-      "days_away": 43
+      "priority": 98
     },
     {
-      "name": "3rd Pancyprian Conference on Speech and Language Therapy",
-      "start": "2027-02-12",
-      "end": "2027-02-13",
-      "location": "European University Cyprus, Nicosia, Cyprus",
-      "organizer": "Cyprus Association of Speech and Language Therapists",
-      "url": "https://slpconferencecy2027.com/",
-      "priority": 84,
-      "days_away": 60
+      "name": "ISHACON 2027 – 58th Annual Conference of ISHA",
+      "start": "2027-01-29",
+      "end": "2027-01-31",
+      "days_away": 47,
+      "location": "Vizag Conventions, Visakhapatnam, Andhra Pradesh, India",
+      "organizer": "Indian Speech-Language and Hearing Association / APASLPA",
+      "url": "https://ishacon2027.com/",
+      "priority": 100
     },
     {
       "name": "WSHA 2027 Annual Convention",
       "start": "2027-02-04",
       "end": "2027-02-05",
+      "days_away": 53,
       "location": "The Ingleside Resort, Pewaukee, Wisconsin, USA",
       "organizer": "Wisconsin Speech-Language Pathology and Audiology Association",
       "url": "https://www.wisha.org/events/EventDetails.aspx?id=1115309",
-      "priority": 82,
-      "days_away": 52
+      "priority": 82
+    },
+    {
+      "name": "3rd Pancyprian Conference on Speech and Language Therapy",
+      "start": "2027-02-12",
+      "end": "2027-02-13",
+      "days_away": 61,
+      "location": "European University Cyprus, Nicosia, Cyprus",
+      "organizer": "Cyprus Association of Speech and Language Therapists",
+      "url": "https://slpconferencecy2027.com/",
+      "priority": 84
     }
   ],
   "jobs": [
     {
       "title": "AIISH – JRF, Research Officer (Audiologist), Project Associate-I and Speech & Hearing Assistant/Technician",
-      "institution": "All India Institute of Speech and Hearing (AIISH)",
+      "institution": "All India Institute of Speech and Hearing (AIISH), Mysuru",
       "url": "https://aiishmysore.in/storage/files/advt-25.pdf",
       "deadline": "2026-12-15",
-      "qualification": "",
-      "source": "AIISH Advertisement No. 25/2026",
-      "government_level": "Central",
-      "location": "All India Institute of Speech and Hearing, Mysuru, Karnataka",
-      "details": "Five contractual research posts: two JRFs, one Research Officer (Audiologist), one Project Associate-I and one Speech & Hearing Assistant/Technician. Walk-in interview: 15 Dec 2026 at 10:00 AM; report with hard copy before 9:30 AM. Virtual applicants must email documents by 14 Dec 2026, 4:00 PM. Pay varies by post (INR 25,000–52,000/month; HRA where applicable). Check the official advertisement for post-wise eligibility and fees.",
-      "governmentLevel": "Central"
+      "governmentLevel": "Central",
+      "location": "AIISH, Manasagangothri, Mysuru, Karnataka",
+      "qualification": "Post-specific: M.Sc. Audiology, BASLP-equivalent or Diploma in Speech and Hearing, depending on the post. Check the official advertisement.",
+      "details": "Five contractual project posts: two JRFs, one Research Officer (Audiologist), one Project Associate-I and one Speech & Hearing Assistant/Technician. Walk-in interview: 15 Dec 2026 at 10:00 AM; hard copy before 9:30 AM. Virtual applicants must email documents by 14 Dec 2026, 4:00 PM. Pay varies by post (₹25,000–₹52,000/month; HRA where applicable).",
+      "source": "AIISH official Advertisement No. 25/2026"
     },
     {
-      "title": "Audiologist cum Speech Therapist – District Health Society, Chengalpattu",
-      "institution": "Chengalpattu District Health Society – Audiologist cum Speech Therapist",
-      "url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
-      "deadline": "2026-12-19",
-      "qualification": "1 Less than 40 Years 20,000/- 17 Audiologist cum speech therapist A bachelor in Audiology & Speech Language Pathology /B.S.C.(Speech and Hearing) from RCI recognised institute 1 Less than 40 Years 32,000/- 18 Radiographer Diploma / B.Sc in Radiography 2 Less t",
-      "source": "Chengalpattu District Health Society – Audiologist cum Speech Therapist",
-      "government_level": "State",
-      "location": "Chengalpattu District, Tamil Nadu",
-      "details": "One temporary contractual post; Bachelor’s degree in Audiology & Speech-Language Pathology / B.Sc. Speech & Hearing from an RCI-recognised institute; consolidated pay ₹32,000/month; age below 40 years. Applications accepted in person or by Speed Post by 19 Dec 2026, 5:45 PM.",
-      "governmentLevel": "State"
+      "title": "Audiologist – District Health and Family Welfare Society, Mysuru",
+      "institution": "Government of Karnataka – National Health Mission, Mysuru District",
+      "url": "https://cdn.s3waas.gov.in/s30d3180d672e08b4c5312dcdafdf6ef36/uploads/2026/12/17966379518398.pdf",
+      "deadline": "2026-12-16",
+      "governmentLevel": "State",
+      "location": "Mysuru District, Karnataka",
+      "qualification": "Degree in Audiology and Speech-Language Pathology / B.Sc. Speech & Hearing with RCI-recognised certificate; minimum one year of experience; age up to 45 years.",
+      "details": "One temporary contractual Audiologist post under NHM NPPCD. Apply in person at the District Health and Family Welfare Office, Nazarabad, Mysuru, by 16 Dec 2026. No application fee; salary as per NHM HR Annexure 2026–27. Kannada and English language ability required.",
+      "source": "Government of Karnataka official recruitment notification"
     },
     {
       "title": "Audiometric Technician – District Health Society, Chengalpattu",
-      "institution": "Chengalpattu District Health Society – Audiometric Technician",
+      "institution": "District Health Society, Chengalpattu District, Government of Tamil Nadu",
       "url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
       "deadline": "2026-12-19",
-      "qualification": "1 Less than 40 Years 20,000/- 17 Audiologist cum speech therapist A bachelor in Audiology & Speech Language Pathology /B.S.C.(Speech and Hearing) from RCI recognised institute 1 Less than 40 Years 32,000/- 18 Radiographer Diploma / B.Sc in Radiography 2 Less t",
-      "source": "Chengalpattu District Health Society – Audiometric Technician",
-      "government_level": "State",
+      "governmentLevel": "State",
       "location": "Chengalpattu District, Tamil Nadu",
-      "details": "One temporary contractual Audiometric Technician post; Diploma in Audiometry; consolidated pay ₹15,000/month. Application period 10–19 Dec 2026; last date 19 Dec 2026 before 5:45 PM. Check the district notice for application procedure and eligibility.",
-      "governmentLevel": "State"
+      "qualification": "Diploma in Audiometry.",
+      "details": "One temporary contractual Audiometric Technician post; consolidated pay ₹15,000/month. Application period 10–19 Dec 2026; last date 19 Dec 2026 before 5:45 PM. Check the district notice for the complete application procedure and eligibility.",
+      "source": "Chengalpattu District official recruitment notice"
+    },
+    {
+      "title": "Audiologist cum Speech Therapist – DEIC, Daman",
+      "institution": "National Health Mission, UT of Dadra & Nagar Haveli and Daman & Diu",
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612031742406965.pdf",
+      "deadline": "2026-12-19",
+      "governmentLevel": "State",
+      "location": "Daman, UT of Dadra & Nagar Haveli and Daman & Diu",
+      "qualification": "B.Sc. in Speech, Language & Hearing Science.",
+      "details": "One short-term contractual post under NHM; ₹25,000/month. Walk-in interview on 19 Dec 2026 at 10:00 AM; report at 9:00 AM for document verification. Venue: Conference Hall, NAMO Hospital, Daman.",
+      "source": "NHM DNHDD official recruitment advertisement"
+    },
+    {
+      "title": "Audiologist cum Speech Therapist – District Health Society, Chengalpattu",
+      "institution": "District Health Society, Chengalpattu District, Government of Tamil Nadu",
+      "url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17971390065355.pdf",
+      "deadline": "2026-12-19",
+      "governmentLevel": "State",
+      "location": "Chengalpattu District, Tamil Nadu",
+      "qualification": "Bachelor’s degree in Audiology & Speech-Language Pathology / B.Sc. Speech & Hearing from an RCI-recognised institute.",
+      "details": "One temporary contractual post; consolidated pay ₹32,000/month; age below 40 years. Applications accepted in person or by Speed Post by 19 Dec 2026, 5:45 PM.",
+      "source": "Chengalpattu District official recruitment notice"
     },
     {
       "title": "Audiologist & Speech-Language Pathologist (ASLP) – CDEIC",
-      "institution": "PDUNIPPD CDEIC ASLP Recruitment – Advertisement 01/2026",
-      "url": "https://pdunippd.nic.in/notice/applications-are-invited-for-the-various-posts-at-cdeic/",
+      "institution": "Pt. Deendayal Upadhyaya National Institute for Persons with Physical Disabilities (PDUNIPPD)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
       "deadline": "2026-12-23",
-      "qualification": "",
-      "source": "PDUNIPPD CDEIC ASLP Recruitment – Advertisement 01/2026",
-      "government_level": "Central",
+      "governmentLevel": "Central",
       "location": "PDUNIPPD New Delhi and CRCs at Lucknow, Varanasi, Srinagar and Jaipur",
-      "details": "Five centre-wise ASLP positions (one at each centre); BASLP or higher with at least 2 years of relevant post-qualification experience; ₹50,000 per month; purely contractual for 11 months or until project closure. Email copy by 22 Dec 2026, 5:00 PM and signed hard copy by Speed Post by 23 Dec 2026, 5:00 PM. Application fee: ₹1,000 UR/EWS/OBC, ₹500 SC/ST; PwD exempt.",
-      "governmentLevel": "Central"
+      "qualification": "BASLP or higher, with at least 2 years of relevant post-qualification experience.",
+      "details": "Five centre-wise ASLP positions (one at each centre); ₹50,000/month; purely contractual for 11 months or until project closure. Email copy by 22 Dec 2026, 5:00 PM and signed hard copy by Speed Post by 23 Dec 2026, 5:00 PM. Application fee: ₹1,000 UR/EWS/OBC, ₹500 SC/ST; PwD candidates exempt. Verify all instructions in the advertisement.",
+      "source": "PDUNIPPD official recruitment notice"
     }
   ],
   "sourceHealth": {
-    "checked": 142,
-    "available": 18,
-    "unavailable": 124,
+    "checked": 0,
+    "available": 0,
+    "unavailable": 0,
     "news": {
-      "checked": 92,
+      "checked": 0,
       "available": 0
     },
     "jobs": {
-      "checked": 50,
-      "available": 18
+      "checked": 0,
+      "available": 0
     },
-    "sources": [
-      {
-        "name": "AAA – Newsroom",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:22.213012+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://www.audiology.org/news-and-publications/newsroom/",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "AAO-HNS – Tinnitus Clinical Practice Guidelines",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:41.968180+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Tinnitus"
-      },
-      {
-        "name": "AIISH",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:03.246370+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "AIISH Announcements",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:40.980568+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "ASHA Audiology News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:03.543912+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing, Speech-language pathology"
-      },
-      {
-        "name": "ASHA Journals Academy",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:04.161964+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "500 Server Error: Internal Server Error for url: https://academy.pubs.asha.org/",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "ASHA Leader",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:03.789170+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://leader.pubs.asha.org/",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "ASHA News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:03.706941+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "ASHA – AAC Practice Portal",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:46.580267+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "AAC, Speech-language pathology"
-      },
-      {
-        "name": "ASHA – Adult Dysphagia Practice Portal",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:42.872285+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Dysphagia & feeding, Speech-language pathology"
-      },
-      {
-        "name": "ASHA – Advocacy and Policy",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:35.248841+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy, Speech-language pathology"
-      },
-      {
-        "name": "ASHA – Dysphagia Evidence Maps",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:44.993350+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Dysphagia & feeding, Speech-language pathology"
-      },
-      {
-        "name": "ASHA – Pediatric Feeding and Swallowing",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:43.095995+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Dysphagia & feeding, Speech-language pathology"
-      },
-      {
-        "name": "ASHA – Speech-Language Pathology News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:26.899783+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "AYJNISHD Latest Events",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:42.555577+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "Academy of Neurologic Physical Therapy – Vestibular Rehabilitation",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:41.246739+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Vestibular"
-      },
-      {
-        "name": "Advanced Bionics – Newsroom",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:26.665967+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "American Academy of Audiology",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:04.367908+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://www.audiology.org/",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "American Auditory Society",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:05.827212+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.amaudiology.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.amaudiology.org', port=443): Failed to resolve 'www.amaudiology.org' ([Errno -2] Name or service not known)\"))",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "American Cleft Palate-Craniofacial Association",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:36.523512+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "American Tinnitus Association",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:41.653765+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Tinnitus"
-      },
-      {
-        "name": "Anusandhan National Research Foundation – Funding Calls",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:55.417965+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "Assistive Technology Industry Association",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:49.505448+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "AudiologyOnline",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:04.980002+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "AudiologyOnline – AO News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:23.124030+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "AudiologyOnline – Clinical Articles",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:23.387377+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "AudiologyOnline – Press Releases",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:22.684627+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "BIRAC – Calls and Funding Opportunities",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:58.932583+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "British Society of Audiology",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:05.805178+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "Bárány Society – ICVD Consensus Documents",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:40.403840+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "Bárány Society – Vestibular Medicine and Research",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:37.424939+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Vestibular, Research & technology"
-      },
-      {
-        "name": "ClinicalTrials.gov – Clinical Studies",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:25.324803+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "Cochlear ProNews – Professional Updates",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:25.551360+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "Cochlear – Media Releases",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:25.806353+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "Cochrane",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:52.464951+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "Cochrane – Evidence",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:26.734420+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "Communication Matters – AAC News and Resources",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:48.987617+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "AAC"
-      },
-      {
-        "name": "DEPwD – Notifications",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:30.807986+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy"
-      },
-      {
-        "name": "Department of Biotechnology – eProMIS Research Funding",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:57.099940+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.dbtepromis.nic.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "Department of Health Research – DHR e-PMS Calls and Schemes",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:53.825154+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "Department of Science and Technology – Calls for Proposals",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:56.216063+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "Dysphagia Research Society",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:45.751888+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://www.dysphagiaresearch.org/",
-        "focus": "Dysphagia & feeding, Research & technology"
-      },
-      {
-        "name": "FDA – Medical Devices",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:25.474869+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "404 Client Error: Not Found for url: https://www.fda.gov/apology_objects/abuse-detection-apology.html",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "HHTM – Dizziness Depot",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:14.172485+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Vestibular, Audiology & hearing"
-      },
-      {
-        "name": "HHTM – Hear in Private Practice",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:22.132379+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "HHTM – Hearing Economics",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:19.492182+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "HHTM – Hearing News Watch",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:08.541235+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "HHTM – Hearing Technologies",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:11.434034+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "HHTM – Tinnitus Education Corner",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:16.762543+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Tinnitus, Audiology & hearing"
-      },
-      {
-        "name": "Hearing Health & Technology Matters",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:05.077674+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology, Audiology & hearing"
-      },
-      {
-        "name": "Hearing Review",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:23.571622+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "Hearing Tracker",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:23.811110+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Audiology & hearing"
-      },
-      {
-        "name": "ICMR – Calls for Proposals and Extramural Grants",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:51.498994+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "ICMR – e-PMS Research Project Announcements",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:52.419401+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "IEEE Engineering in Medicine and Biology Society",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:26.138111+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "ISAAC – AAC News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:47.992639+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "AAC"
-      },
-      {
-        "name": "ISHA",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:26:58.549144+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "ISHA News and Events",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:26:59.007018+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "ISHA Professional Announcements",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:26:59.308072+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "India Science and Technology – Ongoing Calls for Proposals",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:24.484956+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.indiascienceandtechnology.gov.in', port=443): Max retries exceeded with url: /latest-updates (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.indiascienceandtechnology.gov.in', port=443) at 0x7b6950df58d0>, 'Connection to www.indiascienceandtechnology.gov.in ti",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "International Dysphagia Diet Standardisation Initiative",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:45.560724+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Dysphagia & feeding"
-      },
-      {
-        "name": "International Society for Augmentative and Alternative Communication",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:39.794487+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "AAC"
-      },
-      {
-        "name": "AIIMS Bathinda Recruitment",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:52:27.764146+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "AIIMS Examination and Recruitment Portal",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:52:33.480725+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "AIIMS New Delhi",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:45:59.350063+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "AIISH Advertisement No. 25/2026",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:28:58.976629+05:30",
-        "available": true,
-        "itemsFound": 1,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "AIISH Job Opportunities",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:37:20.467808+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "AYJNISHD Recruitment",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:39:38.885052+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "Chengalpattu District Health Society – Audiologist cum Speech Therapist",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:29:01.241005+05:30",
-        "available": true,
-        "itemsFound": 1,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "Chengalpattu District Health Society – Audiometric Technician",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:29:01.372889+05:30",
-        "available": true,
-        "itemsFound": 1,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "Dr Ram Manohar Lohia Hospital Recruitment",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:52:35.368795+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='rmlh.mohfw.gov.in', port=443): Max retries exceeded with url: /index1.aspx?langid=1&lev=2&lid=181&lsid=201 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "Employees State Insurance Corporation",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:53:00.854802+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.esic.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.esic.gov.in', port=443) at 0x7b69514d45d0>, 'Connection to www.esic.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "Medical Services Recruitment Board Tamil Nadu",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:01:46.730192+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.mrb.tn.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.mrb.tn.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "Ministry of Health and Family Welfare Vacancies",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:52:34.331584+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "NHM DNHDD – Audiologist cum Speech Therapist",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:29:01.864378+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "NHM Mysuru – Audiologist",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:29:03.637005+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "NIEPID",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:39:45.865497+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "NIEPMD",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:40:11.136187+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='niepmd.tn.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='niepmd.tn.nic.in', port=443) at 0x7b695091f350>, 'Connection to niepmd.tn.nic.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "NIMHANS",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:41:18.887652+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Assam",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:00:05.278548+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='nhm.assam.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nhm.assam.gov.in', port=443) at 0x7b6951173510>, 'Connection to nhm.assam.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Gujarat",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:03:03.311709+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='nhm.gujarat.gov.in', port=443): Read timed out. (read timeout=25)",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Haryana",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:00:58.521134+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='nhmharyana.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nhmharyana.gov.in', port=443) at 0x7b6950a06510>, 'Connection to nhmharyana.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission India",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:58:43.673147+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Karnataka",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:00:33.222750+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='nhm.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nhm.karnataka.gov.in', port=443) at 0x7b6951623590>, 'Connection to nhm.karnataka.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Kerala",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:59:39.637087+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Madhya Pradesh",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:02:37.669623+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.nhmmp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nhmmp.gov.in', port=443) at 0x7b695023c050>, 'Connection to www.nhmmp.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Maharashtra",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:00:07.671857+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Odisha",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:02:12.383119+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='nhmodisha.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nhmodisha.gov.in', port=443) at 0x7b695023dbd0>, 'Connection to nhmodisha.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Punjab",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:59:08.971412+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='nhm.punjab.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='nhm.punjab.gov.in', port=443) at 0x7b69513a2650>, 'Connection to nhm.punjab.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Rajasthan",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:03:03.596006+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='nhmrajasthan.nic.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='nhmrajasthan.nic.in', port=443): Failed to resolve 'nhmrajasthan.nic.in' ([Errno -2] Name or service not known)\"))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "National Health Mission Uttar Pradesh",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:01:18.127274+05:30",
-        "available": true,
-        "itemsFound": 0,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "PDUNIPPD CDEIC ASLP Recruitment – Advertisement 01/2026",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:29:00.646048+05:30",
-        "available": true,
-        "itemsFound": 1,
-        "error": "",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "PGIMER Chandigarh",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:41:19.428185+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='pgimer.edu.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Ahmedabad",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:53:52.752869+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbahmedabad.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbahmedabad.gov.in', port=443) at 0x7b6950a1c550>, 'Connection to www.rrbahmedabad.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Ajmer",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:54:18.040296+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbajmer.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbajmer.gov.in', port=443) at 0x7b6950d09c90>, 'Connection to www.rrbajmer.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Bhopal",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:54:22.791511+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbbhopal.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.rrbbhopal.gov.in', port=443): Failed to resolve 'www.rrbbhopal.gov.in' ([Errno -3] Temporary failure in name resolution)\"))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Bhubaneswar",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:53:26.705057+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbbbs.gov.in', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.rrbbbs.gov.in', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Bilaspur",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:54:48.311512+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbbilaspur.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbbilaspur.gov.in', port=443) at 0x7b69514d6510>, 'Connection to www.rrbbilaspur.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB CEN 05/2026 Paramedical Notification",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:55:39.673553+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='rrb.indianrailways.gov.in', port=443): Read timed out. (read timeout=25)",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Chandigarh",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:55:14.109892+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbcdg.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbcdg.gov.in', port=443) at 0x7b6950a0e510>, 'Connection to www.rrbcdg.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Chennai",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:53:26.156630+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbchennai.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbchennai.gov.in', port=443) at 0x7b694eb57390>, 'Connection to www.rrbchennai.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Gorakhpur",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:56:05.458617+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbgkp.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbgkp.gov.in', port=443) at 0x7b695163bc90>, 'Connection to www.rrbgkp.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Guwahati",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:56:30.751154+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbguwahati.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbguwahati.gov.in', port=443) at 0x7b6950a04650>, 'Connection to www.rrbguwahati.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Kolkata",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:56:56.526410+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbkolkata.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbkolkata.gov.in', port=443) at 0x7b6950a0d750>, 'Connection to www.rrbkolkata.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Mumbai",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:56:56.796302+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbmumbai.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.rrbmumbai.gov.in', port=443): Failed to resolve 'www.rrbmumbai.gov.in' ([Errno -2] Name or service not known)\"))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Patna",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:57:21.943016+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbpatna.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbpatna.gov.in', port=443) at 0x7b694eb57f90>, 'Connection to www.rrbpatna.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Prayagraj",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:53:27.470388+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbald.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Ranchi",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:57:22.765790+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbranchi.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Secunderabad",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:57:48.033334+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbsecunderabad.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbsecunderabad.gov.in', port=443) at 0x7b695163a310>, 'Connection to www.rrbsecunderabad.gov.in timed out. (connect timeout=25)'))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "RRB Thiruvananthapuram",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T00:58:13.325753+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.rrbthiruvananthapuram.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.rrbthiruvananthapuram.gov.in', port=443) at 0x7b69514e4f50>, 'Connection to www.rrbthiruvananthapuram.gov.in timed out. (connect timeout=",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "State Health Society Bihar",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:01:18.914417+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='shs.bihar.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "West Bengal Health Recruitment Board",
-        "type": "jobs",
-        "checkedAt": "2026-12-14T01:01:46.828421+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='www.wbhrb.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.wbhrb.in', port=443): Failed to resolve 'www.wbhrb.in' ([Errno -5] No address associated with hostname)\"))",
-        "focus": "Government vacancies"
-      },
-      {
-        "name": "Journal of Vestibular Research",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:40.835630+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://content.iospress.com/journals/journal-of-vestibular-research",
-        "focus": "Vestibular, Research & technology"
-      },
-      {
-        "name": "MED-EL – Press Releases",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:25.998122+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "Ministry of Health and Family Welfare",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:48.778883+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy"
-      },
-      {
-        "name": "NCAHP",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:02.045535+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://ncahp.abdm.gov.in/",
-        "focus": "Professional policy"
-      },
-      {
-        "name": "NCAHP – National Commission for Allied and Healthcare Professions",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:29.018902+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://ncahp.abdm.gov.in/",
-        "focus": "Professional policy"
-      },
-      {
-        "name": "NIDCD – News and Events",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:28.836154+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "NIDCD – Research",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:49.741112+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "NIH – Research News Releases",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:24.949075+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "NIMHANS",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:48.742303+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "National Aphasia Association",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:37.054244+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "403 Client Error: Forbidden for url: https://www.aphasia.org/",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "National Institute on Deafness and Other Communication Disorders",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:50.829677+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "National Institutes of Health News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:51.174016+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "PIB – Health and Social Justice Releases",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:34.525280+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy"
-      },
-      {
-        "name": "Press Information Bureau",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:50.508875+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "PubMed – Speech, Language, Hearing and Balance Research",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:25.163520+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Vestibular, Research & technology, Audiology & hearing, Speech-language pathology"
-      },
-      {
-        "name": "RCI",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:01.490588+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy"
-      },
-      {
-        "name": "RCI – Circulars and Notifications",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:28.414757+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy"
-      },
-      {
-        "name": "RCSLT – Eating, Drinking and Swallowing",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:46.052917+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Dysphagia & feeding, Speech-language pathology"
-      },
-      {
-        "name": "RCSLT – News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:27.897335+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "RCSLT – Policy and Campaigns",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:28.462838+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy, Speech-language pathology"
-      },
-      {
-        "name": "RCSLT – Policy and Influencing",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:35.340702+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Professional policy, Speech-language pathology"
-      },
-      {
-        "name": "Royal College of Speech and Language Therapists",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:29.117266+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "SpeechPathology.com – Clinical Articles",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:27.148909+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Speech-language pathology"
-      },
-      {
-        "name": "Stuttering Foundation",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:36.949642+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "VA/DoD – Tinnitus Clinical Practice Guideline",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:42.643062+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Tinnitus"
-      },
-      {
-        "name": "Vestibular Disorders Association",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:29.249357+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Vestibular"
-      },
-      {
-        "name": "Vestibular Disorders Association – Research",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:27:40.602327+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Vestibular, Research & technology"
-      },
-      {
-        "name": "WHO – Assistive Technology",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:35.036654+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "Research & technology"
-      },
-      {
-        "name": "World Health Organization News",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:51.742122+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "unhashable type: 'slice'",
-        "focus": "General ASLP"
-      },
-      {
-        "name": "eGazette of India",
-        "type": "news",
-        "checkedAt": "2026-12-14T00:28:32.305449+05:30",
-        "available": false,
-        "itemsFound": 0,
-        "error": "HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
-        "focus": "Professional policy"
-      }
-    ]
+    "sources": []
   },
-  "editorialNote": "Only dated, relevant and non-duplicate updates are included. Vacancies are listed only while their application deadline is open. Always verify the original notice."
+  "editorialNote": "Restored the last populated, previously verified news digest after an automated source-discovery error. Individual article publication dates are retained. The source monitor will refresh after the corrected scanner completes its next run. Always verify the original notice and eligibility."
 }
