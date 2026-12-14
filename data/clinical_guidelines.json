@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "updatedAt": "2026-12-14",
-  "editorialNote": "Curated starting directory of official and professional resource hubs. Not exhaustive. Check publication/review status, intended population and jurisdiction. International guidance is not automatically applicable as Indian law or protocol.",
+  "editorialNote": "Curated directory of official Indian programme/policy resources, formal clinical practice guidelines/consensus documents, and specialty clinical practice resources. These are not interchangeable: entries are labelled by type. Always check publication/review status, intended population, professional scope and jurisdiction. International guidance is not automatically applicable as Indian law or protocol.",
   "resources": [
     {
       "id": "india-ear",
@@ -189,6 +189,303 @@
       "description": "Recommendations on support and management for autistic children and young people. Review the complete guideline and local service context.",
       "url": "https://www.nice.org.uk/guidance/cg170/chapter/recommendations",
       "scope": "United Kingdom clinical guideline"
+    },
+    {
+      "id": "jcih-2019",
+      "title": "Year 2019 Position Statement: Early Hearing Detection and Intervention",
+      "organization": "Joint Committee on Infant Hearing",
+      "region": "International",
+      "area": "Screening & early identification",
+      "kind": "Consensus position statement",
+      "description": "Multidisciplinary consensus on newborn/infant screening, identification, audiological and medical evaluation, and early intervention. JCIH FAQs include updates from February 2024.",
+      "url": "https://www.jcih.org/posstatemts.htm/default.htm",
+      "scope": "International consensus resource; adapt to Indian programme requirements"
+    },
+    {
+      "id": "asha-newborn-screen",
+      "title": "Newborn Hearing Screening",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Screening & early identification",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Practical overview of well-baby and NICU screening pathways, OAE/A-ABR considerations, rescreening and follow-up. References JCIH 2019 recommendations.",
+      "url": "https://www.asha.org/practice-portal/professional-issues/newborn-hearing-screening/",
+      "scope": "United States practice resource; local screening pathway may differ"
+    },
+    {
+      "id": "asha-child-hearing-screen",
+      "title": "Childhood Hearing Screening",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Screening & early identification",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Screening considerations for children, including methods, referral and follow-up. Use age-appropriate, validated procedures and local referral pathways.",
+      "url": "https://www.asha.org/practice-portal/professional-issues/childhood-hearing-screening/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-adult-hearing-screen",
+      "title": "Adult Hearing Screening",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Screening & early identification",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Overview of adult hearing screening considerations, screening approaches and referral for comprehensive audiological evaluation.",
+      "url": "https://www.asha.org/practice-portal/professional-issues/adult-hearing-screening/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-child-hearing",
+      "title": "Hearing Loss in Children",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Covers identification, assessment and intervention considerations for children with hearing loss, including family-centred early intervention and ongoing surveillance.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/hearing-loss-in-children/",
+      "scope": "United States practice resource; consider multilingual and local service context"
+    },
+    {
+      "id": "asha-adult-hearing",
+      "title": "Hearing Loss in Adults",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical topic resource for adult hearing-loss assessment, communication impact, management and rehabilitation.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/hearing-loss/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-ha-adult",
+      "title": "Hearing Aids for Adults",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Hearing technology",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Covers hearing-aid selection, fitting, electroacoustic quality control, real-ear verification, counselling and outcome validation. ASHA describes real-ear measures as the gold standard for fitting verification.",
+      "url": "https://www.asha.org/practice-portal/professional-issues/hearing-aids-for-adults/",
+      "scope": "United States practice resource; align with current standards and local scope"
+    },
+    {
+      "id": "asha-ha-child",
+      "title": "Hearing Aids for Children",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Hearing technology",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Paediatric hearing-aid fitting and management considerations, including verification, family involvement, monitoring and outcomes.",
+      "url": "https://www.asha.org/practice-portal/professional-issues/hearing-aids-for-children/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-ci",
+      "title": "Cochlear Implants",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Hearing technology",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Overview of cochlear implant candidacy, team roles, assessment, counselling, habilitation/rehabilitation and follow-up across the lifespan.",
+      "url": "https://www.asha.org/practice-portal/professional-issues/cochlear-implants/",
+      "scope": "United States practice resource; candidacy and funding pathways vary by country"
+    },
+    {
+      "id": "ci-adult-candidacy",
+      "title": "Recommendations for Determining Cochlear Implant Candidacy in Adults",
+      "organization": "American Cochlear Implant Alliance Task Force",
+      "region": "International",
+      "area": "Hearing technology",
+      "kind": "Peer-reviewed task-force recommendations",
+      "description": "Adult CI candidacy recommendations include appropriately fitted and verified hearing aids and aided speech-recognition assessment. Review the full paper and local referral criteria.",
+      "url": "https://www.audiology.org/wp-content/uploads/2023/11/The-Laryngoscope-2023-Zeitler-American-Cochlear-Implant-Alliance-Task-Force-Recommendations-for-Determining-Cochlear.pdf",
+      "scope": "International professional recommendations; not Indian eligibility policy"
+    },
+    {
+      "id": "asha-capd",
+      "title": "Central Auditory Processing Disorder",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical resource on CAPD roles, screening, comprehensive assessment, differential considerations and intervention. Interpret test findings in the context of language, cognition, attention and peripheral hearing.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/central-auditory-processing-disorder/",
+      "scope": "United States practice resource; diagnostic criteria and test norms require local appraisal"
+    },
+    {
+      "id": "asha-tinnitus",
+      "title": "Tinnitus and Hyperacusis",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical overview of tinnitus and sound-tolerance concerns, including screening, assessment, counselling, management and referral considerations.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/tinnitus-and-hyperacusis/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-vestibular",
+      "title": "Balance System Disorders",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Vestibular & balance",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Covers vestibular screening, case history, audiological and vestibular assessment, interpretation, differential considerations and interprofessional care.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/balance-system-disorders/",
+      "scope": "United States practice resource; emergency triage and medical referral remain essential"
+    },
+    {
+      "id": "vestibular-rehab-cpg",
+      "title": "Vestibular Rehabilitation for Peripheral Vestibular Hypofunction: Updated Clinical Practice Guideline",
+      "organization": "Academy of Neurologic Physical Therapy, APTA",
+      "region": "International",
+      "area": "Vestibular & balance",
+      "kind": "Clinical practice guideline",
+      "description": "Evidence-based guideline on supervised vestibular rehabilitation for peripheral vestibular hypofunction, including gaze-stabilisation and balance exercise considerations. Apply only within training and scope.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34864777/",
+      "scope": "International guideline; confirm current full text and professional scope"
+    },
+    {
+      "id": "asha-aphasia",
+      "title": "Aphasia",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Neurogenic communication",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Adult acquired aphasia resource covering screening, comprehensive language assessment, differential diagnosis, person-centred intervention and participation outcomes. Emphasises assessment in the person's languages.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/aphasia/",
+      "scope": "United States practice resource; multilingual assessment is especially important"
+    },
+    {
+      "id": "asha-dysarthria",
+      "title": "Dysarthria in Adults",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Neurogenic communication",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical resource for assessment and differential diagnosis of dysarthria, co-occurring motor-speech and swallowing conditions, intervention planning and AAC considerations.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/dysarthria-in-adults/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-apraxia-adult",
+      "title": "Acquired Apraxia of Speech",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Neurogenic communication",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical resource for acquired apraxia of speech assessment, differential diagnosis from dysarthria/aphasia and intervention planning.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/acquired-apraxia-of-speech/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-apraxia-child",
+      "title": "Childhood Apraxia of Speech",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Speech & language",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Paediatric clinical resource covering assessment, differential diagnosis, treatment planning and monitoring for childhood apraxia of speech.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/childhood-apraxia-of-speech/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-speech-sound",
+      "title": "Speech Sound Disorders: Articulation and Phonology",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Speech & language",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical topic resource covering speech-sound assessment, phonological and articulation patterns, differential considerations and intervention approaches.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/articulation-and-phonology/",
+      "scope": "United States practice resource; consider language- and dialect-specific norms"
+    },
+    {
+      "id": "asha-language",
+      "title": "Spoken Language Disorders",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Speech & language",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical resource on spoken-language screening, assessment and intervention across receptive, expressive, semantic, syntactic and pragmatic domains.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/spoken-language-disorders/",
+      "scope": "United States practice resource; use culturally and linguistically appropriate assessment"
+    },
+    {
+      "id": "asha-fluency",
+      "title": "Stuttering, Cluttering, and Fluency",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Speech & language",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical resource on fluency screening, assessment, differential considerations, counselling and intervention across age groups.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/fluency-disorders/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-voice",
+      "title": "Voice Disorders",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Speech & language",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Covers voice screening and comprehensive assessment, referral for medical examination, outcome measures and behavioural voice intervention considerations.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/voice-disorders/",
+      "scope": "United States practice resource; laryngeal/medical evaluation as indicated"
+    },
+    {
+      "id": "asha-dysphagia-adult",
+      "title": "Adult Dysphagia",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Feeding & swallowing",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical resource covering adult dysphagia screening, clinical and instrumental assessment, management, counselling and interprofessional care. Instrumental studies are used when clinically indicated and available.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/adult-dysphagia/",
+      "scope": "United States practice resource; local medical pathways and scope apply"
+    },
+    {
+      "id": "asha-feeding-child",
+      "title": "Pediatric Feeding and Swallowing",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Feeding & swallowing",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Paediatric feeding and swallowing resource covering assessment, medical/nutritional considerations, intervention, family coaching and team-based care.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/pediatric-feeding-and-swallowing/",
+      "scope": "United States practice resource"
+    },
+    {
+      "id": "asha-aac",
+      "title": "Augmentative and Alternative Communication (AAC)",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "AAC & assistive communication",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "AAC assessment and intervention across the lifespan, including unaided, low-tech and high-tech systems, access methods, language representation and communication-partner training.",
+      "url": "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/",
+      "scope": "United States practice resource; individualise languages, vocabulary and access"
+    },
+    {
+      "id": "asha-autism",
+      "title": "Autism Spectrum Disorder",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Neurodevelopmental & communication",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Clinical resource for SLP roles in screening, assessment and intervention, social communication, language, AAC and collaborative support for autistic people.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/autism/",
+      "scope": "United States practice resource; neurodiversity-affirming and person-centred practice"
+    },
+    {
+      "id": "asha-cleft",
+      "title": "Cleft Lip and Palate",
+      "organization": "ASHA Practice Portal",
+      "region": "International",
+      "area": "Speech & language",
+      "kind": "Specialty clinical practice resource (not a formal CPG)",
+      "description": "Interprofessional clinical resource on speech, resonance, hearing, feeding and communication assessment and management for cleft and craniofacial conditions.",
+      "url": "https://www.asha.org/practice-portal/clinical-topics/cleft-lip-and-palate/",
+      "scope": "United States practice resource"
     }
   ]
 }
