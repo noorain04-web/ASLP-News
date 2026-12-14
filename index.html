@@ -151,7 +151,7 @@ function renderNews(){
  const items=(digest.news||[]).filter(item=>{
   const region=regionOf(item),topics=item.topics||[];
   const topic=$('topicFilter')?.value||'all',regionChoice=$('regionFilter')?.value||'all';const matches=audienceOf(item)===activeAudience&&(topic==='all'||topics.includes(topic))&&(regionChoice==='all'||regionChoice===region);
-  const hay=[item.title,item.summary,item.source,(item.sources||[]).join(' '),topics.join(' ')].join(' ').toLowerCase();
+  const hay=[item.title,item.summary,item.source,item.professionalRelevance,item.evidenceType,item.evidenceNote,(item.sources||[]).join(' '),topics.join(' ')].join(' ').toLowerCase();
   return matches&&(!q||hay.includes(q));
  }).sort((a,b)=>String(b.published).localeCompare(String(a.published)));
  const root=$('newsList');
