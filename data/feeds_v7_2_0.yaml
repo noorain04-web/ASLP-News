@@ -49,6 +49,23 @@ news_sources:
     url: "https://academy.pubs.asha.org/"
     official: true
 
+  # Direct journal table-of-contents RSS feeds for peer-reviewed clinical evidence.
+  - name: "American Journal of Audiology – Journal RSS"
+    url: "https://pubs.asha.org/action/showFeed?type=etoc&feed=rss&jc=aja"
+    official: true
+
+  - name: "American Journal of Speech-Language Pathology – Journal RSS"
+    url: "https://pubs.asha.org/action/showFeed?type=etoc&feed=rss&jc=ajslp"
+    official: true
+
+  - name: "Journal of Speech, Language, and Hearing Research – Journal RSS"
+    url: "https://pubs.asha.org/action/showFeed?type=etoc&feed=rss&jc=jslhr"
+    official: true
+
+  - name: "Language, Speech, and Hearing Services in Schools – Journal RSS"
+    url: "https://pubs.asha.org/action/showFeed?type=etoc&feed=rss&jc=lshss"
+    official: true
+
 
   # ==============================
   # AUDIOLOGY
@@ -127,6 +144,10 @@ news_sources:
   - name: "Hearing Review"
     url: "https://hearingreview.com/"
     official: false
+
+  - name: "Ear and Hearing – Current Issue RSS"
+    url: "https://journals.lww.com/ear-hearing/_layouts/15/OAKS.Journals/feed.aspx?FeedType=CurrentIssue"
+    official: true
 
   - name: "Hearing Tracker"
     url: "https://www.hearingtracker.com/"
