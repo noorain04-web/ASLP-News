@@ -2579,6 +2579,7 @@ def send_telegram(
             timeout=25,
         )
         response.raise_for_status()
+    print(f"Telegram alert delivered successfully in {len(chunks)} message(s).")
 
 
 # ============================================================
