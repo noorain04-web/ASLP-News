@@ -227,7 +227,8 @@
 <script>
 (function(){
 'use strict';
-const DATA_URL='data/latest_digest.json';
+const DATA_URL='/ASLP-News/data/latest_digest.json';
+const GUIDELINES_URL='/ASLP-News/data/clinical_guidelines.json';
 let digest={news:[],conferences:[],jobs:[],sourceHealth:{checked:0,available:0,unavailable:0,sources:[]}};
 let activeJobFilter='all',activeAudience='clinicians',activeNewsCategory='all',activeNewsRegion='all';
 const $=id=>document.getElementById(id);
@@ -235,6 +236,7 @@ const esc=value=>String(value==null?'':value).replace(/[&<>"']/g,ch=>({'&':'&amp
 const safeHref=value=>{const url=String(value||'');return /^https:\/\//i.test(url)?esc(url):'#';};
 const fmtDate=value=>{if(!value)return 'Date not listed';const d=new Date(value+'T00:00:00');return isNaN(d)?value:new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'}).format(d)};
 const daysUntil=value=>{const d=new Date(value+'T00:00:00+05:30'),n=new Date();return Math.ceil((d-new Date(n.toLocaleString('en-US',{timeZone:'Asia/Kolkata'})))/86400000)};
+const todayIST=()=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const v={};p.forEach(x=>{v[x.type]=x.value});return v.year+'-'+v.month+'-'+v.day};
 const regionOf=item=>item.region||(String(item.source||'').match(/ISHA|AIISH|RCI|NCAHP|PIB|India|MoHFW/i)?'India':'International');
 function classifyEvidence(item){
  const t=[item.title,item.summary,item.source].join(' ').toLowerCase();
@@ -267,9 +269,9 @@ function clinicalBriefMarkup(item){
 function isCurrentNews(item){
  const published=String(item.published||"").slice(0,10);
  if(published.length!==10||published[4]!=="-"||published[7]!=="-")return false;
- const todayIST=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata"}).format(new Date());
- const age=Math.floor((Date.parse(todayIST+"T00:00:00Z")-Date.parse(published+"T00:00:00Z"))/86400000);
- const activeFunding=item.contentType==="Research funding call"&&item.applicationDeadline&&item.applicationDeadline>=todayIST;
+ const today=todayIST();
+ const age=Math.floor((Date.parse(today+"T00:00:00Z")-Date.parse(published+"T00:00:00Z"))/86400000);
+ const activeFunding=item.contentType==="Research funding call"&&item.applicationDeadline&&item.applicationDeadline>=today;
  return age>=0&&(age<=7||Boolean(activeFunding));
 }
 function currentNewsItems(){return (digest.news||[]).filter(isCurrentNews);}
@@ -304,8 +306,8 @@ function renderNews(){
  }).join('');
 }
 function renderConferences(){
- const todayIST=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
- const items=(digest.conferences||[]).filter(e=>e.start&&e.end&&e.end>=todayIST).sort((a,b)=>a.start.localeCompare(b.start));
+ const today=todayIST();
+ const items=(digest.conferences||[]).filter(e=>e.start&&e.end&&e.end>=today).sort((a,b)=>a.start.localeCompare(b.start));
  $('statEvents').textContent=items.length;
  const root=$('conferenceList'),quick=$('nextEvents');
  if(!items.length){root.innerHTML='<div class="empty">No verified conferences have been confirmed inside the next 90 days.</div>';quick.innerHTML='<p class="muted" style="font-size:.82rem">No confirmed events in the current 90-day window.</p>';return;}
@@ -321,7 +323,7 @@ function renderConferences(){
 }
 function renderJobs(){
  const todayIST=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
- const items=(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=todayIST&&(activeJobFilter==="all"||(j.governmentLevel||"Central")===activeJobFilter)).sort((a,b)=>a.deadline.localeCompare(b.deadline));
+ const items=(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=today&&(activeJobFilter==="all"||(j.governmentLevel||"Central")===activeJobFilter)).sort((a,b)=>a.deadline.localeCompare(b.deadline));
  const root=$('jobList'),high=$('jobHighlights');
  $('statJobs').textContent=(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=todayIST).length;
  if(!items.length){root.innerHTML='<div class="empty">No matching open public-sector vacancies were verified in the latest scan. This is not proof that no vacancy exists; check the official recruitment portals as well.</div>';}
@@ -356,7 +358,7 @@ function renderGuidelines(){
 }
 async function loadGuidelines(){
  try{
-  const response=await fetch('data/clinical_guidelines.json?v='+Date.now(),{cache:'no-store'});
+  const response=await fetch(GUIDELINES_URL+'?v='+Date.now(),{cache:'no-store'});
   if(!response.ok)throw new Error('Reference directory is not available.');
   const data=await response.json();
   if(!data||data.schemaVersion!=='1.0'||!Array.isArray(data.resources))throw new Error('Reference directory format is not recognised.');
@@ -396,11 +398,28 @@ async function loadDigest(){
   if(!response.ok)throw new Error('The latest dashboard feed is not available yet.');
   const data=await response.json();
   if(!data||data.schemaVersion!=='1.0')throw new Error('The dashboard feed format is not recognised.');
-  digest=data;renderAll();$('loadWarning').classList.add('hidden');
+  digest=data;
+  $('loadWarning').classList.add('hidden');
+  const renderErrors=[];
+  [['updates',renderNews,'newsList'],['conferences',renderConferences,'conferenceList'],['vacancies',renderJobs,'jobList'],['source status',renderSources,'sourceSummary']].forEach(([label,fn,target])=>{
+   try{fn();}catch(renderError){renderErrors.push(label+': '+renderError.message);const node=$(target);if(node)node.innerHTML='<div class="empty">This section could not be displayed. Please refresh the page. ('+esc(renderError.message)+')</div>';}
+  });
+  try{
+   const date=digest.date||todayIST();
+   $('heroDate').textContent=fmtDate(date);
+   $('updatedLabel').innerHTML='Updated<br>'+esc(digest.updatedAt?new Date(digest.updatedAt).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Awaiting scan');
+   const current=currentNewsItems(),health=digest.sourceHealth||{};
+   $('statNews').textContent=current.length;
+   $('heroSummary').textContent=current.length+' current updates · '+(digest.conferences||[]).length+' upcoming conferences · '+(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=todayIST()).length+' open public vacancies.';
+   const status=$('digestFreshness');
+   if(status){status.className='digest-freshness '+((health.news?.checked>0&&health.news?.available===0)?'warn':'ok');status.innerHTML='<strong>Source verification:</strong> '+Number(health.news?.available||0)+'/'+Number(health.news?.checked||0)+' news sources reachable in the last recorded scan. '+(current.length?'Showing '+current.length+' recent updates.':'No items meet the current date window; the feed needs a fresh scan.')+(renderErrors.length?' Display issue: '+esc(renderErrors.join('; ')): '');}
+  }catch(summaryError){renderErrors.push('summary: '+summaryError.message);}
  }catch(err){
-  $('loadWarning').textContent='Live feed could not be refreshed: '+err.message+'. The dashboard will continue showing the last available snapshot when one is present.';
+  $('loadWarning').textContent='The live feed could not be loaded: '+err.message+'. Check the data feed path and try Refresh.';
   $('loadWarning').classList.remove('hidden');
-  if(!digest.date){$('newsList').innerHTML='<div class="empty">The daily feed is not published yet. Please refresh after the scheduled scan.</div>';}
+  $('newsList').innerHTML='<div class="empty">Updates could not be loaded. '+esc(err.message)+'</div>';
+  $('conferenceList').innerHTML='<div class="empty">Conference data could not be loaded.</div>';
+  $('jobList').innerHTML='<div class="empty">Vacancy data could not be loaded.</div>';
  }finally{button.disabled=false;button.textContent='↻ Refresh';}
 }
 $('refreshBtn').addEventListener('click',loadDigest);
