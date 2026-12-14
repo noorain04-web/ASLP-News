@@ -2312,6 +2312,46 @@ def evidence_profile(item):
     return ("Professional news / update", "This item is presented as a professional update; no formal evidence grade is assigned.")
 
 
+
+def clinical_brief(item):
+    """Build a cautious, source-led clinical brief without inventing outcomes."""
+    source_text = clean_text(item.get("title", "") + " " + item.get("summary", "") + " " + item.get("body", "")[:5000])
+    normalized = normalize(source_text)
+    topics = item.get("topics", [])
+    population = "Not specified in the available source summary."
+    population_patterns = [
+        (["newborn", "neonate", "infant"], "Newborns / infants (as described in the source)"),
+        (["paediatric", "pediatric", "child", "children", "school-age"], "Children / paediatric population (as described in the source)"),
+        (["older adults", "geriatric", "age-related", "presbycusis"], "Older adults / geriatric population (as described in the source)"),
+        (["adult", "adults"], "Adults (as described in the source)"),
+        (["caregiver", "parent-mediated"], "Children and/or caregivers (confirm exact population in the original source)"),
+    ]
+    for terms, label in population_patterns:
+        if any(term in normalized for term in terms):
+            population = label
+            break
+    content_type = item.get("content_type", "Professional update")
+    if content_type == "Device / product update":
+        key_update = item.get("summary") or "The source announces a product or technology development."
+        practice = "For counselling or device selection, confirm local regulatory status, availability, candidacy criteria, compatibility, independent clinical outcomes and service requirements. Manufacturer claims are not comparative evidence."
+    elif content_type == "Research funding call":
+        key_update = item.get("summary") or "The source describes a research funding opportunity."
+        practice = "This is a research opportunity, not evidence for a clinical intervention. Check eligibility, methodology requirements, funding conditions and deadline."
+    else:
+        key_update = item.get("summary") or "Consult the original source for reported findings and recommendations."
+        practice = item.get("research_relevance") or professional_impact(item)
+        practice += " Confirm the population, setting, assessment methods, intervention details and outcome measures in the original publication before applying the information."
+    evidence_type, evidence_note = evidence_profile(item)
+    return {
+        "patientPopulation": population,
+        "clinicalFocus": ", ".join(topics[:5]) if topics else "Review the original source to confirm the clinical specialty.",
+        "keyUpdate": key_update,
+        "practiceConsiderations": practice,
+        "limitations": evidence_note,
+        "evidenceType": evidence_type,
+    }
+
+
 # ============================================================
 # FORMAT
 # ============================================================
@@ -2623,6 +2663,7 @@ def main():
         "contentType": item.get("content_type", "News / research update"),
         "evidenceType": evidence_profile(item)[0],
         "evidenceNote": evidence_profile(item)[1],
+        "clinicalBrief": clinical_brief(item),
         "applicationDeadline": item["application_deadline"].isoformat() if item.get("application_deadline") else "",
         "region": "India" if any(token in (str(item.get("source", "")) + " " + str(item.get("url", ""))).lower() for token in ("isha", "aiish", "rci", "ncahp", "gov.in", "nic.in", "india")) else "International",
         "score": item.get("score", 0),
