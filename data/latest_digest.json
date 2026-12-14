@@ -15,7 +15,8 @@
       "official": true,
       "region": "International",
       "topics": [
-        "Audiology"
+        "Audiology",
+        "Hearing Aids & Assistive Listening"
       ],
       "published": "2026-08-12",
       "summary": "Oticon announced Reveal, a hearing-aid platform using two AI systems designed to balance speech access with surrounding contextual sounds. The company also highlights Bluetooth LE Audio and Auracast support. The announcement is manufacturer-reported; availability and supported features vary by market and compatible devices.",
@@ -33,7 +34,8 @@
       "region": "International",
       "topics": [
         "Audiology",
-        "Cochlear Implant"
+        "Cochlear Implant",
+        "Hearing Aids & Assistive Listening"
       ],
       "published": "2026-07-13",
       "summary": "Cochlear announced the Osia 3 sound processor, featuring a rechargeable battery with manufacturer-stated use of up to 30 hours, expanded streaming including Bluetooth LE Audio and Auracast, and updated fitting software with wireless fitting and Remote Care compatibility. The announcement describes US FDA clearance; availability elsewhere depends on local regulatory approval.",
@@ -69,7 +71,8 @@
       "region": "International",
       "topics": [
         "Audiology",
-        "Cochlear Implant"
+        "Cochlear Implant",
+        "Hearing Aids & Assistive Listening"
       ],
       "published": "2026-10-14",
       "summary": "Advanced Bionics announced TÜV approval and CE Mark certification for its Integro CI platform. The company describes new Naída CI Integro and Sky CI Integro processors, AI-powered SmartSpeech processing, SoundFinder localisation, expanded Bluetooth connectivity and direct connection to Phonak Roger On Sphere. The manufacturer says it is available in select European countries; it is pending FDA approval and is not approved in all regions.",
@@ -87,7 +90,8 @@
       "region": "International",
       "topics": [
         "Audiology",
-        "Cochlear Implant"
+        "Cochlear Implant",
+        "Hearing Aids & Assistive Listening"
       ],
       "published": "2026-12-07",
       "summary": "Cochlear's Custom Sound Pro 7.1.280 update adds firmware updates for Nucleus 8, Kanso 3 and Kanso 2 sound processors, plus 24 additional Nucleus Nexa fitting-parameter combinations (46 total). The update also streamlines the Save workflow for clinicians. This is a manufacturer-reported software and fitting update.",
@@ -140,7 +144,8 @@
       "region": "International",
       "topics": [
         "Audiology",
-        "Professional Policy"
+        "Professional Policy",
+        "Tinnitus"
       ],
       "published": "2026-12-09",
       "summary": "The FDA has authorised a pivotal randomised trial of a venous sinus stent for selected patients with severe pulsatile tinnitus associated with venous sinus stenosis. The device remains investigational; trial authorisation is not approval for routine clinical use.",
@@ -174,7 +179,8 @@
       "region": "International",
       "topics": [
         "Audiology",
-        "Research / AI / Technology"
+        "Research / AI / Technology",
+        "Adult & Geriatric Audiology"
       ],
       "published": "2026-12-08",
       "summary": "A small pilot study explored central auditory tests delivered through research-grade in-ear devices in adults with Alzheimer’s-related cognitive impairment. Dichotic listening measures showed the strongest association after adjustment, but the sample was only 20 participants and the device is not a validated commercial screening tool.",
@@ -191,7 +197,8 @@
       "region": "International",
       "topics": [
         "Audiology",
-        "Research / AI / Technology"
+        "Research / AI / Technology",
+        "Vestibular"
       ],
       "published": "2026-12-08",
       "summary": "The 2027 research grants support studies on bilateral vestibular dysfunction and experimental vestibular implants, stress-related tinnitus, age-related balance, noise-induced hearing loss and ototoxicity.",
@@ -208,7 +215,9 @@
       "region": "International",
       "topics": [
         "Audiology",
-        "Research / AI / Technology"
+        "Research / AI / Technology",
+        "Vestibular",
+        "Neurogenic Communication"
       ],
       "published": "2026-12-08",
       "summary": "A review of a 123-case meta-analysis highlights central vestibular pathways as potential contributors to vertigo in multiple sclerosis. Oculomotor findings may help distinguish central from peripheral presentations.",
