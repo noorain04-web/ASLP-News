@@ -2501,17 +2501,17 @@ def health_summary():
     failed_news = [item for item in news_sources if not item["available"]]
     if news_sources and not report["news"]["available"]:
         summary += (
-            "\\nWARNING: No monitored news source was reachable. "
+            "\nWARNING: No monitored news source was reachable. "
             "This is a source-access failure, not evidence that no relevant news exists. "
             "The previous populated digest is retained and must be treated as unverified."
         )
     elif failed_news:
-        summary += f"\\nUnavailable news sources: {len(failed_news)}."
+        summary += f"\nUnavailable news sources: {len(failed_news)}."
     if failed_news:
-        summary += "\\nSource diagnostics (first 8 failures):"
+        summary += "\nSource diagnostics (first 8 failures):"
         for item in failed_news[:8]:
             detail = item.get("error") or "No error detail returned."
-            summary += f"\\n- {item['name']}: {detail[:220]}"
+            summary += f"\n- {item['name']}: {detail[:220]}"
     return summary
 
 
