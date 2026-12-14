@@ -322,10 +322,10 @@ function renderConferences(){
  }).join('');
 }
 function renderJobs(){
- const todayIST=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+ const today=todayIST();
  const items=(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=today&&(activeJobFilter==="all"||(j.governmentLevel||"Central")===activeJobFilter)).sort((a,b)=>a.deadline.localeCompare(b.deadline));
  const root=$('jobList'),high=$('jobHighlights');
- $('statJobs').textContent=(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=todayIST).length;
+ $('statJobs').textContent=(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=today).length;
  if(!items.length){root.innerHTML='<div class="empty">No matching open public-sector vacancies were verified in the latest scan. This is not proof that no vacancy exists; check the official recruitment portals as well.</div>';}
  else root.innerHTML=items.map(j=>{
   const remaining=daysUntil(j.deadline),level=j.governmentLevel||'Central';
