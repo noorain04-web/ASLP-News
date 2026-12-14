@@ -6,6 +6,95 @@
   "conferenceWindowDays": 90,
   "news": [
     {
+      "title": "Oticon Introduces Reveal Hearing Aids with Dual AI Sound Processing",
+      "url": "https://www.oticon.com/inside-oticon/press/2026/2026-12",
+      "source": "Oticon",
+      "sources": [
+        "Oticon – Press Releases"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology"
+      ],
+      "published": "2026-08-12",
+      "summary": "Oticon announced Reveal, a hearing-aid platform using two AI systems designed to balance speech access with surrounding contextual sounds. The company also highlights Bluetooth LE Audio and Auracast support. The announcement is manufacturer-reported; availability and supported features vary by market and compatible devices.",
+      "professionalRelevance": "Useful for clinicians following AI-enabled hearing-aid processing and connectivity. Compare manufacturer claims with independent evidence, fitting outcomes and the needs of each patient.",
+      "contentType": "Device / product update"
+    },
+    {
+      "title": "Cochlear Introduces Osia 3 Sound Processor for Active Bone-Conduction System",
+      "url": "https://www.cochlear.com/us/en/corporate/media-center/media-releases/2026/cochlear-introduces-the-new-osia-3-sound-processor",
+      "source": "Cochlear",
+      "sources": [
+        "Cochlear – Media Releases"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Cochlear Implant"
+      ],
+      "published": "2026-07-13",
+      "summary": "Cochlear announced the Osia 3 sound processor, featuring a rechargeable battery with manufacturer-stated use of up to 30 hours, expanded streaming including Bluetooth LE Audio and Auracast, and updated fitting software with wireless fitting and Remote Care compatibility. The announcement describes US FDA clearance; availability elsewhere depends on local regulatory approval.",
+      "professionalRelevance": "Relevant to bone-conduction implant counselling, processor upgrades and connectivity discussions. Check local approval, fitting requirements and patient-specific eligibility.",
+      "contentType": "Device / product update"
+    },
+    {
+      "title": "MED-EL Launches TICI UNICO Fully Implantable Cochlear Implant",
+      "url": "https://www.medel.com/en-us/press-room/press-list/2026/09/29/med-el-launches-tici-unico-world%27s-first-and-only-totally-invisible-cochlear-implant",
+      "source": "MED-EL",
+      "sources": [
+        "MED-EL – Press Releases"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Cochlear Implant"
+      ],
+      "published": "2026-09-29",
+      "summary": "MED-EL announced TICI UNICO, a fully implantable cochlear implant design with the microphone and all components placed beneath the skin, removing the need for external components. This is a manufacturer product announcement; clinical performance, candidacy, regulatory status and local availability should be assessed from the applicable product documentation and independent evidence.",
+      "professionalRelevance": "A notable direction in implantable hearing technology. Clinicians should distinguish the company's product claims from peer-reviewed outcome data and confirm whether the system is approved and available in their country.",
+      "contentType": "Device / product update"
+    },
+    {
+      "title": "Advanced Bionics Integro CI Platform Receives TÜV Approval",
+      "url": "https://www.advancedbionics.com/gb/en/home/about-ab/f/newsroom/press-releases/ab-recieves-tuv-approval-for-integro-ci-cochlear-implant-platform",
+      "source": "Advanced Bionics",
+      "sources": [
+        "Advanced Bionics – Newsroom"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Cochlear Implant"
+      ],
+      "published": "2026-10-14",
+      "summary": "Advanced Bionics announced TÜV approval and CE Mark certification for its Integro CI platform. The company describes new Naída CI Integro and Sky CI Integro processors, AI-powered SmartSpeech processing, SoundFinder localisation, expanded Bluetooth connectivity and direct connection to Phonak Roger On Sphere. The manufacturer says it is available in select European countries; it is pending FDA approval and is not approved in all regions.",
+      "professionalRelevance": "Important product and connectivity development for CI teams. Regulatory status and market availability are region-specific; do not assume availability or approval in India.",
+      "contentType": "Device / product update"
+    },
+    {
+      "title": "Clinical Quick Tip: Custom Sound Pro 7.1.280",
+      "url": "https://pronews.cochlear.com/custom-sound-pro/",
+      "source": "Cochlear ProNews",
+      "sources": [
+        "Cochlear ProNews – Professional Updates"
+      ],
+      "official": true,
+      "region": "International",
+      "topics": [
+        "Audiology",
+        "Cochlear Implant"
+      ],
+      "published": "2026-12-07",
+      "summary": "Cochlear's Custom Sound Pro 7.1.280 update adds firmware updates for Nucleus 8, Kanso 3 and Kanso 2 sound processors, plus 24 additional Nucleus Nexa fitting-parameter combinations (46 total). The update also streamlines the Save workflow for clinicians. This is a manufacturer-reported software and fitting update.",
+      "professionalRelevance": "Relevant to cochlear implant clinicians and audiologists who program supported Cochlear systems. Review compatibility notes and local availability with the manufacturer before updating.",
+      "contentType": "Device / product update"
+    },
+    {
       "title": "ASHA Advocate: December 11, 2026",
       "url": "https://www.asha.org/news/2026/asha-advocate-12112026/",
       "source": "ASHA Advocacy News",
@@ -368,5 +457,5 @@
     },
     "sources": []
   },
-  "editorialNote": "Restored the last populated, previously verified news digest after an automated source-discovery error. Individual article publication dates are retained. The source monitor will refresh after the corrected scanner completes its next run. Always verify the original notice and eligibility."
+  "editorialNote": "Includes a clinician-focused product watch alongside dated research, policy and funding updates. Product announcements are manufacturer-reported and are not independent evidence of comparative clinical benefit; approval and availability may vary by country. The last populated research digest has been retained while the corrected automated source scanner is validated."
 }
