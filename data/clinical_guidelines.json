@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-14",
+  "editorialNote": "Curated starting directory of official and professional resource hubs. Not exhaustive. Check publication/review status, intended population and jurisdiction. International guidance is not automatically applicable as Indian law or protocol.",
+  "resources": [
+    {
+      "id": "india-ear",
+      "title": "Management of Common Ear Conditions",
+      "organization": "Ministry of Health & Family Welfare, Government of India",
+      "region": "India",
+      "area": "Audiology & hearing",
+      "kind": "National standard treatment guideline",
+      "description": "Government-hosted standard treatment guidance listed under NPPCD. Check the document's scope, date and intended cadre before applying recommendations.",
+      "url": "https://www.clinicalestablishments.mohfw.gov.in/",
+      "scope": "India-specific resource"
+    },
+    {
+      "id": "nppcd",
+      "title": "National Programme for Prevention & Control of Deafness (NPPCD)",
+      "organization": "Directorate General of Health Services, MoHFW",
+      "region": "India",
+      "area": "Audiology & hearing",
+      "kind": "National programme guidance",
+      "description": "Official programme overview covering early detection, management of ear and hearing problems, rehabilitation and service delivery.",
+      "url": "https://dghs.mohfw.gov.in/national-programme-for-prevention-and-control-of-deafness.php",
+      "scope": "India-specific programme information"
+    },
+    {
+      "id": "nppcd-ha",
+      "title": "Guidelines to prescribe BTE hearing aids under NPPCD",
+      "organization": "Ministry of Health & Family Welfare, Government of India",
+      "region": "India",
+      "area": "Hearing technology",
+      "kind": "Programme-specific device guidance",
+      "description": "Government document describing hearing-aid provision under NPPCD. Its stated scope is ENT surgeons prescribing for eligible beneficiaries; verify current scheme rules.",
+      "url": "https://www.mohfw-dohfw.gov.in/static/uploads/2025/11/e9b6acdbfea0f05989f1dde166b7e00b.pdf",
+      "scope": "India-specific; limited stated scope"
+    },
+    {
+      "id": "rci-scope",
+      "title": "Scope of Practice in Audiology and Speech-Language Pathology",
+      "organization": "Rehabilitation Council of India",
+      "region": "India",
+      "area": "Professional practice",
+      "kind": "Professional scope / policy document",
+      "description": "RCI-approved scope-of-practice document describing professional services and role boundaries in India. Confirm the latest RCI version and registration requirements.",
+      "url": "https://www.ishaindia.org.in/PDF/Scope_of_Practice.pdf",
+      "scope": "India-specific professional policy; hosted by ISHA"
+    },
+    {
+      "id": "asha-portal",
+      "title": "ASHA Practice Portal",
+      "organization": "American Speech-Language-Hearing Association",
+      "region": "International",
+      "area": "All ASLP specialties",
+      "kind": "Peer-reviewed clinical topic resource",
+      "description": "Topic-based clinical resources for audiologists and SLPs, including screening, assessment, diagnosis, intervention and service delivery.",
+      "url": "https://www.asha.org/practice-portal/",
+      "scope": "United States professional resource; adapt cautiously to Indian context"
+    },
+    {
+      "id": "asha-evidence",
+      "title": "ASHA Evidence Maps",
+      "organization": "American Speech-Language-Hearing Association",
+      "region": "International",
+      "area": "Evidence & research",
+      "kind": "Evidence synthesis / evidence map",
+      "description": "Searchable summaries of research, expert opinion and client/caregiver perspectives across audiology and speech-language pathology.",
+      "url": "https://www.asha.org/evidence-maps/",
+      "scope": "International evidence resource; check applicability"
+    },
+    {
+      "id": "asha-policy",
+      "title": "ASHA Practice Policy Documents",
+      "organization": "American Speech-Language-Hearing Association",
+      "region": "International",
+      "area": "Professional practice",
+      "kind": "Guidelines, standards & position statements",
+      "description": "Professional policy collection covering guidelines, preferred practice patterns, scope of practice, technical reports and standards.",
+      "url": "https://www.asha.org/policy/",
+      "scope": "United States professional policy; not Indian regulation"
+    },
+    {
+      "id": "aaa-guidelines",
+      "title": "Practice Guidelines and Standards",
+      "organization": "American Academy of Audiology",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Audiology guidelines & standards",
+      "description": "Guideline and standards collection, including endorsed clinical documents. Check whether each item is current, endorsed or retired.",
+      "url": "https://www.audiology.org/practice-resources/practice-guidelines-and-standards/",
+      "scope": "United States professional resource"
+    },
+    {
+      "id": "bsa-current",
+      "title": "Current Guidance Documents",
+      "organization": "British Society of Audiology",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Current recommended procedures & practice guidance",
+      "description": "Maintained list of current audiology guidance, including ABR, OAE, VRA, tympanometry, hearing-aid verification, tinnitus and vestibular assessment.",
+      "url": "https://www.thebsa.org.uk/guidance-and-resources/current-guidance/",
+      "scope": "United Kingdom professional guidance"
+    },
+    {
+      "id": "bsa-vestibular",
+      "title": "Vestibular Rehabilitation – Practice Guidance",
+      "organization": "British Society of Audiology",
+      "region": "International",
+      "area": "Vestibular & balance",
+      "kind": "Practice guidance",
+      "description": "BSA practice guidance on vestibular rehabilitation. Review publication date, scope and local referral pathways before clinical use.",
+      "url": "https://www.thebsa.org.uk/wp-content/uploads/2019/10/Vestibular-Rehabilitation.pdf",
+      "scope": "United Kingdom professional guidance"
+    },
+    {
+      "id": "who-screen",
+      "title": "Hearing Screening: Considerations for Implementation",
+      "organization": "World Health Organization",
+      "region": "International",
+      "area": "Screening & early identification",
+      "kind": "Technical handbook",
+      "description": "WHO technical guidance for planning hearing screening programmes for newborns and infants, schoolchildren and older people.",
+      "url": "https://www.who.int/publications/i/item/9789240032767",
+      "scope": "Global public-health guidance"
+    },
+    {
+      "id": "who-report",
+      "title": "World Report on Hearing",
+      "organization": "World Health Organization",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Global evidence and policy report",
+      "description": "Global overview of hearing loss, ear and hearing care, health-system responses and integrated people-centred ear and hearing care.",
+      "url": "https://www.who.int/publications/i/item/world-report-on-hearing",
+      "scope": "Global public-health resource"
+    },
+    {
+      "id": "whoears",
+      "title": "WHOears Hearing Screening Tool",
+      "organization": "World Health Organization",
+      "region": "International",
+      "area": "Screening & early identification",
+      "kind": "Screening tool information",
+      "description": "WHO states that this screening application is not diagnostic and does not replace assessment by a qualified hearing-care professional.",
+      "url": "https://www.who.int/teams/noncommunicable-diseases/sensory-functions-disability-and-rehabilitation/ear-and-hearing-care/whoears",
+      "scope": "Global screening resource; not a diagnostic test"
+    },
+    {
+      "id": "nice-hearing",
+      "title": "Hearing Loss in Adults: Assessment and Management (NG98)",
+      "organization": "National Institute for Health and Care Excellence",
+      "region": "International",
+      "area": "Audiology & hearing",
+      "kind": "Clinical guideline",
+      "description": "NICE recommendations for assessment and management of hearing loss in adults. Check current recommendations and UK health-system context.",
+      "url": "https://www.nice.org.uk/guidance/ng98",
+      "scope": "United Kingdom clinical guideline"
+    },
+    {
+      "id": "nice-speech",
+      "title": "Suspected Neurological Conditions: Speech Problems in Children (NG127)",
+      "organization": "National Institute for Health and Care Excellence",
+      "region": "International",
+      "area": "Speech & language",
+      "kind": "Clinical guideline",
+      "description": "NICE recommendations include recognition and referral considerations for new-onset slurred speech and speech-development concerns in children.",
+      "url": "https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-children-aged-under-16",
+      "scope": "United Kingdom clinical guideline"
+    },
+    {
+      "id": "nice-autism",
+      "title": "Autism Spectrum Disorder in Under 19s: Recognition, Referral and Diagnosis (CG128)",
+      "organization": "National Institute for Health and Care Excellence",
+      "region": "International",
+      "area": "Neurodevelopmental & communication",
+      "kind": "Clinical guideline",
+      "description": "Guidance on recognition, referral and diagnostic assessment, including speech, language, communication, hearing and coexisting needs.",
+      "url": "https://www.nice.org.uk/guidance/cg128/chapter/Recommendations",
+      "scope": "United Kingdom clinical guideline"
+    },
+    {
+      "id": "nice-autism-management",
+      "title": "Autism Spectrum Disorder in Under 19s: Support and Management (CG170)",
+      "organization": "National Institute for Health and Care Excellence",
+      "region": "International",
+      "area": "Neurodevelopmental & communication",
+      "kind": "Clinical guideline",
+      "description": "Recommendations on support and management for autistic children and young people. Review the complete guideline and local service context.",
+      "url": "https://www.nice.org.uk/guidance/cg170/chapter/recommendations",
+      "scope": "United Kingdom clinical guideline"
+    }
+  ]
+}
