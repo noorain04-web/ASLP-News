@@ -1463,6 +1463,14 @@ def collect_news(
         specialist_source = any(label in focus for label in [
             "Vestibular", "Tinnitus", "Dysphagia & feeding", "AAC"
         ])
+        # Journal RSS feeds should be inspected even when article titles do not
+        # contain a specialty keyword; relevant topic tags are assigned after
+        # the article abstract/body has been retrieved.
+        peer_reviewed_journal_source = (
+            "journal rss" in normalize(name)
+            or "ear and hearing" in normalize(name)
+        )
+        specialist_source = specialist_source or peer_reviewed_journal_source
         manufacturer_source = any(term in normalize(name + " " + url) for term in [
             "cochlear.com", "pronews.cochlear", "medel.com", "advancedbionics.com"
         ])
