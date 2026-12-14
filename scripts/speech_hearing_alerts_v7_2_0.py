@@ -2238,6 +2238,43 @@ def professional_impact(
     )
 
 
+def evidence_profile(item):
+    """Describe the publication/update design without assigning an unsupported evidence grade."""
+    text = normalize(
+        item.get("title", "") + " " +
+        item.get("summary", "") + " " +
+        item.get("body", "")[:5000]
+    )
+    source = normalize(item.get("source", ""))
+    if item.get("content_type") == "Research funding call":
+        return ("Research funding opportunity", "Funding announcements are not clinical evidence; check scheme eligibility, scope and deadline.")
+    if any(term in text for term in ["meta analysis", "systematic review", "systematic literature review"]):
+        return ("Systematic review / meta-analysis", "Review the search strategy, included-study quality, heterogeneity and certainty of evidence before applying findings.")
+    if any(term in text for term in ["randomized controlled trial", "randomised controlled trial", "randomized clinical trial", "randomised clinical trial", "randomized trial", "randomised trial"]):
+        return ("Randomised controlled trial", "Interpret the population, comparator, outcomes, sample size, follow-up and risk of bias; a trial announcement is not the same as published results.")
+    if any(term in text for term in ["clinical trial", "trial registration", "phase 1", "phase 2", "phase 3"]):
+        return ("Clinical trial / trial announcement", "Check trial status, registration, design and published results; registration or authorisation alone does not establish effectiveness.")
+    if any(term in text for term in ["diagnostic accuracy", "sensitivity and specificity", "receiver operating characteristic", "roc curve"]):
+        return ("Diagnostic accuracy study", "Check reference standard, patient spectrum, sensitivity, specificity and applicability to the clinical setting.")
+    if any(term in text for term in ["cohort study", "case control", "case-control", "cross sectional", "cross-sectional", "longitudinal study", "prospective study", "retrospective study"]):
+        return ("Observational study", "Association does not establish causation; consider confounding, selection bias and the population studied.")
+    if any(term in text for term in ["clinical practice guideline", "practice guideline", "consensus statement", "position statement", "clinical recommendations", "recommendations for clinical"]):
+        return ("Guideline / consensus / position statement", "Check the issuing body's authority, evidence-review method, publication date and local applicability.")
+    if any(term in text for term in ["case report", "case series"]):
+        return ("Case report / case series", "Useful for clinical signals and hypothesis generation, but not sufficient on its own to establish treatment effectiveness.")
+    if item.get("content_type") == "Device / product update" or any(term in text for term in ["product launch", "sound processor", "hearing aid platform", "manufacturer announced", "manufacturer says", "company announced"]):
+        return ("Manufacturer / product announcement", "Company-reported information is not independent clinical evidence. Verify regulatory status, local availability and peer-reviewed outcomes.")
+    if any(term in text for term in ["approval", "clearance", "regulatory", "fda authoriz", "ce mark"]):
+        return ("Regulatory / policy update", "Regulatory clearance or authorisation is jurisdiction- and indication-specific; it is not a comparative clinical effectiveness rating.")
+    if any(term in text for term in ["grant", "funding", "fellowship", "call for proposal"]):
+        return ("Funding / academic opportunity", "Check eligibility, institutional requirements, funding conditions and closing date.")
+    if any(term in text for term in ["study finds", "study reports", "researchers found", "researchers report", "published in", "journal"]):
+        return ("Research report (design not confirmed)", "The study design and certainty of evidence were not reliably identifiable from the available summary; consult the original publication.")
+    if source in ["pubmed", "cochrane"] or "journal" in source:
+        return ("Publication / evidence resource", "Open the original publication to assess study design, methods, limitations and clinical applicability.")
+    return ("Professional news / update", "This item is presented as a professional update; no formal evidence grade is assigned.")
+
+
 # ============================================================
 # FORMAT
 # ============================================================
@@ -2547,6 +2584,8 @@ def main():
             or professional_impact(item)
         ),
         "contentType": item.get("content_type", "News / research update"),
+        "evidenceType": evidence_profile(item)[0],
+        "evidenceNote": evidence_profile(item)[1],
         "applicationDeadline": item["application_deadline"].isoformat() if item.get("application_deadline") else "",
         "region": "India" if any(token in (str(item.get("source", "")) + " " + str(item.get("url", ""))).lower() for token in ("isha", "aiish", "rci", "ncahp", "gov.in", "nic.in", "india")) else "International",
         "score": item.get("score", 0),
