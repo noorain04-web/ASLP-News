@@ -2363,7 +2363,17 @@ def format_news(news):
     ]
     lines = ["CLINICAL, RESEARCH, POLICY & TECHNOLOGY UPDATES", ""]
     if not items:
-        lines.append("No qualifying, non-duplicate updates were verified in the current 7-day monitoring window.")
+        report = source_health_report()
+        news_checked = report.get("news", {}).get("checked", 0)
+        news_available = report.get("news", {}).get("available", 0)
+        if news_checked and not news_available:
+            lines.append(
+                f"No current news could be verified because 0/{news_checked} monitored news sources were reachable. "
+                "This is a source-access failure, not evidence that no relevant updates exist. "
+                "See SOURCE STATUS for failure diagnostics."
+            )
+        else:
+            lines.append("No qualifying, non-duplicate updates were verified in the current 7-day monitoring window.")
         return "\n".join(lines)
     for index, item in enumerate(items, 1):
         topics = [topic for topic in item.get("topics", []) if topic]
