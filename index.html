@@ -30,7 +30,7 @@
     <span class="brand-mark">ASLP</span><span><span class="brand-name">ASLP-News</span><span class="brand-sub">Professional Intelligence</span></span>
    </a>
    <nav class="app-nav" aria-label="Main navigation">
-    <button type="button" class="app-link active" data-page="overview">Overview</button><button type="button" class="app-link" data-page="updates">Updates</button><button type="button" class="app-link" data-page="guidelines">Guidelines</button><button type="button" class="app-link" data-page="protocols">Protocols</button><button type="button" class="app-link" data-page="conferences">Events</button><button type="button" class="app-link" data-page="jobs">Jobs</button><button type="button" class="app-link" data-page="sources">Sources</button>
+    <button type="button" class="app-link active" data-page="overview">Overview</button><button type="button" class="app-link" data-page="updates">Updates</button><button type="button" class="app-link" data-page="guidelines">Guidelines</button><button type="button" class="app-link" data-page="protocols">Protocols</button><button type="button" class="app-link" data-page="conferences">Events</button><button type="button" class="app-link" data-page="jobs">Jobs</button>
    </nav>
    <div class="top-actions">
     <div class="last-updated" id="updatedLabel">Daily intelligence<br>India Standard Time</div>
@@ -119,9 +119,7 @@
 
 
 <section class="section protocol-library" id="protocols">
- <details class="protocol-section-dropdown">
- <summary><span><span class="kicker">India-first clinical workflow desk</span><strong>India-Specific Clinical Protocols & Pathways</strong><small>Open to browse the 11 practical pathways for assessment, referral, diagnosis, intervention and follow-up.</small></span><span class="pill">11 pathways · Expand</span></summary>
- <div class="protocol-section-content">
+ <div class="section-head"><div><div class="kicker">India-first clinical workflow desk</div><h2>India-Specific Clinical Protocols & Pathways</h2><p>Practical, stepwise workflows for assessment, referral, diagnosis, intervention and follow-up across audiology, vestibular care and speech-language pathology.</p></div><span class="pill">11 practice pathways</span></div>
  <div class="guideline-note"><strong>How to interpret this section:</strong> These are evidence-informed workflow aids, not a claim that India has issued a single national protocol for every ASLP condition. “India national guidance” is used only where a relevant Indian government programme or document is identified. Other pathways are clearly marked as professional practice resources or local-institution pathways. Follow current RCI scope, applicable law, medical referral pathways and institutional protocols.</div>
  <div class="protocol-controls">
   <label>Choose a clinical pathway<select id="protocolPathway" aria-label="Choose an India-specific clinical pathway"><option value="all">All pathways — show all 11</option><option value="1">1. Newborn & infant hearing</option><option value="2">2. Child & school-age hearing</option><option value="3">3. Adult & geriatric hearing</option><option value="4">4. Hearing-aid fitting & follow-up</option><option value="5">5. Cochlear implant pathway</option><option value="6">6. Dizziness & vestibular care</option><option value="7">7. Child speech & language</option><option value="8">8. Adult neurogenic communication</option><option value="9">9. Voice & fluency</option><option value="10">10. Feeding & swallowing</option><option value="11">11. AAC & complex communication</option></select></label>
@@ -198,7 +196,6 @@
   </article>
  </div>
  <p class="guideline-footnote">These workflows are structured practice aids, not patient-specific medical advice or substitutes for formal clinical practice guidelines. Verify the latest source versions, clinician competence, local referral arrangements, regulatory requirements and institutional policies before implementation.</p>
-</div>
 </section>
 
 <section class="section" id="conferences">
@@ -211,16 +208,7 @@
  <div id="jobList" class="job-grid"><div class="loading">Loading current vacancies…</div></div>
  <div class="callout" style="margin-top:13px"><strong>Application safety:</strong> Always read the complete official notification, confirm eligibility, fee, reservation rules and deadline, and apply only through the official route. Contractual/project roles are labelled as such.</div>
 </section>
-<section class="section" id="sources">
- <div class="section-head"><div><div class="kicker">Editorial transparency</div><h2>Source monitor & verification status</h2><p>See which sources were reachable during the latest automated scan.</p></div><span class="pill" id="scanBadge">Awaiting scan</span></div>
- <div class="panel">
-  <div class="source-grid" id="sourceStats">
-   <div class="source-stat"><b>—</b><small>Sources checked</small></div><div class="source-stat"><b>—</b><small>Available</small></div><div class="source-stat"><b>—</b><small>Unavailable</small></div>
-  </div>
-  <div id="sourceSummary" class="muted" style="font-size:.8rem;margin-top:12px">Source health details will appear after the next automated scan.</div>
-  <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:800;font-size:.84rem">View source-by-source status</summary><div id="sourceList" class="source-list"></div></details>
- </div>
-</section>
+
 <div class="subscribe">
  <div><h3>Start your day with the ASLP professional brief</h3><p>Receive the daily digest by email. Confirm your address first; unsubscribe at any time.</p></div>
  <a class="btn btn-primary" href="https://script.google.com/macros/s/AKfycbzqtyaV6EnPVL3XO-JD9w3dBnvOTfvnvceTT931dY9O8pz5HTPCTfCEwe3z7DfHB5b7gA/exec">Subscribe to daily alerts →</a>
@@ -440,15 +428,16 @@ $('jobFilters').addEventListener('click',e=>{const b=e.target.closest('[data-job
 document.querySelectorAll('.nav a,.mobile-nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.nav a').forEach(x=>x.classList.toggle('active',x.getAttribute('href')===a.getAttribute('href')));}));
 
 function setAppPage(page){
- const valid=['overview','updates','guidelines','protocols','conferences','jobs','sources'];
+ const valid=['overview','updates','guidelines','protocols','conferences','jobs'];
  if(!valid.includes(page))page='overview';
  const hero=document.getElementById('overview'),stats=document.querySelector('.stats'),layout=document.querySelector('.layout');
- const news=document.getElementById('news'),aside=layout?.querySelector('aside');
- [hero,stats,layout,document.getElementById('guidelines'),document.getElementById('protocols'),document.getElementById('conferences'),document.getElementById('jobs'),document.getElementById('sources')].forEach(el=>el?.classList.add('page-hidden'));
- if(page==='overview'){hero?.classList.remove('page-hidden');stats?.classList.remove('page-hidden');layout?.classList.remove('page-hidden');news?.classList.add('page-hidden');aside?.classList.remove('page-hidden');}
+ const news=document.getElementById('news'),aside=layout?.querySelector('aside'),subscribe=document.querySelector('.subscribe'),warning=document.getElementById('loadWarning'),footer=document.querySelector('.footer');
+ [hero,stats,layout,document.getElementById('guidelines'),document.getElementById('protocols'),document.getElementById('conferences'),document.getElementById('jobs'),subscribe,warning,footer].forEach(el=>el?.classList.add('page-hidden'));
+ if(page==='overview'){hero?.classList.remove('page-hidden');}
  if(page==='updates'){layout?.classList.remove('page-hidden');news?.classList.remove('page-hidden');aside?.classList.add('page-hidden');}
- const pageIds={guidelines:'guidelines',protocols:'protocols',conferences:'conferences',jobs:'jobs',sources:'sources'};
+ const pageIds={guidelines:'guidelines',protocols:'protocols',conferences:'conferences',jobs:'jobs'};
  if(pageIds[page])document.getElementById(pageIds[page])?.classList.remove('page-hidden');
+ if(page!=='overview'){subscribe?.classList.remove('page-hidden');footer?.classList.remove('page-hidden');}
  document.querySelectorAll('.app-link').forEach(link=>{const active=link.dataset.page===page;link.classList.toggle('active',active);link.setAttribute('aria-current',active?'page':'false');});
  document.title=({overview:'Overview',updates:'Clinical & Research Updates',guidelines:'Guidelines Library',protocols:'Clinical Pathways',conferences:'Conferences & Events',jobs:'Government Jobs',sources:'Source Monitor'}[page]||'Overview')+' | ASLP-News';
  if(location.hash)history.replaceState(null,'',location.pathname+location.search);
@@ -456,6 +445,7 @@ function setAppPage(page){
 }
 document.querySelectorAll('.app-link').forEach(link=>link.addEventListener('click',()=>setAppPage(link.dataset.page)));
 document.querySelector('.brand').addEventListener('click',e=>{e.preventDefault();setAppPage('overview');});
+document.querySelector('.hero-aside a[href="#news"]')?.addEventListener('click',e=>{e.preventDefault();setAppPage('updates');});
 function filterProtocolCards(){
  const q=(document.getElementById("protocolSearch")?.value||"").trim().toLowerCase();
  const area=document.getElementById("protocolArea")?.value||"all";
