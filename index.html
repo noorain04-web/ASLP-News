@@ -127,7 +127,7 @@ function renderNews(){
   return matches&&(!q||hay.includes(q));
  }).sort((a,b)=>String(b.published).localeCompare(String(a.published)));
  const root=$('newsList');
- if(!items.length){root.innerHTML='<div class="empty">No qualifying updates match this filter in the current monitoring window. Try another topic or check back after the next scan.</div>';return;}
+ if(!items.length){root.innerHTML='<div class="empty">'+(activeAudience==='clinicians'?'No verified hearing-device product or technology announcements are present in the restored digest yet. Cochlear, MED-EL and Advanced Bionics professional newsrooms are now included in monitoring; their updates will appear after the next successful scan.':'No qualifying teaching or research updates match this filter in the current digest. Try another topic or check back after the next successful scan.')+'</div>';return;}
  root.innerHTML=items.map(item=>{
   const region=regionOf(item),topics=(item.topics||[]).slice(0,4);
   const callLabel=item.contentType==='Research funding call';
