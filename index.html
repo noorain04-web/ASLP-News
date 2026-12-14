@@ -19,6 +19,7 @@
 .digest-freshness{margin:10px 0 15px;padding:11px 13px;border:1px solid #d8e4e9;border-radius:10px;background:#f4f8fa;color:#526777;font-size:.8rem;line-height:1.45}.digest-freshness strong{color:var(--navy)}.digest-freshness.warn{border-color:#e5d9bd;background:#fffaf0;color:#705b32}.digest-freshness.ok{border-color:#cfe2d8;background:#f3faf6;color:#315f49}
 
 .source-error{display:block;color:var(--red);font-size:.7rem;line-height:1.35;margin-top:4px;overflow-wrap:anywhere}
+.protocol-section-dropdown{border:1px solid var(--line);border-radius:16px;background:#f8fbfc;padding:0;overflow:hidden}.protocol-section-dropdown>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;cursor:pointer;list-style:none}.protocol-section-dropdown>summary::-webkit-details-marker{display:none}.protocol-section-dropdown>summary:after{content:"＋";font-size:1.25rem;font-weight:800;color:var(--teal)}.protocol-section-dropdown[open]>summary:after{content:"−"}.protocol-section-dropdown>summary>span:first-child{display:grid;gap:4px}.protocol-section-dropdown>summary strong{font-size:1.12rem;color:var(--navy)}.protocol-section-dropdown>summary small{font-size:.8rem;color:var(--muted);font-weight:400}.protocol-section-content{padding:0 18px 18px;border-top:1px solid var(--line)}.protocol-section-content>.guideline-note{margin-top:14px}@media(max-width:650px){.protocol-section-dropdown>summary{padding:14px;align-items:flex-start}.protocol-section-dropdown>summary .pill{white-space:nowrap}.protocol-section-content{padding:0 12px 14px}}
 </style>
 </head>
 <body>
@@ -118,7 +119,9 @@
 
 
 <section class="section protocol-library" id="protocols">
- <div class="section-head"><div><div class="kicker">India-first clinical workflow desk</div><h2>India-Specific Clinical Protocols & Pathways</h2><p>Practical, stepwise workflows for assessment, referral, diagnosis, intervention and follow-up across audiology, vestibular care and speech-language pathology.</p></div><span class="pill">Practice pathways</span></div>
+ <details class="protocol-section-dropdown">
+ <summary><span><span class="kicker">India-first clinical workflow desk</span><strong>India-Specific Clinical Protocols & Pathways</strong><small>Open to browse the 11 practical pathways for assessment, referral, diagnosis, intervention and follow-up.</small></span><span class="pill">11 pathways · Expand</span></summary>
+ <div class="protocol-section-content">
  <div class="guideline-note"><strong>How to interpret this section:</strong> These are evidence-informed workflow aids, not a claim that India has issued a single national protocol for every ASLP condition. “India national guidance” is used only where a relevant Indian government programme or document is identified. Other pathways are clearly marked as professional practice resources or local-institution pathways. Follow current RCI scope, applicable law, medical referral pathways and institutional protocols.</div>
  <div class="protocol-controls">
   <label>Choose a clinical pathway<select id="protocolPathway" aria-label="Choose an India-specific clinical pathway"><option value="all">All pathways — show all 11</option><option value="1">1. Newborn & infant hearing</option><option value="2">2. Child & school-age hearing</option><option value="3">3. Adult & geriatric hearing</option><option value="4">4. Hearing-aid fitting & follow-up</option><option value="5">5. Cochlear implant pathway</option><option value="6">6. Dizziness & vestibular care</option><option value="7">7. Child speech & language</option><option value="8">8. Adult neurogenic communication</option><option value="9">9. Voice & fluency</option><option value="10">10. Feeding & swallowing</option><option value="11">11. AAC & complex communication</option></select></label>
@@ -195,6 +198,7 @@
   </article>
  </div>
  <p class="guideline-footnote">These workflows are structured practice aids, not patient-specific medical advice or substitutes for formal clinical practice guidelines. Verify the latest source versions, clinician competence, local referral arrangements, regulatory requirements and institutional policies before implementation.</p>
+</div>
 </section>
 
 <section class="section" id="conferences">
@@ -431,7 +435,7 @@ $('regionSwitch').addEventListener('click',e=>{const b=e.target.closest('[data-r
 $('guidelineSearch').addEventListener('input',renderGuidelines);$('guidelineArea').addEventListener('change',renderGuidelines);$('guidelineRegion').addEventListener('change',renderGuidelines);
 function setAudience(value){activeAudience=value;setNewsCategory('all');setNewsRegion('all');$('audienceSwitch').querySelectorAll('[data-audience]').forEach(b=>{const active=b.dataset.audience===value;b.classList.toggle('active',active);b.setAttribute('aria-selected',String(active));});$('audienceNote').textContent=value==='clinicians'?'Clinical developments, diagnostic and rehabilitation advances, technology updates, practice guidelines and safety alerts across audiology, vestibular care and speech-language pathology. Manufacturer claims are clearly identified.':'Peer-reviewed evidence, systematic reviews, meta-analyses, research findings, teaching resources, academic opportunities, grants, policy and professional developments.';renderNews();}
 $('audienceSwitch').addEventListener('click',e=>{const b=e.target.closest('[data-audience]');if(b)setAudience(b.dataset.audience);});
-$('topicFilter').addEventListener('change',renderNews);$('regionFilter').addEventListener('change',renderNews);
+$('topicFilter')?.addEventListener('change',renderNews);$('regionFilter')?.addEventListener('change',renderNews);
 $('jobFilters').addEventListener('click',e=>{const b=e.target.closest('[data-job-filter]');if(!b)return;activeJobFilter=b.dataset.jobFilter;$('jobFilters').querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));renderJobs();});
 document.querySelectorAll('.nav a,.mobile-nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.nav a').forEach(x=>x.classList.toggle('active',x.getAttribute('href')===a.getAttribute('href')));}));
 
