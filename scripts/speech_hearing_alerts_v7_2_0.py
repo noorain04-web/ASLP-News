@@ -1250,7 +1250,7 @@ def discover_news_entries(source_url, html):
         rel = " ".join(node.get("rel", [])).lower() if isinstance(node.get("rel"), list) else str(node.get("rel", "")).lower()
         if ("rss" in mime or "atom" in mime or "alternate" in rel) and ("rss" in mime or "atom" in mime):
             feed_urls.append(urljoin(source_url, node["href"]))
-    for feed_url in dict.fromkeys(feed_urls)[:4]:
+    for feed_url in list(dict.fromkeys(feed_urls))[:4]:
         try:
             feed_content = fetch(feed_url)
             entries = feed_entries_from_content(feed_url, feed_content)
@@ -2500,7 +2500,27 @@ def main():
         "sourceHealth": health,
         "editorialNote": "Only dated, relevant and non-duplicate updates are included. Vacancies are listed only while their application deadline is open. Always verify the original notice.",
     }
-    (DATA_DIR / "latest_digest.json").write_text(
+    digest_path = DATA_DIR / "latest_digest.json"
+    if not public_news and digest_path.exists():
+        # Never replace a populated public digest with an empty scan.
+        # Retain the last verified news while publishing current source-health
+        # information and refreshed conference/job data.
+        try:
+            previous_digest = json.loads(digest_path.read_text(encoding="utf-8"))
+            previous_news = previous_digest.get("news", [])
+            if previous_news:
+                digest_data["news"] = previous_news
+                digest_data["editorialNote"] = (
+                    "The latest automated scan did not retrieve any qualifying news items. "
+                    "The last populated, previously verified news digest is being retained "
+                    "rather than showing an empty dashboard. Check source-health status; "
+                    "new items will replace this snapshot when a scan succeeds. "
+                    "Always verify the original notice."
+                )
+                print(f"WARNING: Empty news scan; retaining {len(previous_news)} previously verified news items.")
+        except Exception as exc:
+            print(f"WARNING: Could not read previous digest for empty-scan protection: {exc}")
+    digest_path.write_text(
         json.dumps(digest_data, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
