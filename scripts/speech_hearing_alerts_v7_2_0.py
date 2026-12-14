@@ -1278,7 +1278,7 @@ def source_focus(name, url=""):
         ("AAC", ["aac", "augmentative", "alternative communication", "communication matters", "atia"]),
         ("Research & technology", ["pubmed", "clinicaltrials", "nidcd", "nih", "fda", "ieee", "cochrane", "technology", "research"]),
         ("Professional policy", ["rci", "ncahp", "depwd", "gazette", "pib", "ministry", "policy", "advocacy", "notifications"]),
-        ("Audiology & hearing", ["audiology", "hearing", "hhtm", "aaa", "bsa"]),
+        ("Audiology & hearing", ["audiology", "hearing", "hhtm", "aaa", "bsa", "cochlear", "med-el", "advanced bionics"]),
         ("Speech-language pathology", ["speech", "slp", "asha", "rcslt", "aiish"]),
     ]
     matched = [label for label, terms in groups if any(normalize(term) in value for term in terms)]
