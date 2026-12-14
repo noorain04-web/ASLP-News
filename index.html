@@ -370,8 +370,11 @@ function renderAll(){
  const status=$('digestFreshness');
  if(status){
   if(checked>0){
-   status.className='digest-freshness '+(available===0?'warn':'ok');
-   status.innerHTML='<strong>Automated source scan:</strong> '+available+'/'+checked+' sources reachable in the latest recorded scan. Showing '+current.length+' updates from the last 7 days plus open funding calls.'+(withheld?' '+withheld+' older or undated item(s) are withheld from the current feed.':'');
+   const newsChecked=Number(health.news?.checked||0),newsAvailable=Number(health.news?.available||0),jobsChecked=Number(health.jobs?.checked||0),jobsAvailable=Number(health.jobs?.available||0);
+   const newsOutage=newsChecked>0&&newsAvailable===0;
+   status.className='digest-freshness '+(newsOutage||available===0?'warn':'ok');
+   const scanTime=health.lastScanAt?' Last recorded scan: '+esc(new Date(health.lastScanAt).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'}))+' IST.':'';
+   status.innerHTML='<strong>Automated source scan:</strong> News '+newsAvailable+'/'+newsChecked+' reachable · Government vacancy sources '+jobsAvailable+'/'+jobsChecked+' reachable ('+available+'/'+checked+' overall). '+(newsOutage?'All news sources failed in the last recorded scan; this is a source-access failure, not evidence that no news exists. ':'')+'Showing '+current.length+' dated updates from the last 7 days plus open funding calls.'+(withheld?' '+withheld+' older or undated item(s) are withheld from the current feed.':'')+scanTime;
   }else{
    status.className='digest-freshness warn';
    status.innerHTML='<strong>Verification notice:</strong> This snapshot does not contain source-by-source results from a completed automated scan. Showing '+current.length+' dated updates from the last 7 days plus open funding calls; '+withheld+' older or undated item(s) are withheld. Check original links until a fresh scan is confirmed.';
