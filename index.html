@@ -229,6 +229,8 @@ const safeHref=value=>{const url=String(value||'');return /^https:\/\//i.test(ur
 const fmtDate=value=>{if(!value)return 'Date not listed';const d=new Date(value+'T00:00:00');return isNaN(d)?value:new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'}).format(d)};
 const daysUntil=value=>{const d=new Date(value+'T00:00:00+05:30'),n=new Date();return Math.ceil((d-new Date(n.toLocaleString('en-US',{timeZone:'Asia/Kolkata'})))/86400000)};
 const todayIST=()=>{const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const v={};p.forEach(x=>{v[x.type]=x.value});return v.year+'-'+v.month+'-'+v.day};
+const istTime=value=>new Intl.DateTimeFormat('en-IN',{hour:'2-digit',minute:'2-digit',hour12:true,timeZone:'Asia/Kolkata'}).format(value)+' IST';
+function showRefreshTime(){const el=$('updatedLabel');if(!el)return;const now=new Date();el.innerHTML='Refreshed<br>'+esc(istTime(now));el.title='Latest feed generated: '+(digest.updatedAt?istTime(new Date(digest.updatedAt)):'timestamp not provided')+'. This is the time this page last successfully fetched the feed.';}
 const regionOf=item=>item.region||(String(item.source||'').match(/ISHA|AIISH|RCI|NCAHP|PIB|India|MoHFW/i)?'India':'International');
 function classifyEvidence(item){
  const t=[item.title,item.summary,item.source].join(' ').toLowerCase();
@@ -363,7 +365,7 @@ async function loadGuidelines(){
 function renderAll(){
  const date=digest.date||new Date().toISOString().slice(0,10);
  $('heroDate').textContent=fmtDate(date);
- $('updatedLabel').innerHTML='Updated<br>'+esc(digest.updatedAt?new Date(digest.updatedAt).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Awaiting scan');
+ showRefreshTime();
  const current=currentNewsItems(),all=(digest.news||[]),withheld=Math.max(0,all.length-current.length),health=digest.sourceHealth||{},checked=Number(health.checked||0),available=Number(health.available||0);
  $('statNews').textContent=current.length;
  const indiaNews=current.filter(item=>regionOf(item)==='India').length;
@@ -399,7 +401,7 @@ async function loadDigest(){
   try{
    const date=digest.date||todayIST();
    $('heroDate').textContent=fmtDate(date);
-   $('updatedLabel').innerHTML='Updated<br>'+esc(digest.updatedAt?new Date(digest.updatedAt).toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST':'Awaiting scan');
+   showRefreshTime();
    const current=currentNewsItems(),health=digest.sourceHealth||{};
    $('statNews').textContent=current.length;
    $('heroSummary').textContent=current.length+' current updates · '+(digest.conferences||[]).length+' upcoming conferences · '+(digest.jobs||[]).filter(j=>j.deadline&&j.deadline>=todayIST()).length+' open public vacancies.';
