@@ -491,18 +491,19 @@
     }
   ],
   "sourceHealth": {
-    "checked": 0,
-    "available": 0,
-    "unavailable": 0,
+    "checked": 142,
+    "available": 18,
+    "unavailable": 124,
     "news": {
-      "checked": 0,
+      "checked": 92,
       "available": 0
     },
     "jobs": {
-      "checked": 0,
-      "available": 0
+      "checked": 50,
+      "available": 18
     },
+    "lastScanAt": "2026-12-14T01:03:04+05:30",
     "sources": []
   },
-  "editorialNote": "Includes a clinician-focused product watch alongside dated research, policy and funding updates. Product announcements are manufacturer-reported and are not independent evidence of comparative clinical benefit; approval and availability may vary by country. The last populated research digest has been retained while the corrected automated source scanner is validated."
+  "editorialNote": "Dashboard digest snapshot updated separately from the last automated source scan. The latest recorded scan (14 Dec 2026, 01:03 IST) reached 0/92 news sources and 18/50 government vacancy sources. The news feed is therefore incomplete until source connectivity is restored; retained news items must be checked against original sources."
 }
