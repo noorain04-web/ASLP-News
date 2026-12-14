@@ -21,7 +21,9 @@
       "published": "2026-08-12",
       "summary": "Oticon announced Reveal, a hearing-aid platform using two AI systems designed to balance speech access with surrounding contextual sounds. The company also highlights Bluetooth LE Audio and Auracast support. The announcement is manufacturer-reported; availability and supported features vary by market and compatible devices.",
       "professionalRelevance": "Useful for clinicians following AI-enabled hearing-aid processing and connectivity. Compare manufacturer claims with independent evidence, fitting outcomes and the needs of each patient.",
-      "contentType": "Device / product update"
+      "contentType": "Device / product update",
+      "evidenceType": "Manufacturer / product announcement",
+      "evidenceNote": "Company-reported information is not independent clinical evidence. Verify regulatory status, local availability and peer-reviewed outcomes."
     },
     {
       "title": "Cochlear Introduces Osia 3 Sound Processor for Active Bone-Conduction System",
@@ -40,7 +42,9 @@
       "published": "2026-07-13",
       "summary": "Cochlear announced the Osia 3 sound processor, featuring a rechargeable battery with manufacturer-stated use of up to 30 hours, expanded streaming including Bluetooth LE Audio and Auracast, and updated fitting software with wireless fitting and Remote Care compatibility. The announcement describes US FDA clearance; availability elsewhere depends on local regulatory approval.",
       "professionalRelevance": "Relevant to bone-conduction implant counselling, processor upgrades and connectivity discussions. Check local approval, fitting requirements and patient-specific eligibility.",
-      "contentType": "Device / product update"
+      "contentType": "Device / product update",
+      "evidenceType": "Manufacturer / product announcement",
+      "evidenceNote": "Company-reported information is not independent clinical evidence. Verify regulatory status, local availability and peer-reviewed outcomes."
     },
     {
       "title": "MED-EL Launches TICI UNICO Fully Implantable Cochlear Implant",
@@ -58,7 +62,9 @@
       "published": "2026-09-29",
       "summary": "MED-EL announced TICI UNICO, a fully implantable cochlear implant design with the microphone and all components placed beneath the skin, removing the need for external components. This is a manufacturer product announcement; clinical performance, candidacy, regulatory status and local availability should be assessed from the applicable product documentation and independent evidence.",
       "professionalRelevance": "A notable direction in implantable hearing technology. Clinicians should distinguish the company's product claims from peer-reviewed outcome data and confirm whether the system is approved and available in their country.",
-      "contentType": "Device / product update"
+      "contentType": "Device / product update",
+      "evidenceType": "Manufacturer / product announcement",
+      "evidenceNote": "Company-reported information is not independent clinical evidence. Verify regulatory status, local availability and peer-reviewed outcomes."
     },
     {
       "title": "Advanced Bionics Integro CI Platform Receives TÜV Approval",
@@ -77,7 +83,9 @@
       "published": "2026-10-14",
       "summary": "Advanced Bionics announced TÜV approval and CE Mark certification for its Integro CI platform. The company describes new Naída CI Integro and Sky CI Integro processors, AI-powered SmartSpeech processing, SoundFinder localisation, expanded Bluetooth connectivity and direct connection to Phonak Roger On Sphere. The manufacturer says it is available in select European countries; it is pending FDA approval and is not approved in all regions.",
       "professionalRelevance": "Important product and connectivity development for CI teams. Regulatory status and market availability are region-specific; do not assume availability or approval in India.",
-      "contentType": "Device / product update"
+      "contentType": "Device / product update",
+      "evidenceType": "Manufacturer / product announcement",
+      "evidenceNote": "Company-reported information is not independent clinical evidence. Verify regulatory status, local availability and peer-reviewed outcomes."
     },
     {
       "title": "Clinical Quick Tip: Custom Sound Pro 7.1.280",
@@ -96,7 +104,9 @@
       "published": "2026-12-07",
       "summary": "Cochlear's Custom Sound Pro 7.1.280 update adds firmware updates for Nucleus 8, Kanso 3 and Kanso 2 sound processors, plus 24 additional Nucleus Nexa fitting-parameter combinations (46 total). The update also streamlines the Save workflow for clinicians. This is a manufacturer-reported software and fitting update.",
       "professionalRelevance": "Relevant to cochlear implant clinicians and audiologists who program supported Cochlear systems. Review compatibility notes and local availability with the manufacturer before updating.",
-      "contentType": "Device / product update"
+      "contentType": "Device / product update",
+      "evidenceType": "Manufacturer / product announcement",
+      "evidenceNote": "Company-reported information is not independent clinical evidence. Verify regulatory status, local availability and peer-reviewed outcomes."
     },
     {
       "title": "ASHA Advocate: December 11, 2026",
@@ -114,7 +124,9 @@
       ],
       "published": "2026-12-11",
       "summary": "The latest advocacy bulletin discusses the next steps for federal policy proposals, preparation for new SLP treatment-code changes in 2027, and expansion of the Audiology & Speech-Language Pathology Interstate Compact in the United States.",
-      "professionalRelevance": "US-specific policy and coding developments; relevant as an international comparator, not as Indian reimbursement or licensure rules."
+      "professionalRelevance": "US-specific policy and coding developments; relevant as an international comparator, not as Indian reimbursement or licensure rules.",
+      "evidenceType": "Professional news / update",
+      "evidenceNote": "No formal evidence grade is assigned. Open the original source to review methods, limitations and clinical applicability."
     },
     {
       "title": "Starkey CTO Dr. Achin Bhowmik Elected Fellow of the National Academy of Inventors",
@@ -131,7 +143,9 @@
       ],
       "published": "2026-12-10",
       "summary": "Starkey announced that its chief technology officer, Dr. Achin Bhowmik, has been elected a Fellow of the National Academy of Inventors, recognising contributions in AI, sensory augmentation and health technology.",
-      "professionalRelevance": "An industry and innovation signal for hearing technology; this is an institutional recognition, not evidence of a new clinically validated device or treatment."
+      "professionalRelevance": "An industry and innovation signal for hearing technology; this is an institutional recognition, not evidence of a new clinically validated device or treatment.",
+      "evidenceType": "Professional news / update",
+      "evidenceNote": "No formal evidence grade is assigned. Open the original source to review methods, limitations and clinical applicability."
     },
     {
       "title": "Serenity Medical Receives FDA Authorization for Randomized Trial of Pulsatile Tinnitus Treatment",
@@ -149,7 +163,9 @@
       ],
       "published": "2026-12-09",
       "summary": "The FDA has authorised a pivotal randomised trial of a venous sinus stent for selected patients with severe pulsatile tinnitus associated with venous sinus stenosis. The device remains investigational; trial authorisation is not approval for routine clinical use.",
-      "professionalRelevance": "Reinforces the importance of identifying heartbeat-synchronous tinnitus and arranging appropriate medical evaluation rather than treating all tinnitus as primary subjective tinnitus."
+      "professionalRelevance": "Reinforces the importance of identifying heartbeat-synchronous tinnitus and arranging appropriate medical evaluation rather than treating all tinnitus as primary subjective tinnitus.",
+      "evidenceType": "Randomised controlled trial",
+      "evidenceNote": "Interpret the population, comparator, outcomes, sample size, follow-up and risk of bias."
     },
     {
       "title": "ASHA Releases 2027–2028 Advocacy Priorities",
@@ -166,7 +182,9 @@
       ],
       "published": "2026-12-08",
       "summary": "ASHA's two-year public policy agenda highlights payment and coverage, access to services across the lifespan, workforce sustainability, school-based services and responsible technology policy.",
-      "professionalRelevance": "Useful international policy signal for clinicians and professional bodies tracking reimbursement, service access, workforce and regulation."
+      "professionalRelevance": "Useful international policy signal for clinicians and professional bodies tracking reimbursement, service access, workforce and regulation.",
+      "evidenceType": "Professional news / update",
+      "evidenceNote": "No formal evidence grade is assigned. Open the original source to review methods, limitations and clinical applicability."
     },
     {
       "title": "Can Hearables Help Detect Cognitive Decline? New Research Explores the Possibility",
@@ -184,7 +202,9 @@
       ],
       "published": "2026-12-08",
       "summary": "A small pilot study explored central auditory tests delivered through research-grade in-ear devices in adults with Alzheimer’s-related cognitive impairment. Dichotic listening measures showed the strongest association after adjustment, but the sample was only 20 participants and the device is not a validated commercial screening tool.",
-      "professionalRelevance": "Relevant to CAPD/central auditory assessment and the hearing–cognition interface. Treat as early-stage research, not a clinical diagnostic method."
+      "professionalRelevance": "Relevant to CAPD/central auditory assessment and the hearing–cognition interface. Treat as early-stage research, not a clinical diagnostic method.",
+      "evidenceType": "Professional news / update",
+      "evidenceNote": "No formal evidence grade is assigned. Open the original source to review methods, limitations and clinical applicability."
     },
     {
       "title": "American Hearing Research Foundation Awards Nearly $600,000 for 11 Hearing and Balance Studies",
@@ -202,7 +222,9 @@
       ],
       "published": "2026-12-08",
       "summary": "The 2027 research grants support studies on bilateral vestibular dysfunction and experimental vestibular implants, stress-related tinnitus, age-related balance, noise-induced hearing loss and ototoxicity.",
-      "professionalRelevance": "Useful research watch across vestibular rehabilitation, tinnitus, hearing conservation and ototoxicity."
+      "professionalRelevance": "Useful research watch across vestibular rehabilitation, tinnitus, hearing conservation and ototoxicity.",
+      "evidenceType": "Funding / academic opportunity",
+      "evidenceNote": "Check eligibility, institutional requirements, funding conditions and closing date."
     },
     {
       "title": "Vertigo in Multiple Sclerosis",
@@ -221,7 +243,9 @@
       ],
       "published": "2026-12-08",
       "summary": "A review of a 123-case meta-analysis highlights central vestibular pathways as potential contributors to vertigo in multiple sclerosis. Oculomotor findings may help distinguish central from peripheral presentations.",
-      "professionalRelevance": "A practical reminder for vestibular audiology: include oculomotor and neurological red flags in assessment and avoid assuming all vertigo is peripheral."
+      "professionalRelevance": "A practical reminder for vestibular audiology: include oculomotor and neurological red flags in assessment and avoid assuming all vertigo is peripheral.",
+      "evidenceType": "Systematic review / meta-analysis",
+      "evidenceNote": "Review the search strategy, included-study quality, heterogeneity and certainty of evidence before applying findings."
     },
     {
       "title": "Last Week in the ASHA Journals: November 30–December 6, 2026",
@@ -239,7 +263,9 @@
       ],
       "published": "2026-12-07",
       "summary": "A weekly research roundup includes work on pediatric hearing-health pathways, noise-exposure screening, low-gain hearing aids, cleft-related communication outcomes and voice disorders.",
-      "professionalRelevance": "A useful evidence scan across audiology and speech-language pathology; open the journal roundup for individual papers and methods."
+      "professionalRelevance": "A useful evidence scan across audiology and speech-language pathology; open the journal roundup for individual papers and methods.",
+      "evidenceType": "Research report (design not confirmed)",
+      "evidenceNote": "Study design and certainty of evidence were not reliably identifiable from the available summary; consult the original publication."
     },
     {
       "title": "MoHFW launches Swasthya Sangam digital registration system for allied and healthcare professionals",
@@ -258,7 +284,9 @@
       ],
       "published": "2026-12-07",
       "summary": "The Ministry announced a unified digital registration system under the NCAHP framework, covering 57 allied and healthcare professions. It supports online applications, digital verification and QR-code registration certificates; initial rollout is in Gujarat, Karnataka and Himachal Pradesh.",
-      "professionalRelevance": "Important national regulatory development for ASLPs. Check the portal and applicable State Council/NCAHP instructions for profession-specific eligibility and rollout before treating registration as available in every State."
+      "professionalRelevance": "Important national regulatory development for ASLPs. Check the portal and applicable State Council/NCAHP instructions for profession-specific eligibility and rollout before treating registration as available in every State.",
+      "evidenceType": "Professional news / update",
+      "evidenceNote": "No formal evidence grade is assigned. Open the original source to review methods, limitations and clinical applicability."
     },
     {
       "title": "Low-Dose Gene Therapy Improves Hearing and Partially Restores Cochlear Synaptic Function",
@@ -275,7 +303,9 @@
       ],
       "published": "2026-12-07",
       "summary": "An eight-participant single-arm trial of targeted OTOF gene therapy reported improved objective hearing measures and partial electrophysiological evidence of cochlear synaptic recovery. Functional speech outcomes varied, and longer follow-up is needed.",
-      "professionalRelevance": "Important emerging development in genetic hearing loss and future rehabilitation pathways; not a replacement for established cochlear-implant and habilitation pathways."
+      "professionalRelevance": "Important emerging development in genetic hearing loss and future rehabilitation pathways; not a replacement for established cochlear-implant and habilitation pathways.",
+      "evidenceType": "Professional news / update",
+      "evidenceNote": "No formal evidence grade is assigned. Open the original source to review methods, limitations and clinical applicability."
     },
     {
       "title": "ICMR ANVESHAN Extramural Grants 2027 – Small Grant",
@@ -291,7 +321,9 @@
       "region": "India",
       "score": 28,
       "contentType": "Research funding call",
-      "applicationDeadline": "2027-01-20"
+      "applicationDeadline": "2027-01-20",
+      "evidenceType": "Research funding opportunity",
+      "evidenceNote": "Funding announcements are not clinical evidence; check scheme eligibility, scope and deadline."
     },
     {
       "title": "ICMR NISCHAYAK ANVESHAN Extramural Grants 2027 – Intermediate Grant",
@@ -307,7 +339,9 @@
       "region": "India",
       "score": 27,
       "contentType": "Research funding call",
-      "applicationDeadline": "2027-01-20"
+      "applicationDeadline": "2027-01-20",
+      "evidenceType": "Research funding opportunity",
+      "evidenceNote": "Funding announcements are not clinical evidence; check scheme eligibility, scope and deadline."
     },
     {
       "title": "ICMR Follow-on ANVESHAN Extramural Grants 2027 – Small Grant",
@@ -323,7 +357,9 @@
       "region": "India",
       "score": 26,
       "contentType": "Research funding call",
-      "applicationDeadline": "2027-01-20"
+      "applicationDeadline": "2027-01-20",
+      "evidenceType": "Research funding opportunity",
+      "evidenceNote": "Funding announcements are not clinical evidence; check scheme eligibility, scope and deadline."
     },
     {
       "title": "ICMR Follow-on NISCHAYAK ANVESHAN Extramural Grants 2027 – Intermediate Grant",
@@ -339,7 +375,9 @@
       "region": "India",
       "score": 25,
       "contentType": "Research funding call",
-      "applicationDeadline": "2027-01-20"
+      "applicationDeadline": "2027-01-20",
+      "evidenceType": "Research funding opportunity",
+      "evidenceNote": "Funding announcements are not clinical evidence; check scheme eligibility, scope and deadline."
     }
   ],
   "conferences": [
