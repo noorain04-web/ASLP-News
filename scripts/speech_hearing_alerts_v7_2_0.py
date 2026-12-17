@@ -492,7 +492,11 @@ JOB_TERMS = [
     "speech language pathologist", "speech and language therapist",
     "speech-language therapist", "speech and hearing technician",
     "audiologist and speech therapist", "audiologist & speech therapist",
-    "audiologist cum speech therapist", "slp grade",
+    "audiologist cum speech therapist", "auditory verbal therapist",
+    "clinical audiologist", "speech language pathologist",
+    "speech-language pathologist", "speech-language therapist",
+    "speech and language therapist", "speech therapist",
+    "slp grade",
 ]
 
 JOB_QUALIFICATION_TERMS = [
@@ -501,7 +505,17 @@ JOB_QUALIFICATION_TERMS = [
     "maslp", "m.aslp", "m a slp", "m.sc audiology", "msc audiology",
     "m.sc speech language pathology", "msc speech language pathology",
     "master in audiology", "master of audiology",
-    "bachelor of speech and hearing", "audiology and speech language pathology",
+    "m.sc. audiology", "m.sc audiology", "msc audiology",
+    "m.sc. speech language pathology", "m.sc speech language pathology",
+    "m.sc. speech-language pathology", "msc speech-language pathology",
+    "msc slp", "m.sc slp", "master of science in audiology",
+    "master of science in speech language pathology",
+    "master of science in speech-language pathology",
+    "bachelor of speech and hearing", "bachelor's in speech and hearing",
+    "bachelor degree in speech and hearing",
+    "bachelor of audiology and speech language pathology",
+    "bachelor's degree in audiology and speech language pathology",
+    "audiology and speech language pathology",
     "diploma in audiometry",
 ]
 
@@ -2047,6 +2061,9 @@ def qualification_evidence(text):
         r"bachelor.{0,70}(?:audiology|speech.{0,15}language|speech.{0,15}hearing)",
         r"master.{0,70}(?:audiology|speech.{0,15}language|speech.{0,15}hearing)",
         r"M.?s*Sc.?.{0,50}(?:audiology|speech.{0,15}language|speech.{0,15}hearing)",
+        r"\bMSc\s+(?:in\s+)?Audiology\b",
+        r"\bMSc\s+(?:in\s+)?Speech[ -]Language Pathology\b",
+        r"\bM\.?Sc\.?\s+(?:in\s+)?(?:Audiology|Speech[ -]Language Pathology)\b",
     ]
     for sentence in sentences:
         if any(re.search(pattern, sentence, re.I) for pattern in markers):
