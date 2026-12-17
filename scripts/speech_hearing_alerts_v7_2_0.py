@@ -2372,9 +2372,14 @@ def concise_news_summary(item):
 
 
 def format_news(news):
+    generic_titles = [
+        "hearing aid news", "information for audiologists", "privacy policy",
+        "about us", "latest news", "news and events",
+    ]
     items = [
         item for item in news
         if item.get("title") and item.get("url") and item.get("source")
+        and not any(term in normalize(item.get("title", "")) for term in generic_titles)
     ][:10]
     if not items:
         return ""
@@ -2412,7 +2417,7 @@ def format_conferences(conferences):
             "Details / registration: " + event["url"],
             "",
         ])
-    return "\\n".join(lines).rstrip()
+    return "\n".join(lines).rstrip()
 
 
 def format_jobs(jobs):
