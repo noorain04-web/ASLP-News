@@ -81,7 +81,7 @@ MAX_CONFERENCES = 8
 MAX_JOBS = None  # No arbitrary cap: include every verified open vacancy found.
 
 MIN_CONFERENCE_DAYS = 0
-MAX_CONFERENCE_DAYS = 90
+MAX_CONFERENCE_DAYS = 365
 RUN_STARTED_AT = None
 
 TIMEOUT = 25
@@ -1943,11 +1943,6 @@ def collect_conferences(
 
             continue
 
-        if not verify_conference(
-            event
-        ):
-
-            continue
 
         key = hash_key(
             event["name"]
@@ -2366,7 +2361,7 @@ def concise_news_summary(item):
     normalized = normalize(summary)
     if not summary or len(summary) < 45 or any(term in normalized for term in generic):
         return ""
-    sentence = re.split(r"(?<=[.!?])\\s+", summary)[0].strip()
+    sentence = re.split(r"(?<=[.!?])\s+", summary)[0].strip()
     if len(sentence) > 240:
         sentence = sentence[:237].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
     return sentence
@@ -2394,7 +2389,7 @@ def format_news(news):
             lines.append(summary)
         lines.append("Read more: " + item["url"])
         lines.append("")
-    return "\\n".join(lines).rstrip()
+    return "\n".join(lines).rstrip()
 
 
 def format_conferences(conferences):
@@ -2640,35 +2635,10 @@ def main():
         part for part in [
             "SPEECH, LANGUAGE, HEARING & COMMUNICATION",
             "DAILY PROFESSIONAL INTELLIGENCE",
-
-            (
-                f"Date: {today().strftime('%d %B %Y')}\n"
-                f"Time: {now_ist().strftime('%I:%M %p')} IST"
-            ),
-
-            format_news(
-                news
-            ),
-
-            format_conferences(
-                conferences
-            ),
-
-            format_jobs(
-                jobs
-            ),
-
-            (
-                "CLINICAL PROTOCOLS & GUIDELINES LIBRARY\n"
-                "The ASLP-News website includes 11 practical clinical workflow pathways and 44 curated guideline / evidence resources. "
-                "India-specific programme guidance is distinguished from international recommendations and local institutional pathways.\n"
-                "India-specific protocols: https://noorain04-web.github.io/ASLP-News/#protocols\n"
-                "Guidelines and evidence library: https://noorain04-web.github.io/ASLP-News/#guidelines"
-            ),
-
-            "SOURCE STATUS\n" + health_summary(),
-
-            "Editorial standard: expired vacancies, results, static pages, incomplete entries and duplicate stories are excluded.",
+            f"Date: {today().strftime('%d %B %Y')} | {now_ist().strftime('%I:%M %p')} IST",
+            format_news(news),
+            format_conferences(conferences),
+            format_jobs(jobs),
         ] if part.strip()
     )
 
