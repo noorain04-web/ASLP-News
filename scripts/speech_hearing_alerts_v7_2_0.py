@@ -2155,6 +2155,17 @@ def collect_jobs(config):
                         "chengalpattu district", "national health mission",
                         "ut administration", "government of karnataka",
                         "district health and family welfare society",
+                        "government hospital", "govt hospital",
+                        "government medical college", "medical college",
+                        "government institute", "central institute",
+                        "central government", "state government",
+                        "state health department", "health department",
+                        "directorate of health services", "directorate of medical education",
+                        "medical education department", "esic", "employee state insurance",
+                        "union territory", "government of punjab", "government of haryana",
+                        "government of bihar", "government of karnataka",
+                        "government of tamil nadu", "government of maharashtra",
+                        "government of kerala", "government of assam",
                     ]
                     if not any(term in employer_text for term in public_employer_terms):
                         continue
