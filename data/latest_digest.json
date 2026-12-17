@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T17:51:03.045818+05:30",
+  "updatedAt": "2026-12-17T15:06:14.080Z",
   "windowDays": 7,
   "conferenceWindowDays": 90,
   "news": [
@@ -162,6 +162,18 @@
     }
   ],
   "jobs": [
+    {
+      "title": "Auditory Verbal Therapist – PGIMER Chandigarh",
+      "institution": "Postgraduate Institute of Medical Education and Research (PGIMER), Chandigarh",
+      "url": "https://pgimer.edu.in/",
+      "deadline": "2027-01-30",
+      "qualification": "Bachelor's degree in Speech & Hearing / Bachelor of Audiology & Speech Language Pathology (BASLP) from a recognised university or equivalent.",
+      "source": "PGIMER Advertisement No. PGI/RC/057/2026/3502",
+      "government_level": "Central",
+      "governmentLevel": "Central",
+      "location": "Chandigarh, India",
+      "details": "1 Group B post, Pay Level 6. Essential: Bachelor's degree in Speech & Hearing / BASLP or equivalent. Desirable: Diploma in Auditory Verbal Therapy or six months' cochlear-implant experience. Apply through the Recruitment section of PGIMER's official website by 30 January 2027. Check the complete notification before applying."
+    },
     {
       "title": "Audiologist cum Speech Therapist – District Health Society, Chengalpattu",
       "institution": "Chengalpattu District Health Society – Audiologist cum Speech Therapist",
@@ -1537,5 +1549,5 @@
       }
     ]
   },
-  "editorialNote": "Only dated, relevant and non-duplicate updates are included. Vacancies are listed only while their application deadline is open. Always verify the original notice."
+  "editorialNote": "Only dated, relevant and non-duplicate updates are included. Vacancies are listed only while their application deadline is open. Always verify the original notice. PGIMER Auditory Verbal Therapist vacancy added from Advertisement No. PGI/RC/057/2026/3502; verify full notification on the official PGIMER portal."
 }
