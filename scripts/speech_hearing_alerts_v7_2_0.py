@@ -2356,74 +2356,64 @@ def clinical_brief(item):
 # FORMAT
 # ============================================================
 
+def concise_news_summary(item):
+    summary = clean_text(item.get("summary", ""))
+    generic = [
+        "stay up-to-date", "latest news", "get informed", "consult the original source",
+        "consult original source", "not specified in the available source",
+        "source for reported findings", "latest updates", "news about",
+    ]
+    normalized = normalize(summary)
+    if not summary or len(summary) < 45 or any(term in normalized for term in generic):
+        return ""
+    sentence = re.split(r"(?<=[.!?])\\s+", summary)[0].strip()
+    if len(sentence) > 240:
+        sentence = sentence[:237].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+    return sentence
+
+
 def format_news(news):
     items = [
         item for item in news
         if item.get("title") and item.get("url") and item.get("source")
-    ]
-    lines = ["CLINICAL, RESEARCH, POLICY & TECHNOLOGY UPDATES", ""]
+    ][:10]
     if not items:
-        report = source_health_report()
-        news_checked = report.get("news", {}).get("checked", 0)
-        news_available = report.get("news", {}).get("available", 0)
-        if news_checked and not news_available:
-            lines.append(
-                f"No current news could be verified because 0/{news_checked} monitored news sources were reachable. "
-                "This is a source-access failure, not evidence that no relevant updates exist. "
-                "See SOURCE STATUS for failure diagnostics."
-            )
-        else:
-            lines.append("No qualifying, non-duplicate updates were verified in the current 7-day monitoring window.")
-        return "\n".join(lines)
+        return ""
+    lines = ["CLINICAL, RESEARCH & PROFESSIONAL UPDATES", ""]
     for index, item in enumerate(items, 1):
-        topics = [topic for topic in item.get("topics", []) if topic]
-        sources = [source for source in item.get("sources", []) if source]
-        if not sources and item.get("source"):
-            sources = [item["source"]]
-        region = "India" if any(
-            token in (str(item.get("source", "")) + " " + str(item.get("url", ""))).lower()
-            for token in ("isha", "aiish", "rci", "ncahp", "gov.in", "nic.in", "india")
-        ) else "International"
-        brief = clinical_brief(item)
-        lines.extend([
-            f"{index}. {item['title']}",
-            f"Source: {', '.join(dict.fromkeys(sources))}",
-            f"Region: {region}",
-            f"Update / evidence type: {brief['evidenceType']}",
-        ])
-        if topics:
-            lines.append("Clinical / professional area: " + ", ".join(topics[:5]))
-        lines.append("Summary: " + brief["keyUpdate"])
-        lines.append("Population: " + brief["patientPopulation"])
-        lines.append("Practice considerations: " + brief["practiceConsiderations"])
-        lines.append("Evidence limitations: " + brief["limitations"])
-        if item.get("application_deadline"):
-            lines.append("Application deadline: " + item["application_deadline"].strftime("%d %B %Y"))
-        lines.append("Original source: " + item["url"])
+        lines.append(f"{index}. {clean_text(item['title'])}")
+        metadata = " | ".join(part for part in [
+            clean_text(item.get("source", "")),
+            ", ".join(clean_text(topic) for topic in item.get("topics", [])[:2] if topic),
+            item["published"].strftime("%d %b %Y") if item.get("published") else "",
+        ] if part)
+        if metadata:
+            lines.append(metadata)
+        summary = concise_news_summary(item)
+        if summary:
+            lines.append(summary)
+        lines.append("Read more: " + item["url"])
         lines.append("")
-    return "\n".join(lines).rstrip()
+    return "\\n".join(lines).rstrip()
 
 
 def format_conferences(conferences):
     items = [
         event for event in conferences
         if event.get("name") and event.get("url") and event.get("start")
-        and event.get("end") and event.get("location") and event.get("organizer")
+        and event.get("end") and event.get("location")
     ]
-    lines = ["UPCOMING PROFESSIONAL CONFERENCES", ""]
     if not items:
-        lines.append("No verified professional conference with dates inside the next 90 days was found.")
-        return "\n".join(lines)
+        return ""
+    lines = ["UPCOMING CONFERENCES & PROFESSIONAL EVENTS", ""]
     for index, event in enumerate(items, 1):
         lines.extend([
-            f"{index}. {event['name']}",
-            f"Dates: {event['start']} to {event['end']} ({event['days_away']} days away)",
-            f"Location: {event['location']}",
-            f"Organizer: {event['organizer']}",
-            f"Official event link: {event['url']}",
+            f"{index}. {event['name']} | {event['start']} to {event['end']}",
+            clean_text(event["location"]),
+            "Details / registration: " + event["url"],
             "",
         ])
-    return "\n".join(lines).rstrip()
+    return "\\n".join(lines).rstrip()
 
 
 def format_jobs(jobs):
@@ -2432,39 +2422,31 @@ def format_jobs(jobs):
         if job.get("title") and job.get("institution") and job.get("url")
         and job.get("deadline") and job["deadline"] >= today()
     ]
-    # Do not include a vacancy heading or a "no openings" message when empty.
     if not items:
         return ""
-
-    lines = [
-        "INDIAN GOVERNMENT / PUBLIC-SECTOR VACANCIES — OPEN AS OF "
-        + today().strftime("%d %B %Y"),
-        "",
-    ]
+    lines = ["OPEN GOVERNMENT / PUBLIC-SECTOR JOBS (INDIA)", ""]
     for index, job in enumerate(items, 1):
         remaining = (job["deadline"] - today()).days
-        lines.extend([
-            f"{index}. {job['title']}",
-            f"Institution / recruitment source: {job['institution']}",
-        ])
-        if job.get("location"):
-            lines.append("Location: " + job["location"])
-        if job.get("qualification"):
-            lines.append("Qualification evidence: " + job["qualification"])
-        if job.get("details"):
-            lines.append("Details: " + job["details"])
+        lines.append(f"{index}. {clean_text(job['title'])}")
+        place = " | ".join(part for part in [
+            clean_text(job.get("institution", "")),
+            clean_text(job.get("location", "")),
+        ] if part)
+        if place:
+            lines.append(place)
+        details = clean_text(job.get("details", ""))
+        if details:
+            if len(details) > 260:
+                details = details[:257].rsplit(" ", 1)[0].rstrip(" ,;:") + "..."
+            lines.append(details)
         lines.append(
-            f"Application deadline: {job['deadline'].strftime('%d %B %Y')} "
-            f"({remaining} day{'s' if remaining != 1 else ''} remaining)"
+            f"Deadline: {job['deadline'].strftime('%d %b %Y')} "
+            f"({remaining} day{'s' if remaining != 1 else ''} left)"
         )
-        lines.append("Official notice/application link: " + job["url"])
+        lines.append("Official notice: " + job["url"])
         lines.append("")
-    return "\n".join(lines).rstrip()
+    return "\\n".join(lines).rstrip()
 
-
-# ============================================================
-# SOURCE HEALTH SUMMARY
-# ============================================================
 
 def source_health_report():
     con = sqlite3.connect(DATABASE)
