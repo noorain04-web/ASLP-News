@@ -2449,7 +2449,7 @@ def format_jobs(jobs):
         )
         lines.append("Official notice: " + job["url"])
         lines.append("")
-    return "\\n".join(lines).rstrip()
+    return "\n".join(lines).rstrip()
 
 
 def source_health_report():
