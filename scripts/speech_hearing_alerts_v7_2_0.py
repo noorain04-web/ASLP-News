@@ -2121,8 +2121,12 @@ def collect_jobs(config):
                 article = inspect_article(link)
                 page_title = source.get("job_title") or article.get("title") or clean_text(title)
                 body = article.get("body", "")
-                combined = page_title + " " + title + " " + body
-                if not page_title or not link or not genuine_vacancy(page_title + " " + title, body):
+                configured_details = str(source.get("details", "")) + " " + str(source.get("qualification", ""))
+                combined = page_title + " " + title + " " + body + " " + configured_details + " " + name
+                if not page_title or not link or not genuine_vacancy(
+                    page_title + " " + title,
+                    body + " " + configured_details + " " + name,
+                ):
                     continue
                 if source.get("government_only"):
                     employer_text = normalize(combined)
